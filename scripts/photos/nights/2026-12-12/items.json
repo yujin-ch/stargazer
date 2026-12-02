@@ -1,0 +1,209 @@
+{
+ "date": "2026-12-12",
+ "items": [
+  {
+   "id": "spoon",
+   "band": 1,
+   "desc": "polished silver dessert spoon, lying slightly angled",
+   "names": "spoon, teaspoon, tablespoon",
+   "note": "The word spoon once meant a chip of wood"
+  },
+  {
+   "id": "lion",
+   "band": 1,
+   "desc": "male lion with a big golden mane, sitting, three-quarter view",
+   "names": "lion",
+   "note": "A lion's roar can be heard about 8 km away"
+  },
+  {
+   "id": "hamburger",
+   "band": 1,
+   "desc": "tall hamburger with a sesame bun, beef patty, cheese, lettuce and tomato",
+   "names": "hamburger, burger, cheeseburger",
+   "note": "Hamburgers are named after the city of Hamburg"
+  },
+  {
+   "id": "trophy",
+   "band": 2,
+   "desc": "gold trophy cup with two handles on a black base",
+   "names": "trophy, cup, trophy cup",
+   "note": "Ancient Greeks made trophies from captured armour"
+  },
+  {
+   "id": "parrot",
+   "band": 2,
+   "desc": "scarlet macaw parrot, red yellow and blue, perched side view",
+   "names": "parrot, macaw, scarlet macaw",
+   "note": "Macaws can live for over 50 years"
+  },
+  {
+   "id": "windmill",
+   "band": 2,
+   "desc": "traditional Dutch windmill with four big sails and a brick tower",
+   "names": "windmill, wind mill",
+   "note": "Dutch windmills pumped water out to make land from the sea"
+  },
+  {
+   "id": "popcorn",
+   "band": 2,
+   "desc": "red and white striped paper bucket overflowing with popcorn",
+   "names": "popcorn",
+   "note": "Popcorn pops because water inside the kernel turns to steam"
+  },
+  {
+   "id": "lipstick",
+   "band": 2,
+   "desc": "tube of red lipstick, uncapped and twisted up",
+   "names": "lipstick",
+   "note": "Ancient Mesopotamians crushed gemstones to colour their lips"
+  },
+  {
+   "id": "grater",
+   "band": 2,
+   "desc": "four-sided stainless steel box grater with a handle on top",
+   "names": "grater, cheese grater, box grater",
+   "note": "The box grater was invented in the 1540s in France"
+  },
+  {
+   "id": "lawnmower",
+   "band": 2,
+   "desc": "red push lawn mower with a grass bag at the back",
+   "names": "lawn mower, lawnmower, mower",
+   "note": "The first lawn mower, in 1830, was based on a cloth-trimming machine"
+  },
+  {
+   "id": "vulture",
+   "band": 3,
+   "desc": "griffon vulture perched, bald head and neck ruff, wings slightly open",
+   "names": "vulture, griffon vulture",
+   "note": "A vulture's stomach acid can kill most germs"
+  },
+  {
+   "id": "pickaxe",
+   "band": 3,
+   "desc": "pickaxe with a curved iron head and a wooden handle",
+   "names": "pickaxe, pick axe, pick, mattock",
+   "note": "A pickaxe concentrates force on a small point to break rock"
+  },
+  {
+   "id": "tapemeasure",
+   "band": 3,
+   "desc": "yellow retractable tape measure with the metal tape pulled out",
+   "names": "tape measure, measuring tape",
+   "note": "The tape's hook is loose on purpose, so it measures inside and outside the same"
+  },
+  {
+   "id": "joystick",
+   "band": 3,
+   "desc": "retro black arcade joystick with a red ball top and one red button",
+   "names": "joystick",
+   "note": "The word joystick was in use for airplane controls by 1910"
+  },
+  {
+   "id": "parkingmeter",
+   "band": 3,
+   "desc": "old grey coin parking meter on a pole",
+   "names": "parking meter, meter",
+   "note": "The first parking meter was installed in Oklahoma City in 1935"
+  },
+  {
+   "id": "pram",
+   "band": 3,
+   "desc": "navy blue old-fashioned baby carriage with big spoked wheels and a hood",
+   "names": "pram, baby carriage, perambulator, stroller, buggy",
+   "note": "Pram is short for perambulator, meaning one who walks"
+  },
+  {
+   "id": "bongos",
+   "band": 3,
+   "desc": "pair of joined wooden bongo drums, one smaller than the other",
+   "names": "bongos, bongo drums, bongo",
+   "note": "Bongos come from eastern Cuba"
+  },
+  {
+   "id": "pitcherplant",
+   "band": 4,
+   "desc": "tropical pitcher plant with hanging red and green pitchers",
+   "names": "pitcher plant, nepenthes",
+   "note": "Pitcher plants drown insects in their slippery cups",
+   "bg": "grey"
+  },
+  {
+   "id": "ginger",
+   "band": 4,
+   "desc": "knobbly root of fresh ginger",
+   "names": "ginger, ginger root",
+   "note": "Ginger is a rhizome, an underground stem"
+  },
+  {
+   "id": "overheadprojector",
+   "band": 4,
+   "desc": "grey overhead projector with a glass top and a raised mirror head",
+   "names": "overhead projector, ohp, projector",
+   "note": "Teachers wrote on clear sheets that it beamed onto the wall"
+  },
+  {
+   "id": "saladspinner",
+   "band": 4,
+   "desc": "clear salad spinner with a pump knob on the lid, full of lettuce",
+   "names": "salad spinner",
+   "note": "Spinning throws water off the leaves"
+  },
+  {
+   "id": "jerboa",
+   "band": 4,
+   "desc": "desert jerboa standing on long hind legs with a long tufted tail",
+   "names": "jerboa, desert jerboa",
+   "note": "Jerboas hop like tiny kangaroos"
+  },
+  {
+   "id": "citrusjuicer",
+   "band": 4,
+   "desc": "glass citrus juicer with a ridged dome",
+   "names": "citrus juicer, juicer, lemon squeezer, reamer",
+   "note": "The ridged dome is called a reamer"
+  },
+  {
+   "id": "reeltoreel",
+   "band": 4,
+   "desc": "vintage reel-to-reel tape recorder with two large spools",
+   "names": "reel-to-reel, reel to reel, tape recorder, tape deck",
+   "note": "Reel-to-reel recorders were used in studios before cassettes"
+  },
+  {
+   "id": "numbat",
+   "band": 5,
+   "desc": "numbat, a reddish-brown striped marsupial with a bushy tail",
+   "names": "numbat, banded anteater",
+   "note": "A numbat can eat 20,000 termites a day"
+  },
+  {
+   "id": "kora",
+   "band": 5,
+   "desc": "West African kora, a harp-lute with a large gourd body and many strings on a long neck",
+   "names": "kora",
+   "note": "The kora has 21 strings"
+  },
+  {
+   "id": "harpsichord",
+   "band": 5,
+   "desc": "ornate wooden harpsichord with a painted lid open",
+   "names": "harpsichord, ?piano",
+   "note": "A harpsichord plucks its strings, a piano hits them"
+  },
+  {
+   "id": "quipu",
+   "band": 5,
+   "desc": "Inca quipu, a cord with many coloured knotted strings hanging from it",
+   "names": "quipu, khipu, knot record",
+   "note": "The Inca recorded numbers in knots on strings"
+  },
+  {
+   "id": "harmonograph",
+   "band": 6,
+   "desc": "harmonograph, a wooden table with swinging pendulums and a pen drawing a looping pattern",
+   "names": "harmonograph",
+   "note": "Its pendulums draw spirals that show musical ratios"
+  }
+ ]
+}
