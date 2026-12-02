@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-07",
+ "items": [
+  {
+   "id": "turtle",
+   "band": 1,
+   "desc": "green sea turtle swimming, flippers spread, seen from above",
+   "names": "turtle, sea turtle, green turtle",
+   "note": "Sea turtles return to the beach where they hatched to lay their eggs",
+   "bg": "grey"
+  },
+  {
+   "id": "mug",
+   "band": 1,
+   "desc": "plain blue ceramic coffee mug with a round handle",
+   "names": "mug, coffee mug, cup",
+   "note": "The mug shape has been made for over 7,000 years"
+  },
+  {
+   "id": "snowman",
+   "band": 1,
+   "desc": "classic snowman of three snowballs with a carrot nose, coal eyes, a red scarf and stick arms",
+   "names": "snowman, snow man",
+   "note": "The oldest known picture of a snowman is from a book of hours around 1380"
+  },
+  {
+   "id": "acorn",
+   "band": 2,
+   "desc": "brown acorn with its textured cap",
+   "names": "acorn",
+   "note": "A big oak can drop 10,000 acorns in a good year"
+  },
+  {
+   "id": "treasurechest",
+   "band": 2,
+   "desc": "wooden pirate treasure chest, lid open, full of gold coins and jewels",
+   "names": "treasure chest, chest, treasure",
+   "note": "Real pirates rarely buried treasure; most spent it"
+  },
+  {
+   "id": "rhinoceros",
+   "band": 2,
+   "desc": "grey white rhinoceros standing side view with two horns",
+   "names": "rhinoceros, rhino, white rhino",
+   "note": "A rhino's horn is made of keratin, like your fingernails"
+  },
+  {
+   "id": "paperclip",
+   "band": 2,
+   "desc": "large silver paper clip, slightly angled",
+   "names": "paper clip, paperclip",
+   "note": "The classic double-loop design is called the Gem clip"
+  },
+  {
+   "id": "bathtub",
+   "band": 2,
+   "desc": "white clawfoot bathtub with brass feet",
+   "names": "bathtub, bath, tub, clawfoot tub",
+   "note": "Clawfoot tubs were popular in the late 1800s"
+  },
+  {
+   "id": "coconut",
+   "band": 2,
+   "desc": "whole brown hairy coconut next to one cracked half with white flesh",
+   "names": "coconut",
+   "note": "A coconut can float across oceans and still sprout"
+  },
+  {
+   "id": "piggybank",
+   "band": 2,
+   "desc": "pink ceramic piggy bank with a coin slot on its back",
+   "names": "piggy bank, piggybank, money box",
+   "note": "Piggy banks may come from pygg, an orange clay used for jars"
+  },
+  {
+   "id": "phonebooth",
+   "band": 3,
+   "desc": "red British telephone box",
+   "names": "phone booth, telephone box, phone box, telephone booth, red phone box",
+   "note": "The red phone box was designed by Giles Gilbert Scott"
+  },
+  {
+   "id": "fireextinguisher",
+   "band": 3,
+   "desc": "red fire extinguisher with a black hose",
+   "names": "fire extinguisher, extinguisher",
+   "note": "Extinguishers are colour coded for different kinds of fires"
+  },
+  {
+   "id": "swissknife",
+   "band": 3,
+   "desc": "red Swiss army knife with blades and tools fanned open",
+   "names": "swiss army knife, pocket knife, penknife, multitool",
+   "note": "The Swiss Army first ordered these knives in 1891"
+  },
+  {
+   "id": "moose",
+   "band": 3,
+   "desc": "bull moose with huge flat antlers, side view",
+   "names": "moose, elk",
+   "note": "A moose's antlers can span nearly 2 metres"
+  },
+  {
+   "id": "birdhouse",
+   "band": 3,
+   "desc": "wooden birdhouse with a round hole and a little perch, on a short pole",
+   "names": "birdhouse, bird house, nest box, nesting box",
+   "note": "The size of the hole decides which birds can move in"
+  },
+  {
+   "id": "clarinet",
+   "band": 3,
+   "desc": "black clarinet with silver keys, standing",
+   "names": "clarinet",
+   "note": "The clarinet's sound comes from a single reed"
+  },
+  {
+   "id": "pressurecooker",
+   "band": 3,
+   "desc": "stainless steel pressure cooker with a locking lid and handle",
+   "names": "pressure cooker",
+   "note": "Higher pressure lets water boil hotter, so food cooks faster"
+  },
+  {
+   "id": "staranise",
+   "band": 4,
+   "desc": "several star anise pods, brown star-shaped spice",
+   "names": "star anise, anise",
+   "note": "Star anise is a key flavour in Chinese five spice"
+  },
+  {
+   "id": "custardapple",
+   "band": 4,
+   "desc": "custard apple (sugar apple) cut open showing white flesh and black seeds",
+   "names": "custard apple, sugar apple, sweetsop, cherimoya",
+   "note": "Each segment of a sugar apple holds one seed",
+   "bg": "grey"
+  },
+  {
+   "id": "tamarind",
+   "band": 4,
+   "desc": "several brown tamarind pods, one cracked open showing sticky brown pulp",
+   "names": "tamarind",
+   "note": "Tamarind is in Worcestershire sauce"
+  },
+  {
+   "id": "bittermelon",
+   "band": 4,
+   "desc": "bitter melon, a long bumpy warty light-green gourd",
+   "names": "bitter melon, bitter gourd, karela, goya",
+   "note": "Bitter melon is the bitterest of all eaten vegetables",
+   "bg": "grey"
+  },
+  {
+   "id": "multimeter",
+   "band": 4,
+   "desc": "yellow digital multimeter with a dial and red and black probes",
+   "names": "multimeter, voltmeter, meter",
+   "note": "One multimeter measures volts, amps and ohms"
+  },
+  {
+   "id": "truffle",
+   "band": 4,
+   "desc": "black truffle, a knobbly dark lump with one slice cut off",
+   "names": "truffle, black truffle",
+   "note": "Pigs and dogs are trained to sniff out truffles underground"
+  },
+  {
+   "id": "aardvark",
+   "band": 4,
+   "desc": "aardvark standing side view, long snout, rabbit-like ears",
+   "names": "aardvark, antbear",
+   "note": "Aardvark means earth pig in Afrikaans"
+  },
+  {
+   "id": "praxinoscope",
+   "band": 5,
+   "desc": "praxinoscope, a spinning drum with picture strips and a ring of mirrors in the centre",
+   "names": "praxinoscope",
+   "note": "It used mirrors instead of slits to make pictures move"
+  },
+  {
+   "id": "guiro",
+   "band": 5,
+   "desc": "wooden gourd guiro with ridges and a scraper stick",
+   "names": "guiro, g\u00fciro",
+   "note": "The guiro is played by scraping a stick over its ridges"
+  },
+  {
+   "id": "olm",
+   "band": 5,
+   "desc": "olm, a pale pink blind cave salamander, side view",
+   "names": "olm, proteus, cave salamander",
+   "note": "An olm can go years without eating"
+  },
+  {
+   "id": "retort",
+   "band": 5,
+   "desc": "glass chemistry retort, a round flask with a long downward-bent neck",
+   "names": "retort",
+   "note": "Retorts were used by alchemists to distil substances"
+  },
+  {
+   "id": "kinetoscope",
+   "band": 6,
+   "desc": "Edison kinetoscope, a wooden cabinet with a viewing hole on top",
+   "names": "kinetoscope",
+   "note": "One person at a time watched films through its peephole"
+  }
+ ]
+}

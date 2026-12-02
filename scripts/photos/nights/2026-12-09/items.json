@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-09",
+ "items": [
+  {
+   "id": "crayon",
+   "band": 1,
+   "desc": "three wax crayons, red blue and yellow, with paper wrappers",
+   "names": "crayon, crayons, wax crayon",
+   "note": "Crayola's first box in 1903 had eight colours"
+  },
+  {
+   "id": "boot",
+   "band": 1,
+   "desc": "shiny yellow rubber rain boot (wellington)",
+   "names": "boot, rain boot, wellington, welly, gumboot, rubber boot",
+   "note": "Wellingtons are named after the Duke of Wellington"
+  },
+  {
+   "id": "bell",
+   "band": 1,
+   "desc": "polished brass hand bell with a black wooden handle",
+   "names": "bell, hand bell, handbell, school bell",
+   "note": "A bell's pitch depends on its size and the thickness of its rim"
+  },
+  {
+   "id": "scooter",
+   "band": 2,
+   "desc": "silver two-wheeled kick scooter with a T handlebar",
+   "names": "scooter, kick scooter, push scooter",
+   "note": "Kick scooters go back over 100 years, when children built them from boards"
+  },
+  {
+   "id": "ladybug",
+   "band": 2,
+   "desc": "red ladybug with black spots, wings closed, seen from above",
+   "names": "ladybug, ladybird, lady beetle",
+   "note": "A ladybug can eat about 5,000 aphids in its life"
+  },
+  {
+   "id": "kettle",
+   "band": 2,
+   "desc": "stainless steel stovetop whistling kettle",
+   "names": "kettle, tea kettle, whistling kettle",
+   "note": "The whistle comes from steam squeezing through two small holes"
+  },
+  {
+   "id": "ambulance",
+   "band": 2,
+   "desc": "white ambulance van with red stripes and lights on the roof",
+   "names": "ambulance",
+   "note": "Ambulance is often written backwards on the front, for drivers' mirrors"
+  },
+  {
+   "id": "camel",
+   "band": 2,
+   "desc": "two-humped Bactrian camel standing side view",
+   "names": "camel, bactrian camel",
+   "note": "A camel's humps store fat, not water"
+  },
+  {
+   "id": "thimble",
+   "band": 2,
+   "desc": "silver sewing thimble with a dimpled surface",
+   "names": "thimble",
+   "note": "Thimbles have been found in the ruins of Pompeii"
+  },
+  {
+   "id": "igloo",
+   "band": 2,
+   "desc": "snow-block igloo with a small entrance tunnel",
+   "names": "igloo",
+   "note": "Inside an igloo can be up to 40 degrees warmer than outside"
+  },
+  {
+   "id": "waffle",
+   "band": 3,
+   "desc": "Belgian waffle with strawberries and whipped cream",
+   "names": "waffle, belgian waffle",
+   "note": "Waffle comes from the old Dutch word for honeycomb"
+  },
+  {
+   "id": "churros",
+   "band": 3,
+   "desc": "three ridged churros dusted with sugar beside a small cup of chocolate",
+   "names": "churros, churro",
+   "note": "Churros may be named after the horns of churra sheep"
+  },
+  {
+   "id": "hamster",
+   "band": 3,
+   "desc": "golden hamster stuffing its cheeks, sitting up",
+   "names": "hamster, golden hamster",
+   "note": "A hamster's cheek pouches reach back to its shoulders"
+  },
+  {
+   "id": "turntable",
+   "band": 3,
+   "desc": "record player turntable with a black vinyl record and tonearm",
+   "names": "turntable, record player, ?gramophone",
+   "note": "A vinyl groove is one single spiral, a few hundred metres long"
+  },
+  {
+   "id": "nigiri",
+   "band": 3,
+   "desc": "two pieces of salmon nigiri sushi",
+   "names": "sushi, nigiri, salmon nigiri",
+   "note": "Sushi began as a way to preserve fish in fermented rice"
+  },
+  {
+   "id": "kiwifruit",
+   "band": 3,
+   "desc": "whole brown fuzzy kiwi fruit next to a cut half showing green flesh and black seeds",
+   "names": "kiwi, kiwifruit, kiwi fruit, chinese gooseberry",
+   "note": "Kiwi fruit were renamed after New Zealand's bird for export",
+   "bg": "grey"
+  },
+  {
+   "id": "swordfish",
+   "band": 3,
+   "desc": "swordfish leaping, long flat sword bill, side view",
+   "names": "swordfish, marlin",
+   "note": "Swordfish warm their eyes and brain to see better in cold water"
+  },
+  {
+   "id": "komodo",
+   "band": 4,
+   "desc": "Komodo dragon walking, side view, grey-brown scaly skin",
+   "names": "komodo dragon, komodo, monitor lizard",
+   "note": "Komodo dragons are the largest living lizards"
+  },
+  {
+   "id": "tabla",
+   "band": 4,
+   "desc": "pair of Indian tabla drums, one small wooden and one larger metal, with black centre patches",
+   "names": "tabla",
+   "note": "The black spot on each drumhead tunes its pitch"
+  },
+  {
+   "id": "tuningfork",
+   "band": 4,
+   "desc": "steel tuning fork, U-shaped prongs on a short stem",
+   "names": "tuning fork",
+   "note": "A tuning fork's tone is almost a pure note"
+  },
+  {
+   "id": "breadfruit",
+   "band": 4,
+   "desc": "whole breadfruit, round knobbly green fruit",
+   "names": "breadfruit",
+   "note": "Breadfruit tastes like freshly baked bread when roasted",
+   "bg": "grey"
+  },
+  {
+   "id": "instantcamera",
+   "band": 4,
+   "desc": "white instant camera with a printed photo sliding out the front",
+   "names": "instant camera, polaroid, polaroid camera, ?camera",
+   "note": "The first instant camera went on sale in 1948"
+  },
+  {
+   "id": "celeriac",
+   "band": 4,
+   "desc": "celeriac root, knobbly pale bulb with stalks cut off",
+   "names": "celeriac, celery root",
+   "note": "Celeriac is the root of a kind of celery"
+  },
+  {
+   "id": "telegraphkey",
+   "band": 4,
+   "desc": "brass Morse telegraph key on a wooden base",
+   "names": "telegraph key, morse key, telegraph, morse code key",
+   "note": "The first long telegraph message, in 1844, read What hath God wrought"
+  },
+  {
+   "id": "alembic",
+   "band": 5,
+   "desc": "copper alembic still with a pot base and a long swan-neck pipe",
+   "names": "alembic, still, pot still, distiller",
+   "note": "Alembic comes from the Arabic al-anbiq"
+  },
+  {
+   "id": "takahe",
+   "band": 5,
+   "desc": "takahe, a plump flightless blue-green bird with a big red beak",
+   "names": "takahe, takah\u0113",
+   "note": "Thought extinct, the takahe was rediscovered in 1948",
+   "bg": "grey"
+  },
+  {
+   "id": "hoatzin",
+   "band": 5,
+   "desc": "hoatzin bird, blue face, red eyes, spiky orange crest",
+   "names": "hoatzin, stinkbird",
+   "note": "Hoatzin chicks have claws on their wings"
+  },
+  {
+   "id": "lorgnette",
+   "band": 5,
+   "desc": "gold lorgnette, eyeglasses on a handle",
+   "names": "lorgnette, opera glasses, ?glasses",
+   "note": "You held them up instead of wearing them"
+  },
+  {
+   "id": "theorbo",
+   "band": 6,
+   "desc": "theorbo, a lute with a very long neck and a second pegbox for bass strings",
+   "names": "theorbo, chitarrone, ?lute",
+   "note": "The theorbo's neck can be almost 2 metres long"
+  }
+ ]
+}

@@ -1,0 +1,210 @@
+{
+ "date": "2026-12-08",
+ "items": [
+  {
+   "id": "dog",
+   "band": 1,
+   "desc": "golden retriever dog sitting, three-quarter view",
+   "names": "dog, golden retriever, retriever, puppy",
+   "note": "A dog's nose print is as unique as a fingerprint"
+  },
+  {
+   "id": "shark",
+   "band": 1,
+   "desc": "great white shark swimming side view, grey back and white belly, mouth slightly open",
+   "names": "shark, great white, great white shark",
+   "note": "Sharks keep replacing their teeth all their lives"
+  },
+  {
+   "id": "butterfly",
+   "band": 1,
+   "desc": "orange and black monarch butterfly with wings spread, seen from above",
+   "names": "butterfly, monarch, monarch butterfly",
+   "note": "Monarchs fly up to 4,000 km to spend the winter in Mexico"
+  },
+  {
+   "id": "feather",
+   "band": 2,
+   "desc": "long white and grey goose feather",
+   "names": "feather, quill feather",
+   "note": "Feathers are made of keratin, like hair and claws"
+  },
+  {
+   "id": "puzzlepiece",
+   "band": 2,
+   "desc": "single blue jigsaw puzzle piece with two knobs",
+   "names": "jigsaw piece, puzzle piece, jigsaw puzzle piece, jigsaw",
+   "note": "Jigsaws began as wooden maps used to teach geography"
+  },
+  {
+   "id": "bulldozer",
+   "band": 2,
+   "desc": "yellow bulldozer with a big front blade and crawler tracks",
+   "names": "bulldozer, dozer, ?tractor",
+   "note": "Bulldozers run on tracks to spread their weight on soft ground"
+  },
+  {
+   "id": "hairbrush",
+   "band": 2,
+   "desc": "wooden paddle hairbrush with black bristles",
+   "names": "hairbrush, hair brush, brush",
+   "note": "Brushes once used boar bristles"
+  },
+  {
+   "id": "trafficlight",
+   "band": 2,
+   "desc": "traffic light with red, amber and green lamps, red lit",
+   "names": "traffic light, traffic lights, stoplight, traffic signal",
+   "note": "The first traffic light, in London in 1868, ran on gas",
+   "bg": "grey"
+  },
+  {
+   "id": "squirrel",
+   "band": 2,
+   "desc": "red squirrel sitting up holding a nut, fluffy tail curled",
+   "names": "squirrel, red squirrel",
+   "note": "Squirrels forget where they buried many of their nuts, planting trees"
+  },
+  {
+   "id": "robot",
+   "band": 2,
+   "desc": "vintage tin toy robot, silver with red details, standing",
+   "names": "robot, toy robot",
+   "note": "The word robot comes from a 1920 Czech play"
+  },
+  {
+   "id": "squid",
+   "band": 3,
+   "desc": "red squid with long tentacles trailing, side view",
+   "names": "squid, calamari",
+   "note": "Giant squid have the largest eyes in the animal kingdom"
+  },
+  {
+   "id": "bowlerhat",
+   "band": 3,
+   "desc": "black bowler hat",
+   "names": "bowler hat, bowler, derby",
+   "note": "The bowler was designed in 1849 for gamekeepers to guard against branches"
+  },
+  {
+   "id": "megaphone",
+   "band": 3,
+   "desc": "red and white handheld electric megaphone",
+   "names": "megaphone, bullhorn, loudhailer, loud hailer",
+   "note": "Before electricity, megaphones were simple cones"
+  },
+  {
+   "id": "trombone",
+   "band": 3,
+   "desc": "brass trombone with its long slide, side view",
+   "names": "trombone",
+   "note": "The trombone changes notes by sliding, not by valves"
+  },
+  {
+   "id": "beaver",
+   "band": 3,
+   "desc": "brown beaver sitting, showing its flat scaly tail and orange teeth",
+   "names": "beaver",
+   "note": "A beaver's teeth are orange because they contain iron"
+  },
+  {
+   "id": "fig",
+   "band": 3,
+   "desc": "whole purple fig next to a cut half showing pink seedy flesh",
+   "names": "fig, figs",
+   "note": "Figs are flowers turned inside out"
+  },
+  {
+   "id": "bbqgrill",
+   "band": 3,
+   "desc": "black round kettle barbecue grill on three legs, lid on",
+   "names": "barbecue, bbq, grill, barbecue grill, kettle grill",
+   "note": "The kettle grill was invented in 1952 from a buoy"
+  },
+  {
+   "id": "mandrill",
+   "band": 4,
+   "desc": "mandrill monkey sitting, bright red and blue face",
+   "names": "mandrill, baboon",
+   "note": "Mandrills are the largest monkeys"
+  },
+  {
+   "id": "okra",
+   "band": 4,
+   "desc": "three okra pods",
+   "names": "okra, ladies' fingers, gumbo",
+   "note": "Okra seeds can be roasted as a coffee substitute",
+   "bg": "grey"
+  },
+  {
+   "id": "spoonbill",
+   "band": 4,
+   "desc": "roseate spoonbill, pink wading bird with a flat spoon-shaped bill",
+   "names": "spoonbill, roseate spoonbill",
+   "note": "Spoonbills sweep their bills side to side to find food"
+  },
+  {
+   "id": "wok",
+   "band": 4,
+   "desc": "black carbon steel wok with a wooden handle",
+   "names": "wok",
+   "note": "A wok's round bottom lets you cook with a small amount of oil"
+  },
+  {
+   "id": "cocktailshaker",
+   "band": 4,
+   "desc": "stainless steel cocktail shaker with a cap",
+   "names": "cocktail shaker, shaker",
+   "note": "Shaking chills a drink and adds air"
+  },
+  {
+   "id": "protractor",
+   "band": 4,
+   "desc": "clear plastic half-circle protractor with degree markings",
+   "names": "protractor",
+   "note": "Protractors measure angles in degrees, 180 of them in a half circle"
+  },
+  {
+   "id": "atlasmoth",
+   "band": 4,
+   "desc": "atlas moth with huge reddish-brown wings spread",
+   "names": "atlas moth, moth",
+   "note": "Adult atlas moths have no mouths and live only about a week"
+  },
+  {
+   "id": "spinningjenny",
+   "band": 5,
+   "desc": "spinning jenny, a wooden frame with a big wheel and a row of spindles",
+   "names": "spinning jenny",
+   "note": "It let one worker spin eight threads at once"
+  },
+  {
+   "id": "magiclantern",
+   "band": 5,
+   "desc": "brass and wood magic lantern projector with a chimney on top and a lens at the front",
+   "names": "magic lantern, lantern projector",
+   "note": "Magic lanterns projected pictures painted on glass"
+  },
+  {
+   "id": "bodhran",
+   "band": 5,
+   "desc": "Irish bodhran frame drum with a small double-ended stick",
+   "names": "bodhran, bodhr\u00e1n, frame drum",
+   "note": "It's played with a double-ended stick"
+  },
+  {
+   "id": "nyckelharpa",
+   "band": 5,
+   "desc": "Swedish nyckelharpa, a bowed fiddle with rows of wooden keys along its neck",
+   "names": "nyckelharpa, keyed fiddle",
+   "note": "The nyckelharpa has been played in Sweden for about 600 years"
+  },
+  {
+   "id": "aquamanile",
+   "band": 6,
+   "desc": "bronze medieval aquamanile shaped like a lion with a spout",
+   "names": "aquamanile",
+   "note": "Used for washing hands at the table"
+  }
+ ]
+}

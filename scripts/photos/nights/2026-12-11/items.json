@@ -1,0 +1,210 @@
+{
+ "date": "2026-12-11",
+ "items": [
+  {
+   "id": "balloon",
+   "band": 1,
+   "desc": "single shiny red party balloon on a curly white ribbon",
+   "names": "balloon, party balloon",
+   "note": "The first rubber balloons were made by Michael Faraday in 1824 for experiments"
+  },
+  {
+   "id": "tomato",
+   "band": 1,
+   "desc": "ripe red tomato with its green leafy top",
+   "names": "tomato",
+   "note": "Botanically a tomato is a berry"
+  },
+  {
+   "id": "sock",
+   "band": 1,
+   "desc": "striped wool sock, red and white stripes, lying flat",
+   "names": "sock, stocking",
+   "note": "Socks were first made from matted animal hair"
+  },
+  {
+   "id": "tricycle",
+   "band": 2,
+   "desc": "child's red tricycle with a big front wheel",
+   "names": "tricycle, trike",
+   "note": "Tricycles were popular with adults in the 1880s"
+  },
+  {
+   "id": "ladle",
+   "band": 2,
+   "desc": "stainless steel soup ladle",
+   "names": "ladle, soup ladle",
+   "note": "A ladle's long handle keeps hands away from hot pots"
+  },
+  {
+   "id": "crocodile",
+   "band": 2,
+   "desc": "crocodile lying side view, long snout with teeth showing",
+   "names": "crocodile, croc, ?alligator",
+   "note": "A crocodile cannot stick its tongue out",
+   "bg": "grey"
+  },
+  {
+   "id": "scallopshell",
+   "band": 2,
+   "desc": "pinkish-orange ribbed scallop seashell",
+   "names": "shell, seashell, scallop, scallop shell",
+   "note": "Scallops have up to 200 small eyes along their shell's edge"
+  },
+  {
+   "id": "taco",
+   "band": 2,
+   "desc": "crunchy taco with beef, lettuce, cheese and tomato",
+   "names": "taco",
+   "note": "Taco originally meant a plug or wad"
+  },
+  {
+   "id": "hairdryer",
+   "band": 2,
+   "desc": "pink handheld hair dryer, side view",
+   "names": "hair dryer, hairdryer, blow dryer, blowdryer",
+   "note": "Early hair dryers were adapted from vacuum cleaners"
+  },
+  {
+   "id": "dice",
+   "band": 2,
+   "desc": "pair of white dice with black pips, one tilted",
+   "names": "dice, die",
+   "note": "Opposite faces of a die always add up to seven"
+  },
+  {
+   "id": "paintroller",
+   "band": 3,
+   "desc": "paint roller with a wooden handle, covered in sky-blue paint",
+   "names": "paint roller, roller",
+   "note": "The paint roller was invented in Canada in 1940"
+  },
+  {
+   "id": "radish",
+   "band": 3,
+   "desc": "bunch of three red radishes with green leaves",
+   "names": "radish, radishes",
+   "note": "Radishes can grow from seed to harvest in under a month"
+  },
+  {
+   "id": "otter",
+   "band": 3,
+   "desc": "river otter floating on its back",
+   "names": "otter, sea otter, river otter",
+   "note": "Sea otters hold hands while they sleep so they don't drift apart"
+  },
+  {
+   "id": "bowtie",
+   "band": 3,
+   "desc": "red silk bow tie, tied",
+   "names": "bow tie, bowtie",
+   "note": "Bow ties may come from scarves worn by Croatian soldiers in the 1600s"
+  },
+  {
+   "id": "bison",
+   "band": 3,
+   "desc": "American bison standing side view with its big shaggy hump",
+   "names": "bison, buffalo, american bison",
+   "note": "Bison can run at over 55 km per hour"
+  },
+  {
+   "id": "meerkat",
+   "band": 3,
+   "desc": "meerkat standing upright on its hind legs, looking alert",
+   "names": "meerkat, suricate",
+   "note": "Meerkats take turns standing guard"
+  },
+  {
+   "id": "snowshoes",
+   "band": 3,
+   "desc": "pair of wooden-framed snowshoes with leather webbing",
+   "names": "snowshoes, snowshoe",
+   "note": "Snowshoes spread your weight so you don't sink"
+  },
+  {
+   "id": "solderingiron",
+   "band": 4,
+   "desc": "soldering iron with a blue grip resting in a coiled metal stand",
+   "names": "soldering iron",
+   "note": "Solder melts at about 180 to 230 \u00b0C"
+  },
+  {
+   "id": "pager",
+   "band": 4,
+   "desc": "black pager with a small screen and a belt clip",
+   "names": "pager, beeper",
+   "note": "Doctors still use pagers in many hospitals"
+  },
+  {
+   "id": "kakapo",
+   "band": 4,
+   "desc": "kakapo, a large flightless green parrot",
+   "names": "kakapo, owl parrot, ?parrot",
+   "note": "The kakapo is the world's heaviest parrot",
+   "bg": "grey"
+  },
+  {
+   "id": "binturong",
+   "band": 4,
+   "desc": "binturong (bearcat), shaggy black fur, long tail, on a branch",
+   "names": "binturong, bearcat",
+   "note": "Binturongs smell like buttered popcorn"
+  },
+  {
+   "id": "tortillapress",
+   "band": 4,
+   "desc": "cast iron tortilla press, open",
+   "names": "tortilla press",
+   "note": "A press flattens a ball of masa into an even round"
+  },
+  {
+   "id": "applepeeler",
+   "band": 4,
+   "desc": "cast iron hand-crank apple peeler with an apple on the spike",
+   "names": "apple peeler, peeler, apple corer",
+   "note": "It peels, cores and slices an apple in one turn"
+  },
+  {
+   "id": "coconutcrab",
+   "band": 4,
+   "desc": "large orange-blue coconut crab",
+   "names": "coconut crab, robber crab, ?crab",
+   "note": "The coconut crab is the largest land invertebrate"
+  },
+  {
+   "id": "fossa",
+   "band": 5,
+   "desc": "fossa, a slender cat-like reddish-brown mammal from Madagascar, side view",
+   "names": "fossa",
+   "note": "The fossa is Madagascar's largest predator"
+  },
+  {
+   "id": "tenrec",
+   "band": 5,
+   "desc": "lowland streaked tenrec, small spiny black and yellow striped mammal",
+   "names": "tenrec, streaked tenrec",
+   "note": "Streaked tenrecs talk by rubbing quills together"
+  },
+  {
+   "id": "hornbook",
+   "band": 5,
+   "desc": "hornbook, a small wooden paddle with a printed alphabet sheet under clear horn",
+   "names": "hornbook, horn book",
+   "note": "Children learned their letters from them"
+  },
+  {
+   "id": "crookestube",
+   "band": 5,
+   "desc": "Crookes tube, a glass vacuum tube with a Maltese cross inside and electrodes at each end",
+   "names": "crookes tube, cathode ray tube",
+   "note": "Experiments with these led to the discovery of X-rays"
+  },
+  {
+   "id": "differenceengine",
+   "band": 6,
+   "desc": "Babbage difference engine, brass columns of numbered wheels in a frame",
+   "names": "difference engine, babbage engine, babbage machine",
+   "note": "Charles Babbage designed it in the 1820s to compute tables"
+  }
+ ]
+}

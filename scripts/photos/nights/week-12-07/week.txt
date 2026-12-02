@@ -1,0 +1,204 @@
+# date | band (1 Moon 2 Planet 3 Comet 4 Nebula 5 Black Hole 6 Singularity) | id | what to draw | names (?word = too vague, asks "what kind of ...?") | note | bg (grey = not on green, for green objects)
+2026-12-07|1|turtle|green sea turtle swimming, flippers spread, seen from above|turtle, sea turtle, green turtle|Sea turtles return to the beach where they hatched to lay their eggs|grey
+2026-12-07|1|mug|plain blue ceramic coffee mug with a round handle|mug, coffee mug, cup|The mug shape has been made for over 7,000 years|
+2026-12-07|1|snowman|classic snowman of three snowballs with a carrot nose, coal eyes, a red scarf and stick arms|snowman, snow man|The oldest known picture of a snowman is from a book of hours around 1380|
+2026-12-07|2|acorn|brown acorn with its textured cap|acorn|A big oak can drop 10,000 acorns in a good year|
+2026-12-07|2|treasurechest|wooden pirate treasure chest, lid open, full of gold coins and jewels|treasure chest, chest, treasure|Real pirates rarely buried treasure; most spent it|
+2026-12-07|2|rhinoceros|grey white rhinoceros standing side view with two horns|rhinoceros, rhino, white rhino|A rhino's horn is made of keratin, like your fingernails|
+2026-12-07|2|paperclip|large silver paper clip, slightly angled|paper clip, paperclip|The classic double-loop design is called the Gem clip|
+2026-12-07|2|bathtub|white clawfoot bathtub with brass feet|bathtub, bath, tub, clawfoot tub|Clawfoot tubs were popular in the late 1800s|
+2026-12-07|2|coconut|whole brown hairy coconut next to one cracked half with white flesh|coconut|A coconut can float across oceans and still sprout|
+2026-12-07|2|piggybank|pink ceramic piggy bank with a coin slot on its back|piggy bank, piggybank, money box|Piggy banks may come from pygg, an orange clay used for jars|
+2026-12-07|3|phonebooth|red British telephone box|phone booth, telephone box, phone box, telephone booth, red phone box|The red phone box was designed by Giles Gilbert Scott|
+2026-12-07|3|fireextinguisher|red fire extinguisher with a black hose|fire extinguisher, extinguisher|Extinguishers are colour coded for different kinds of fires|
+2026-12-07|3|swissknife|red Swiss army knife with blades and tools fanned open|swiss army knife, pocket knife, penknife, multitool|The Swiss Army first ordered these knives in 1891|
+2026-12-07|3|moose|bull moose with huge flat antlers, side view|moose, elk|A moose's antlers can span nearly 2 metres|
+2026-12-07|3|birdhouse|wooden birdhouse with a round hole and a little perch, on a short pole|birdhouse, bird house, nest box, nesting box|The size of the hole decides which birds can move in|
+2026-12-07|3|clarinet|black clarinet with silver keys, standing|clarinet|The clarinet's sound comes from a single reed|
+2026-12-07|3|pressurecooker|stainless steel pressure cooker with a locking lid and handle|pressure cooker|Higher pressure lets water boil hotter, so food cooks faster|
+2026-12-07|4|staranise|several star anise pods, brown star-shaped spice|star anise, anise|Star anise is a key flavour in Chinese five spice|
+2026-12-07|4|custardapple|custard apple (sugar apple) cut open showing white flesh and black seeds|custard apple, sugar apple, sweetsop, cherimoya|Each segment of a sugar apple holds one seed|grey
+2026-12-07|4|tamarind|several brown tamarind pods, one cracked open showing sticky brown pulp|tamarind|Tamarind is in Worcestershire sauce|
+2026-12-07|4|bittermelon|bitter melon, a long bumpy warty light-green gourd|bitter melon, bitter gourd, karela, goya|Bitter melon is the bitterest of all eaten vegetables|grey
+2026-12-07|4|multimeter|yellow digital multimeter with a dial and red and black probes|multimeter, voltmeter, meter|One multimeter measures volts, amps and ohms|
+2026-12-07|4|truffle|black truffle, a knobbly dark lump with one slice cut off|truffle, black truffle|Pigs and dogs are trained to sniff out truffles underground|
+2026-12-07|4|aardvark|aardvark standing side view, long snout, rabbit-like ears|aardvark, antbear|Aardvark means earth pig in Afrikaans|
+2026-12-07|5|praxinoscope|praxinoscope, a spinning drum with picture strips and a ring of mirrors in the centre|praxinoscope|It used mirrors instead of slits to make pictures move|
+2026-12-07|5|guiro|wooden gourd guiro with ridges and a scraper stick|guiro, güiro|The guiro is played by scraping a stick over its ridges|
+2026-12-07|5|olm|olm, a pale pink blind cave salamander, side view|olm, proteus, cave salamander|An olm can go years without eating|
+2026-12-07|5|retort|glass chemistry retort, a round flask with a long downward-bent neck|retort|Retorts were used by alchemists to distil substances|
+2026-12-07|6|kinetoscope|Edison kinetoscope, a wooden cabinet with a viewing hole on top|kinetoscope|One person at a time watched films through its peephole|
+2026-12-08|1|dog|golden retriever dog sitting, three-quarter view|dog, golden retriever, retriever, puppy|A dog's nose print is as unique as a fingerprint|
+2026-12-08|1|shark|great white shark swimming side view, grey back and white belly, mouth slightly open|shark, great white, great white shark|Sharks keep replacing their teeth all their lives|
+2026-12-08|1|butterfly|orange and black monarch butterfly with wings spread, seen from above|butterfly, monarch, monarch butterfly|Monarchs fly up to 4,000 km to spend the winter in Mexico|
+2026-12-08|2|feather|long white and grey goose feather|feather, quill feather|Feathers are made of keratin, like hair and claws|
+2026-12-08|2|puzzlepiece|single blue jigsaw puzzle piece with two knobs|jigsaw piece, puzzle piece, jigsaw puzzle piece, jigsaw|Jigsaws began as wooden maps used to teach geography|
+2026-12-08|2|bulldozer|yellow bulldozer with a big front blade and crawler tracks|bulldozer, dozer, ?tractor|Bulldozers run on tracks to spread their weight on soft ground|
+2026-12-08|2|hairbrush|wooden paddle hairbrush with black bristles|hairbrush, hair brush, brush|Brushes once used boar bristles|
+2026-12-08|2|trafficlight|traffic light with red, amber and green lamps, red lit|traffic light, traffic lights, stoplight, traffic signal|The first traffic light, in London in 1868, ran on gas|grey
+2026-12-08|2|squirrel|red squirrel sitting up holding a nut, fluffy tail curled|squirrel, red squirrel|Squirrels forget where they buried many of their nuts, planting trees|
+2026-12-08|2|robot|vintage tin toy robot, silver with red details, standing|robot, toy robot|The word robot comes from a 1920 Czech play|
+2026-12-08|3|squid|red squid with long tentacles trailing, side view|squid, calamari|Giant squid have the largest eyes in the animal kingdom|
+2026-12-08|3|bowlerhat|black bowler hat|bowler hat, bowler, derby|The bowler was designed in 1849 for gamekeepers to guard against branches|
+2026-12-08|3|megaphone|red and white handheld electric megaphone|megaphone, bullhorn, loudhailer, loud hailer|Before electricity, megaphones were simple cones|
+2026-12-08|3|trombone|brass trombone with its long slide, side view|trombone|The trombone changes notes by sliding, not by valves|
+2026-12-08|3|beaver|brown beaver sitting, showing its flat scaly tail and orange teeth|beaver|A beaver's teeth are orange because they contain iron|
+2026-12-08|3|fig|whole purple fig next to a cut half showing pink seedy flesh|fig, figs|Figs are flowers turned inside out|
+2026-12-08|3|bbqgrill|black round kettle barbecue grill on three legs, lid on|barbecue, bbq, grill, barbecue grill, kettle grill|The kettle grill was invented in 1952 from a buoy|
+2026-12-08|4|mandrill|mandrill monkey sitting, bright red and blue face|mandrill, baboon|Mandrills are the largest monkeys|
+2026-12-08|4|okra|three okra pods|okra, ladies' fingers, gumbo|Okra seeds can be roasted as a coffee substitute|grey
+2026-12-08|4|spoonbill|roseate spoonbill, pink wading bird with a flat spoon-shaped bill|spoonbill, roseate spoonbill|Spoonbills sweep their bills side to side to find food|
+2026-12-08|4|wok|black carbon steel wok with a wooden handle|wok|A wok's round bottom lets you cook with a small amount of oil|
+2026-12-08|4|cocktailshaker|stainless steel cocktail shaker with a cap|cocktail shaker, shaker|Shaking chills a drink and adds air|
+2026-12-08|4|protractor|clear plastic half-circle protractor with degree markings|protractor|Protractors measure angles in degrees, 180 of them in a half circle|
+2026-12-08|4|atlasmoth|atlas moth with huge reddish-brown wings spread|atlas moth, moth|Adult atlas moths have no mouths and live only about a week|
+2026-12-08|5|spinningjenny|spinning jenny, a wooden frame with a big wheel and a row of spindles|spinning jenny|It let one worker spin eight threads at once|
+2026-12-08|5|magiclantern|brass and wood magic lantern projector with a chimney on top and a lens at the front|magic lantern, lantern projector|Magic lanterns projected pictures painted on glass|
+2026-12-08|5|bodhran|Irish bodhran frame drum with a small double-ended stick|bodhran, bodhrán, frame drum|It's played with a double-ended stick|
+2026-12-08|5|nyckelharpa|Swedish nyckelharpa, a bowed fiddle with rows of wooden keys along its neck|nyckelharpa, keyed fiddle|The nyckelharpa has been played in Sweden for about 600 years|
+2026-12-08|6|aquamanile|bronze medieval aquamanile shaped like a lion with a spout|aquamanile|Used for washing hands at the table|
+2026-12-09|1|crayon|three wax crayons, red blue and yellow, with paper wrappers|crayon, crayons, wax crayon|Crayola's first box in 1903 had eight colours|
+2026-12-09|1|boot|shiny yellow rubber rain boot (wellington)|boot, rain boot, wellington, welly, gumboot, rubber boot|Wellingtons are named after the Duke of Wellington|
+2026-12-09|1|bell|polished brass hand bell with a black wooden handle|bell, hand bell, handbell, school bell|A bell's pitch depends on its size and the thickness of its rim|
+2026-12-09|2|scooter|silver two-wheeled kick scooter with a T handlebar|scooter, kick scooter, push scooter|Kick scooters go back over 100 years, when children built them from boards|
+2026-12-09|2|ladybug|red ladybug with black spots, wings closed, seen from above|ladybug, ladybird, lady beetle|A ladybug can eat about 5,000 aphids in its life|
+2026-12-09|2|kettle|stainless steel stovetop whistling kettle|kettle, tea kettle, whistling kettle|The whistle comes from steam squeezing through two small holes|
+2026-12-09|2|ambulance|white ambulance van with red stripes and lights on the roof|ambulance|Ambulance is often written backwards on the front, for drivers' mirrors|
+2026-12-09|2|camel|two-humped Bactrian camel standing side view|camel, bactrian camel|A camel's humps store fat, not water|
+2026-12-09|2|thimble|silver sewing thimble with a dimpled surface|thimble|Thimbles have been found in the ruins of Pompeii|
+2026-12-09|2|igloo|snow-block igloo with a small entrance tunnel|igloo|Inside an igloo can be up to 40 degrees warmer than outside|
+2026-12-09|3|waffle|Belgian waffle with strawberries and whipped cream|waffle, belgian waffle|Waffle comes from the old Dutch word for honeycomb|
+2026-12-09|3|churros|three ridged churros dusted with sugar beside a small cup of chocolate|churros, churro|Churros may be named after the horns of churra sheep|
+2026-12-09|3|hamster|golden hamster stuffing its cheeks, sitting up|hamster, golden hamster|A hamster's cheek pouches reach back to its shoulders|
+2026-12-09|3|turntable|record player turntable with a black vinyl record and tonearm|turntable, record player, ?gramophone|A vinyl groove is one single spiral, a few hundred metres long|
+2026-12-09|3|nigiri|two pieces of salmon nigiri sushi|sushi, nigiri, salmon nigiri|Sushi began as a way to preserve fish in fermented rice|
+2026-12-09|3|kiwifruit|whole brown fuzzy kiwi fruit next to a cut half showing green flesh and black seeds|kiwi, kiwifruit, kiwi fruit, chinese gooseberry|Kiwi fruit were renamed after New Zealand's bird for export|grey
+2026-12-09|3|swordfish|swordfish leaping, long flat sword bill, side view|swordfish, marlin|Swordfish warm their eyes and brain to see better in cold water|
+2026-12-09|4|komodo|Komodo dragon walking, side view, grey-brown scaly skin|komodo dragon, komodo, monitor lizard|Komodo dragons are the largest living lizards|
+2026-12-09|4|tabla|pair of Indian tabla drums, one small wooden and one larger metal, with black centre patches|tabla|The black spot on each drumhead tunes its pitch|
+2026-12-09|4|tuningfork|steel tuning fork, U-shaped prongs on a short stem|tuning fork|A tuning fork's tone is almost a pure note|
+2026-12-09|4|breadfruit|whole breadfruit, round knobbly green fruit|breadfruit|Breadfruit tastes like freshly baked bread when roasted|grey
+2026-12-09|4|instantcamera|white instant camera with a printed photo sliding out the front|instant camera, polaroid, polaroid camera, ?camera|The first instant camera went on sale in 1948|
+2026-12-09|4|celeriac|celeriac root, knobbly pale bulb with stalks cut off|celeriac, celery root|Celeriac is the root of a kind of celery|
+2026-12-09|4|telegraphkey|brass Morse telegraph key on a wooden base|telegraph key, morse key, telegraph, morse code key|The first long telegraph message, in 1844, read What hath God wrought|
+2026-12-09|5|alembic|copper alembic still with a pot base and a long swan-neck pipe|alembic, still, pot still, distiller|Alembic comes from the Arabic al-anbiq|
+2026-12-09|5|takahe|takahe, a plump flightless blue-green bird with a big red beak|takahe, takahē|Thought extinct, the takahe was rediscovered in 1948|grey
+2026-12-09|5|hoatzin|hoatzin bird, blue face, red eyes, spiky orange crest|hoatzin, stinkbird|Hoatzin chicks have claws on their wings|
+2026-12-09|5|lorgnette|gold lorgnette, eyeglasses on a handle|lorgnette, opera glasses, ?glasses|You held them up instead of wearing them|
+2026-12-09|6|theorbo|theorbo, a lute with a very long neck and a second pegbox for bass strings|theorbo, chitarrone, ?lute|The theorbo's neck can be almost 2 metres long|
+2026-12-10|1|wristwatch|silver analog wristwatch with a white face and a brown leather strap|watch, wristwatch, wrist watch|Wristwatches caught on with soldiers in the First World War|
+2026-12-10|1|fork|stainless steel dinner fork with four tines, angled view|fork, dinner fork|Forks took centuries to catch on in Europe; many thought them fussy|
+2026-12-10|1|elephant|grey African elephant standing side view with big ears and curved tusks|elephant, african elephant|An elephant's trunk has tens of thousands of muscles|
+2026-12-10|2|toothpaste|tube of toothpaste with a stripe of white and blue paste squeezed out|toothpaste, toothpaste tube|Ancient Egyptians cleaned their teeth with a powder of ash and eggshell|
+2026-12-10|2|goldfishbowl|round glass goldfish bowl with one orange goldfish|goldfish bowl, fishbowl, goldfish, fish bowl|Goldfish were first bred in China over 1,000 years ago|
+2026-12-10|2|sandbucket|red plastic beach bucket full of sand with a yellow spade stuck in it|bucket and spade, bucket, pail, sand bucket, spade|Seaside buckets and spades became popular in Victorian times|
+2026-12-10|2|skis|pair of red downhill skis with ski poles crossed in front|skis, ski, skiing|The oldest skis found are about 8,000 years old|
+2026-12-10|2|safetypin|large silver safety pin, closed|safety pin|The safety pin was invented in 1849 by Walter Hunt to pay a debt|
+2026-12-10|2|croissant|golden flaky croissant|croissant|The croissant comes from the Austrian kipferl|
+2026-12-10|2|hotdog|hot dog in a bun with a line of yellow mustard|hot dog, hotdog, frankfurter|Frankfurters are named after Frankfurt|
+2026-12-10|3|llama|white and brown llama standing side view|llama, alpaca|Llamas hum to each other|
+2026-12-10|3|vhstape|black VHS video cassette, three-quarter view|vhs, vhs tape, videotape, video cassette, video tape|A VHS tape holds about 250 metres of tape|
+2026-12-10|3|oilcan|small metal oil can with a long thin spout|oil can, oilcan, oiler|Pressing the base pumps out a single drop of oil|
+2026-12-10|3|lifebuoy|red and white ring lifebuoy with a rope around it|life buoy, lifebuoy, life ring, life preserver, ring buoy|Lifebuoys are often red or orange so they show up in water|
+2026-12-10|3|vendingmachine|red drink vending machine with rows of bottles behind glass|vending machine|The first vending machine, around 50 AD, dispensed holy water|
+2026-12-10|3|crowbar|black iron crowbar with a curved claw end|crowbar, pry bar, wrecking bar|A crowbar's claw end looks like a crow's foot|
+2026-12-10|3|rake|garden leaf rake with a wooden handle and metal tines|rake, leaf rake, garden rake|Rakes have barely changed in over 2,000 years|
+2026-12-10|4|cottonboll|open cotton boll with fluffy white cotton on a dried stem|cotton, cotton boll, cotton plant|Each boll holds about 30 seeds wrapped in fibre|
+2026-12-10|4|cuttlefish|cuttlefish with a striped mottled body and fin skirt|cuttlefish, cuttle|Cuttlefish can change colour in under a second|
+2026-12-10|4|rhinobeetle|black rhinoceros beetle with a long horn|rhinoceros beetle, rhino beetle, hercules beetle, beetle|Rhinoceros beetles can lift many times their own weight|
+2026-12-10|4|eggbeater|hand-crank rotary egg beater with two metal whisks|egg beater, eggbeater, hand mixer, rotary whisk, ?whisk|The rotary egg beater was patented in the 1850s|
+2026-12-10|4|walkman|blue portable cassette player with orange-foam headphones|walkman, cassette player, personal stereo|The Walkman first went on sale in 1979|
+2026-12-10|4|caliper|stainless steel vernier caliper|caliper, calliper, vernier caliper, calipers|A vernier scale reads a tenth of a millimetre by lining up marks|
+2026-12-10|4|washboard|wooden washboard with a ribbed metal surface|washboard, wash board, scrubbing board|Washboards later became instruments in skiffle and zydeco bands|
+2026-12-10|5|dulcimer|hammered dulcimer, a trapezoid box with many strings and two small hammers|hammered dulcimer, dulcimer, cimbalom, santur|It's an ancestor of the piano|
+2026-12-10|5|leydenjar|Leyden jar, a glass jar coated in metal foil with a brass rod and ball through the cork|leyden jar, capacitor|The Leyden jar was the first way to store electricity, in 1745|
+2026-12-10|5|tufteddeer|tufted deer with a dark tuft on its forehead and small fangs|tufted deer, deer|Tufted deer males have long fang-like teeth|
+2026-12-10|5|shakuhachi|Japanese shakuhachi bamboo flute|shakuhachi, bamboo flute|Zen monks played it as a form of meditation|
+2026-12-10|6|calliope|red and gold steam calliope with a row of brass whistles on top|calliope, steam organ|A calliope can be heard for miles|
+2026-12-11|1|balloon|single shiny red party balloon on a curly white ribbon|balloon, party balloon|The first rubber balloons were made by Michael Faraday in 1824 for experiments|
+2026-12-11|1|tomato|ripe red tomato with its green leafy top|tomato|Botanically a tomato is a berry|
+2026-12-11|1|sock|striped wool sock, red and white stripes, lying flat|sock, stocking|Socks were first made from matted animal hair|
+2026-12-11|2|tricycle|child's red tricycle with a big front wheel|tricycle, trike|Tricycles were popular with adults in the 1880s|
+2026-12-11|2|ladle|stainless steel soup ladle|ladle, soup ladle|A ladle's long handle keeps hands away from hot pots|
+2026-12-11|2|crocodile|crocodile lying side view, long snout with teeth showing|crocodile, croc, ?alligator|A crocodile cannot stick its tongue out|grey
+2026-12-11|2|scallopshell|pinkish-orange ribbed scallop seashell|shell, seashell, scallop, scallop shell|Scallops have up to 200 small eyes along their shell's edge|
+2026-12-11|2|taco|crunchy taco with beef, lettuce, cheese and tomato|taco|Taco originally meant a plug or wad|
+2026-12-11|2|hairdryer|pink handheld hair dryer, side view|hair dryer, hairdryer, blow dryer, blowdryer|Early hair dryers were adapted from vacuum cleaners|
+2026-12-11|2|dice|pair of white dice with black pips, one tilted|dice, die|Opposite faces of a die always add up to seven|
+2026-12-11|3|paintroller|paint roller with a wooden handle, covered in sky-blue paint|paint roller, roller|The paint roller was invented in Canada in 1940|
+2026-12-11|3|radish|bunch of three red radishes with green leaves|radish, radishes|Radishes can grow from seed to harvest in under a month|
+2026-12-11|3|otter|river otter floating on its back|otter, sea otter, river otter|Sea otters hold hands while they sleep so they don't drift apart|
+2026-12-11|3|bowtie|red silk bow tie, tied|bow tie, bowtie|Bow ties may come from scarves worn by Croatian soldiers in the 1600s|
+2026-12-11|3|bison|American bison standing side view with its big shaggy hump|bison, buffalo, american bison|Bison can run at over 55 km per hour|
+2026-12-11|3|meerkat|meerkat standing upright on its hind legs, looking alert|meerkat, suricate|Meerkats take turns standing guard|
+2026-12-11|3|snowshoes|pair of wooden-framed snowshoes with leather webbing|snowshoes, snowshoe|Snowshoes spread your weight so you don't sink|
+2026-12-11|4|solderingiron|soldering iron with a blue grip resting in a coiled metal stand|soldering iron|Solder melts at about 180 to 230 °C|
+2026-12-11|4|pager|black pager with a small screen and a belt clip|pager, beeper|Doctors still use pagers in many hospitals|
+2026-12-11|4|kakapo|kakapo, a large flightless green parrot|kakapo, owl parrot, ?parrot|The kakapo is the world's heaviest parrot|grey
+2026-12-11|4|binturong|binturong (bearcat), shaggy black fur, long tail, on a branch|binturong, bearcat|Binturongs smell like buttered popcorn|
+2026-12-11|4|tortillapress|cast iron tortilla press, open|tortilla press|A press flattens a ball of masa into an even round|
+2026-12-11|4|applepeeler|cast iron hand-crank apple peeler with an apple on the spike|apple peeler, peeler, apple corer|It peels, cores and slices an apple in one turn|
+2026-12-11|4|coconutcrab|large orange-blue coconut crab|coconut crab, robber crab, ?crab|The coconut crab is the largest land invertebrate|
+2026-12-11|5|fossa|fossa, a slender cat-like reddish-brown mammal from Madagascar, side view|fossa|The fossa is Madagascar's largest predator|
+2026-12-11|5|tenrec|lowland streaked tenrec, small spiny black and yellow striped mammal|tenrec, streaked tenrec|Streaked tenrecs talk by rubbing quills together|
+2026-12-11|5|hornbook|hornbook, a small wooden paddle with a printed alphabet sheet under clear horn|hornbook, horn book|Children learned their letters from them|
+2026-12-11|5|crookestube|Crookes tube, a glass vacuum tube with a Maltese cross inside and electrodes at each end|crookes tube, cathode ray tube|Experiments with these led to the discovery of X-rays|
+2026-12-11|6|differenceengine|Babbage difference engine, brass columns of numbered wheels in a frame|difference engine, babbage engine, babbage machine|Charles Babbage designed it in the 1820s to compute tables|
+2026-12-12|1|spoon|polished silver dessert spoon, lying slightly angled|spoon, teaspoon, tablespoon|The word spoon once meant a chip of wood|
+2026-12-12|1|lion|male lion with a big golden mane, sitting, three-quarter view|lion|A lion's roar can be heard about 8 km away|
+2026-12-12|1|hamburger|tall hamburger with a sesame bun, beef patty, cheese, lettuce and tomato|hamburger, burger, cheeseburger|Hamburgers are named after the city of Hamburg|
+2026-12-12|2|trophy|gold trophy cup with two handles on a black base|trophy, cup, trophy cup|Ancient Greeks made trophies from captured armour|
+2026-12-12|2|parrot|scarlet macaw parrot, red yellow and blue, perched side view|parrot, macaw, scarlet macaw|Macaws can live for over 50 years|
+2026-12-12|2|windmill|traditional Dutch windmill with four big sails and a brick tower|windmill, wind mill|Dutch windmills pumped water out to make land from the sea|
+2026-12-12|2|popcorn|red and white striped paper bucket overflowing with popcorn|popcorn|Popcorn pops because water inside the kernel turns to steam|
+2026-12-12|2|lipstick|tube of red lipstick, uncapped and twisted up|lipstick|Ancient Mesopotamians crushed gemstones to colour their lips|
+2026-12-12|2|grater|four-sided stainless steel box grater with a handle on top|grater, cheese grater, box grater|The box grater was invented in the 1540s in France|
+2026-12-12|2|lawnmower|red push lawn mower with a grass bag at the back|lawn mower, lawnmower, mower|The first lawn mower, in 1830, was based on a cloth-trimming machine|
+2026-12-12|3|vulture|griffon vulture perched, bald head and neck ruff, wings slightly open|vulture, griffon vulture|A vulture's stomach acid can kill most germs|
+2026-12-12|3|pickaxe|pickaxe with a curved iron head and a wooden handle|pickaxe, pick axe, pick, mattock|A pickaxe concentrates force on a small point to break rock|
+2026-12-12|3|tapemeasure|yellow retractable tape measure with the metal tape pulled out|tape measure, measuring tape|The tape's hook is loose on purpose, so it measures inside and outside the same|
+2026-12-12|3|joystick|retro black arcade joystick with a red ball top and one red button|joystick|The word joystick was in use for airplane controls by 1910|
+2026-12-12|3|parkingmeter|old grey coin parking meter on a pole|parking meter, meter|The first parking meter was installed in Oklahoma City in 1935|
+2026-12-12|3|pram|navy blue old-fashioned baby carriage with big spoked wheels and a hood|pram, baby carriage, perambulator, stroller, buggy|Pram is short for perambulator, meaning one who walks|
+2026-12-12|3|bongos|pair of joined wooden bongo drums, one smaller than the other|bongos, bongo drums, bongo|Bongos come from eastern Cuba|
+2026-12-12|4|pitcherplant|tropical pitcher plant with hanging red and green pitchers|pitcher plant, nepenthes|Pitcher plants drown insects in their slippery cups|grey
+2026-12-12|4|ginger|knobbly root of fresh ginger|ginger, ginger root|Ginger is a rhizome, an underground stem|
+2026-12-12|4|overheadprojector|grey overhead projector with a glass top and a raised mirror head|overhead projector, ohp, projector|Teachers wrote on clear sheets that it beamed onto the wall|
+2026-12-12|4|saladspinner|clear salad spinner with a pump knob on the lid, full of lettuce|salad spinner|Spinning throws water off the leaves|
+2026-12-12|4|jerboa|desert jerboa standing on long hind legs with a long tufted tail|jerboa, desert jerboa|Jerboas hop like tiny kangaroos|
+2026-12-12|4|citrusjuicer|glass citrus juicer with a ridged dome|citrus juicer, juicer, lemon squeezer, reamer|The ridged dome is called a reamer|
+2026-12-12|4|reeltoreel|vintage reel-to-reel tape recorder with two large spools|reel-to-reel, reel to reel, tape recorder, tape deck|Reel-to-reel recorders were used in studios before cassettes|
+2026-12-12|5|numbat|numbat, a reddish-brown striped marsupial with a bushy tail|numbat, banded anteater|A numbat can eat 20,000 termites a day|
+2026-12-12|5|kora|West African kora, a harp-lute with a large gourd body and many strings on a long neck|kora|The kora has 21 strings|
+2026-12-12|5|harpsichord|ornate wooden harpsichord with a painted lid open|harpsichord, ?piano|A harpsichord plucks its strings, a piano hits them|
+2026-12-12|5|quipu|Inca quipu, a cord with many coloured knotted strings hanging from it|quipu, khipu, knot record|The Inca recorded numbers in knots on strings|
+2026-12-12|6|harmonograph|harmonograph, a wooden table with swinging pendulums and a pen drawing a looping pattern|harmonograph|Its pendulums draw spirals that show musical ratios|
+2026-12-13|1|lemon|bright yellow lemon, whole, with a small cut slice beside it|lemon|A lemon tree can carry flowers and fruit at the same time|
+2026-12-13|1|pear|ripe yellow-green pear with a short brown stem and one leaf|pear|Pears ripen from the inside out, so they are picked while still hard|grey
+2026-12-13|1|pumpkin|big round orange pumpkin with a curly stem|pumpkin|The heaviest pumpkins weigh over 1,000 kg|
+2026-12-13|2|stapler|black office stapler, closed, three-quarter view|stapler|One early stapler was made for King Louis XV of France|
+2026-12-13|2|dolphin|bottlenose dolphin leaping, side view|dolphin, bottlenose dolphin|Dolphins sleep with half their brain at a time|
+2026-12-13|2|tugboat|red and black harbour tugboat with a big rubber bumper on the bow|tugboat, tug, tug boat, ?boat|A tug is small but can push or pull ships many times its size|
+2026-12-13|2|blender|kitchen blender with a glass jug full of pink smoothie on a silver base|blender, liquidiser, liquidizer|The blender was invented for making malted milkshakes|
+2026-12-13|2|flashlight|black metal flashlight shining, three-quarter view|flashlight, torch|It was called a flash light because early batteries only made short flashes|
+2026-12-13|2|pinecone|brown pine cone, open scales|pine cone, pinecone, cone|Pine cones close up in damp weather and open in dry|
+2026-12-13|2|microwave|white countertop microwave oven with the door closed|microwave, microwave oven|The microwave oven was discovered when a radar engineer's chocolate bar melted|
+2026-12-13|3|shrimp|pink cooked shrimp, curled|shrimp, prawn|A shrimp's heart is in its head|
+2026-12-13|3|tuba|large shiny brass tuba with its bell pointing up|tuba|Unwound, a tuba's tubing is about 5.5 metres long|
+2026-12-13|3|walkietalkie|black walkie-talkie radio with a stubby antenna|walkie-talkie, walkie talkie, two-way radio, radio|Walkie-talkies were first made for the Second World War|
+2026-12-13|3|pancakes|stack of pancakes with butter and syrup dripping|pancakes, pancake, hotcakes, flapjacks|The tallest pancake stack measured over 1 metre|
+2026-12-13|3|papaya|papaya cut in half lengthwise showing orange flesh and black seeds|papaya, pawpaw|Papaya contains an enzyme that tenderises meat|
+2026-12-13|3|maracas|pair of painted wooden maracas|maracas, maraca, shakers|Maracas were first made from dried gourds full of seeds|
+2026-12-13|3|beret|red wool beret, slightly tilted|beret|Berets were worn by Basque shepherds long before soldiers|
+2026-12-13|4|molamola|ocean sunfish (mola mola), huge flat round body with tall fins, side view|sunfish, ocean sunfish, mola, mola mola|A female sunfish can carry 300 million eggs|
+2026-12-13|4|candlestickphone|black 1920s candlestick telephone with a separate earpiece on a cord|candlestick phone, candlestick telephone, telephone, phone|You spoke into the top and held the earpiece to your ear|
+2026-12-13|4|coffeegrinder|wooden hand coffee grinder with a brass top and crank handle|coffee grinder, coffee mill, grinder|A hand mill grinds more evenly than chopping blades|
+2026-12-13|4|seacucumber|spiky orange sea cucumber|sea cucumber|A sea cucumber can push out its insides to escape|
+2026-12-13|4|loofah|dried loofah sponge, beige fibrous cylinder|loofah, luffa, loofah sponge|Loofahs are dried gourds, not sea sponges|
+2026-12-13|4|mudskipper|mudskipper fish propped up on its fins on mud, bulging eyes on top of its head|mudskipper|Mudskippers breathe through their skin when out of water|
+2026-12-13|4|dungbeetle|dung beetle rolling a ball of dung|dung beetle, scarab, scarab beetle|Dung beetles steer by the Milky Way at night|
+2026-12-13|5|sedanchair|ornate enclosed sedan chair with two long carrying poles|sedan chair, litter, palanquin|Two porters carried it through narrow city streets|
+2026-12-13|5|wimshurst|Wimshurst machine, two large glass discs with brass combs and two brass spark balls|wimshurst machine, wimshurst, electrostatic generator|It makes sparks of several centimetres|
+2026-12-13|5|matamata|matamata turtle, flat triangular head and bumpy shell|matamata, matamata turtle|It catches fish by sucking them in|
+2026-12-13|5|ophicleide|brass ophicleide, a tall keyed bass horn with a bell pointing up|ophicleide|The ophicleide was replaced by the tuba|
+2026-12-13|6|zograscope|zograscope, a large lens on a stand with a tilted mirror for viewing prints|zograscope, optical diagonal machine|It made flat prints look deep, a 1700s amusement|

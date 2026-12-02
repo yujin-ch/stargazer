@@ -9,7 +9,7 @@ import { MiniMap } from "./minimap";
 import { accountsOn, initCloud, hadSession, signedInEmail, signInWithGoogle, signInWithEmail, signOut, deleteCloudSave, onAccountChange, warmUp } from "./cloud";
 let mini: MiniMap | null = null;
 import { makeMatcher, normalize, forms as formsOf, linkMatches } from "./match";
-import { dailySky, setDayPack, notePackNight, practiceSky, localDateKey, puzzleNumber, mulberry32, hash, dayTheme, dayCondition } from "./daily";
+import { ramp, dailySky, setDayPack, notePackNight, practiceSky, localDateKey, puzzleNumber, mulberry32, hash, dayTheme, dayCondition } from "./daily";
 import { theme } from "./themes";
 import { setMuted, unlockAudio, setAmbience, ui, whoosh, blip } from "./themes/chip";
 import { Viewer } from "./viewer";
@@ -18,8 +18,11 @@ import { dayCurve, beatShare, ncdf, type Curve } from "./crowd";
 import { share, shareText, nightTitle, type Standing } from "./share";
 import { atlasScreen, type AtlasStar, type AtlasRegion } from "./atlas";
 import { introScreen } from "./intro";
+import { initPixelFx, drawGlow, ditherV, st } from "./pixelfx";
 import { skyCenter, skyBlackHole, skyPulse, skyTravel, skyBoost } from "./themes/pixel-space/sky";
 import { THEMES } from "./library";
+import { type CommunitySky } from "./community";
+import { initCommunity, communityStars, communityRegions, communityResults, liveSkies, accountCommunityHtml, wireAccountCommunity } from "./communityui";
 
 let matcher = makeMatcher(OBJECTS.map((o) => o.names));
 /** /?night=N plays night N's sky and condition as an unsaved preview (for trying themes and conditions). */
@@ -92,7 +95,7 @@ let viewer: Viewer;
 let el: Record<string, HTMLElement> = {};
 
 interface Run {
-  mode: "daily" | "practice";
+  mode: "daily" | "practice" | "community";
   puzzle: number;
   date: string;
   tier: number;
@@ -128,6 +131,11 @@ interface Run {
   level: number;
 }
 let run: Run;
+/** Length of the current run: 60 s, or what a community sky's maker chose. */
+let RUN_SECS: number = CONFIG.runSeconds;
+/** The community sky being played (set by playCommunity). */
+let COMMUNITY: { sky: CommunitySky; objs: SkyObject[] } | null = null;
+let liveSkiesSeen = false;
 
 function playScreen() {
   app.innerHTML = `
@@ -138,7 +146,7 @@ function playScreen() {
         <div class="hud-score"><span id="score">0</span><small>PTS</small></div>
         <div class="combo" id="combo"></div>
       </div>
-      <div class="hud-time" id="time">${CONFIG.runSeconds}</div>
+      <div class="hud-time" id="time">${RUN_SECS}</div>
       <div class="hud-right">
         <button class="mute" id="mute" aria-label="Toggle sound"></button>
         <div class="hud-count" id="count"></div>
@@ -189,7 +197,9 @@ function sizeViewer() {
   if (!scope || !viewer) return;
   const avail = Math.min(scope.clientWidth, scope.clientHeight);
   let k = avail / viewer.V;
-  k = k >= 2 ? Math.floor(k * 2) / 2 : Math.max(0.75, k);
+  // whole screen pixels per art pixel on big screens (so every art pixel is the same size); half steps on phones,
+  // whose dense screens hide the difference
+  k = k >= 3 ? Math.floor(k) : k >= 2 ? Math.floor(k * 2) / 2 : Math.max(0.75, k);
   const canvas = scope.querySelector("canvas")!;
   canvas.style.width = canvas.style.height = `${Math.floor(viewer.V * k)}px`;
   const rc = scope.getBoundingClientRect();
@@ -364,7 +374,8 @@ function newRun(mode: Run["mode"]): Run {
   const puzzle = puzzleNumber(date);
   const streak = store.streakThrough(puzzle - 1);
   const tier = tierFor(streak);
-  const all = mode === "daily" ? dailySky(puzzle, tier) : PREVIEW_NIGHT ? dailySky(PREVIEW_NIGHT, tier) : practiceSky(tier);
+  RUN_SECS = mode === "community" && COMMUNITY ? COMMUNITY.sky.seconds : CONFIG.runSeconds;
+  const all = mode === "community" && COMMUNITY ? ramp(COMMUNITY.objs) : mode === "daily" ? dailySky(puzzle, tier) : PREVIEW_NIGHT ? dailySky(PREVIEW_NIGHT, tier) : practiceSky(tier);
   const sky = all.filter((o) => o.band !== SING), hidden = all.filter((o) => o.band === SING);
   return { mode, puzzle: mode === "daily" ? puzzle : PREVIEW_NIGHT || puzzle, date, tier, streak, sky, hidden, i: 0, phase: "ready", pausedAt: 0, pausedFrom: null, countdownAt: 0, startAt: 0, penalty: 0, score: 0, items: [], attempt: "", lastTick: 99, combo: 0, bestCombo: 0, graceUntil: 0, graceObj: null, graceText: "", graceDropped: "", clearedBonus: 0, pending: null, suggest: null, level: 0 };
 }
@@ -388,13 +399,13 @@ async function openPlay(mode: Run["mode"]) {
   const skyTheme = run.sky[0]?.theme ?? dayTheme(run.puzzle);
   const mystery = !!themeInfo(skyTheme)?.mystery;
   el.start.innerHTML = `
-    <p class="start-kicker">${mode === "daily" ? fmtDate(run.date).toUpperCase() : skyDate ? `${fmtDate(skyDate).toUpperCase()} · ${skyDate > localDateKey() ? "PREVIEW" : "NOT SAVED"}` : "PREVIEW · NOT SAVED"}</p>
-    <h1 class="start-title">${mystery ? "A MYSTERY LINK" : mode === "daily" ? "TONIGHT'S SKY" : skyDate > localDateKey() ? "A SKY TO COME" : "AN OLD SKY"}</h1>
-    <p class="start-line">${mystery ? `Name what you see, then guess what links it all for +${CONFIG.linkBonus}.` : "Name what you see before the clock runs out."}<br><small>${CONFIG.runSeconds} seconds · ${run.sky.length} objects · ${isTouch ? "Skip" : "Tab skips"} for ${CONFIG.skipCost}s · answers add time</small></p>
+    <p class="start-kicker">${mode === "community" && COMMUNITY ? `A COMMUNITY SKY · BY ${esc(COMMUNITY.sky.maker.toUpperCase())}` : mode === "daily" ? fmtDate(run.date).toUpperCase() : skyDate ? `${fmtDate(skyDate).toUpperCase()} · ${skyDate > localDateKey() ? "PREVIEW" : "NOT SAVED"}` : "PREVIEW · NOT SAVED"}</p>
+    <h1 class="start-title">${mode === "community" && COMMUNITY ? esc(COMMUNITY.sky.title.toUpperCase()) : mystery ? "A MYSTERY LINK" : mode === "daily" ? "TONIGHT'S SKY" : skyDate > localDateKey() ? "A SKY TO COME" : "AN OLD SKY"}</h1>
+    <p class="start-line">${mystery ? `Name what you see, then guess what links it all for +${CONFIG.linkBonus}.` : "Name what you see before the clock runs out."}<br><small>${RUN_SECS} seconds · ${run.sky.length} objects · ${isTouch ? "Skip" : "Tab skips"} for ${CONFIG.skipCost}s · answers add time</small></p>
     <button class="btn primary" id="go">OPEN THE SHUTTER</button>
     ${mode === "daily" && run.streak ? `<p class="small tier-mini">${run.streak}-night streak</p>` : ""}`;
   document.getElementById("go")!.onclick = begin;
-  el.backbtn.onclick = () => { cancelAnimationFrame(raf); skyTravel(false); showAtlas(); };
+  el.backbtn.onclick = () => { cancelAnimationFrame(raf); skyTravel(false); showAtlas(mode === "community" && COMMUNITY ? `sky-${COMMUNITY.sky.id}` : "tonight"); };
   sizeViewer();
   loop();
 }
@@ -477,7 +488,7 @@ function pause(now: number) {
   el.controls.classList.add("hidden");
   el.hint.classList.add("hidden");
   app.querySelector(".play")!.classList.add("ready", "paused");
-  const left = run.startAt ? Math.max(0, Math.ceil(timeLeft(now))) : CONFIG.runSeconds;
+  const left = run.startAt ? Math.max(0, Math.ceil(timeLeft(now))) : RUN_SECS;
   el.start.className = "start";
   el.start.innerHTML = `
     <p class="start-kicker">PAUSED</p>
@@ -580,7 +591,7 @@ function named(obj: SkyObject, typed: string) {
   run.graceDropped = "";
   el.score.textContent = String(run.score);
   // a little time back for every answer (more for harder ones), never past a full clock
-  const gain = Math.min(CONFIG.timeBonus[obj.band] ?? 0, Math.max(0, CONFIG.runSeconds - timeLeft(now)));
+  const gain = Math.min(CONFIG.timeBonus[obj.band] ?? 0, Math.max(0, RUN_SECS - timeLeft(now)));
   run.penalty -= gain;
   if (gain > 0) { el.time.classList.remove("gain"); void el.time.offsetWidth; el.time.classList.add("gain"); }
   pop(obj.names[0], `+${points}${zoomed ? " ZOOM" : ""}${gain >= 1 ? ` +${Math.round(gain)}s` : ""}`, zoomed ? "gold" : "", obj.band);
@@ -823,10 +834,10 @@ function renderCombo(broke: boolean) {
 }
 
 /** Seconds gone on the clock (skips included), rounded to a tenth. */
-function clockAt(now: number) { return Math.round(Math.min(CONFIG.runSeconds, CONFIG.runSeconds - timeLeft(now)) * 10) / 10; }
+function clockAt(now: number) { return Math.round(Math.min(RUN_SECS, RUN_SECS - timeLeft(now)) * 10) / 10; }
 
 function timeLeft(now: number) {
-  return CONFIG.runSeconds - (now - run.startAt) / 1000 - run.penalty;
+  return RUN_SECS - (now - run.startAt) / 1000 - run.penalty;
 }
 
 function finish(now: number, cleared = false) {
@@ -847,7 +858,7 @@ function finish(now: number, cleared = false) {
   (el.guess as HTMLInputElement).value = "";
   el.controls.classList.add("dim");
   const result = buildResult();
-  lastFresh += store.addToCatalogue(run.items.filter((i) => i.outcome !== "skipped").map((i) => i.id));
+  if (run.mode !== "community") lastFresh += store.addToCatalogue(run.items.filter((i) => i.outcome !== "skipped").map((i) => i.id));
   const prevBest = store.bestBefore(run.date);
   const prev = store.today(run.date);
   if (run.mode === "daily" && (!prev || prev.partial)) store.save(result);
@@ -1028,6 +1039,7 @@ function moonrise() {
 
 async function resultsScreen(r: RunResult, mode: Run["mode"], fresh = false) {
   cancelAnimationFrame(raf);
+  if (mode !== "community") RUN_SECS = CONFIG.runSeconds;
   if (!viewer) { viewer = new Viewer(document.createElement("canvas"), theme); }
   await viewer.load(OBJECTS.filter((o) => o.kind === "photo"));
   const today = puzzleNumber(localDateKey());
@@ -1075,7 +1087,7 @@ async function resultsScreen(r: RunResult, mode: Run["mode"], fresh = false) {
         <p class="constellation" id="constellation"></p>
         <canvas class="chart sky-chart" id="chart" aria-label="Your run drawn as a constellation"></canvas>
         <p class="legend">${bandsSeen.map((b) => `<span><i class="lg" style="background:${theme.bandColors[b]}"></i>${theme.bandNames[b]}</span>`).join("")}<span><i class="lg zoomed"></i>zoom</span><span><i class="lg skipped"></i>skipped</span></p>
-        <details class="how-read"><summary>How to read the dial</summary><p>Your minute runs clockwise from the top. Further out means harder; a Singularity sits in the very centre. Answers in a row join up; grey dashes on the rim are skips.</p></details>
+        <details class="how-read"><summary>How to read the dial</summary><p>Your minute runs clockwise from the top. Further out means harder; the very centre is kept for something rarer still. Answers in a row join up; grey dashes on the rim are skips.</p></details>
 
       </section>
        </div>
@@ -1090,7 +1102,6 @@ async function resultsScreen(r: RunResult, mode: Run["mode"], fresh = false) {
       </dl>
        </div>
       </div>
-      ${TIP_URL ? `<p class="tip-row"><a href="${esc(TIP_URL)}" target="_blank" rel="noopener">Enjoying the sky? Leave a tip for the stargazers who make it ☕</a></p>` : ""}
     </section>
     ${daily ? "" : `<div class="actions">
       ${!store.today(localDateKey()) ? `<button class="btn primary" id="daily">TONIGHT'S SKY</button>` : `<button class="btn" id="back">TONIGHT'S LOG</button>`}
@@ -1119,8 +1130,8 @@ async function resultsScreen(r: RunResult, mode: Run["mode"], fresh = false) {
   const best = bestFind(r);
   const bestObj = best >= 0 ? BY_ID.get(r.items[best].id) : undefined;
   document.getElementById("constellation")!.innerHTML = bestObj
-    ? `<small>TONIGHT YOU DREW</small><b>THE ${esc(bestObj.names[0].toUpperCase())}</b><small>a constellation named for your best find</small>`
-    : `<small>TONIGHT YOU DREW</small><b>A CLOUDY SKY</b>`;
+    ? `<small>${daily ? "TONIGHT YOU DREW" : "YOU DREW"}</small><b>THE ${esc(bestObj.names[0].toUpperCase())}</b><small>a constellation named for your best find</small>`
+    : `<small>${daily ? "TONIGHT YOU DREW" : "YOU DREW"}</small><b>A CLOUDY SKY</b>`;
   const hill = document.getElementById("hill") as HTMLCanvasElement;
   if (fresh && !REDUCED_MOTION && r.items.length) {
     drawConstellation(chart, r, best);
@@ -1257,7 +1268,8 @@ async function resultsScreen(r: RunResult, mode: Run["mode"], fresh = false) {
     if (installPrompt) { const p = installPrompt; installPrompt = null; await p.prompt().catch(() => {}); document.querySelector(".home-row")?.remove(); return; }
     toast("Tap Safari's Share button, then “Add to Home Screen”.");
   });
-  document.getElementById("to-atlas")!.onclick = () => showAtlas();
+  document.getElementById("to-atlas")!.onclick = () => showAtlas(mode === "community" && COMMUNITY ? `sky-${COMMUNITY.sky.id}` : "tonight");
+  if (mode === "community" && COMMUNITY) communityResults(app, COMMUNITY.sky);
   document.getElementById("to-cat")!.onclick = () => void catalogueScreen(() => void resultsScreen(r, mode));
   const land = document.getElementById("to-universe");
   if (land) land.onclick = () => void catalogueScreen(() => void resultsScreen(r, mode), r.date);
@@ -1333,8 +1345,8 @@ const DIAL_R = [24, 38, 52, 66, 80, 0], DIAL_RIM = 92;
 function constellationPos(r: RunResult) {
   const cx = 100, cy = 100, R = DIAL_R, RIM = DIAL_RIM, n = r.items.length;
   return r.items.map((it, i) => {
-    const t = it.t ?? ((i + 0.5) / n) * CONFIG.runSeconds;
-    const a = (Math.min(t, CONFIG.runSeconds) / CONFIG.runSeconds) * Math.PI * 2 - Math.PI / 2;
+    const t = it.t ?? ((i + 0.5) / n) * RUN_SECS;
+    const a = (Math.min(t, RUN_SECS) / RUN_SECS) * Math.PI * 2 - Math.PI / 2;
     const rad = it.outcome === "skipped" ? RIM : R[BY_ID.get(it.id)?.band ?? 0];
     return { x: Math.round(cx + Math.cos(a) * rad), y: Math.round(cy + Math.sin(a) * rad), a };
   });
@@ -1477,10 +1489,7 @@ function drawConstellation(c: HTMLCanvasElement, r: RunResult, best: number, upt
   }
   // the Singularity's pull: a glimpse leaves a violet haze at the centre; a catch winds the sky into an accretion swirl
   if (mood) {
-    const glow = g.createRadialGradient(cx, cy, 0, cx, cy, mood === 2 ? 100 : 80);
-    glow.addColorStop(0, mood === 2 ? "rgba(217,194,255,0.45)" : "rgba(170,120,240,0.42)");
-    glow.addColorStop(1, "rgba(60,20,110,0)");
-    g.fillStyle = glow; g.fillRect(0, 0, W, H);
+    drawGlow(g, cx, cy, mood === 2 ? 100 : 80, mood === 2 ? [st(0, "#d9c2ff", 0.45), st(1, "#3c146e", 0)] : [st(0, "#aa78f0", 0.42), st(1, "#3c146e", 0)], 1);
   }
   if (mood === 1) {
     // glimpsed: one faint wisp curling in, the start of a swirl you never saw finish
@@ -1583,8 +1592,8 @@ function drawConstellation(c: HTMLCanvasElement, r: RunResult, best: number, upt
   }
   const n = r.items.length;
   const pos = r.items.map((it, i) => {
-    const t = it.t ?? ((i + 0.5) / n) * CONFIG.runSeconds; // older logs have no times: spread them evenly
-    const a = (Math.min(t, CONFIG.runSeconds) / CONFIG.runSeconds) * Math.PI * 2 - Math.PI / 2;
+    const t = it.t ?? ((i + 0.5) / n) * RUN_SECS; // older logs have no times: spread them evenly
+    const a = (Math.min(t, RUN_SECS) / RUN_SECS) * Math.PI * 2 - Math.PI / 2;
     const rad = it.outcome === "skipped" ? RIM : R[BY_ID.get(it.id)?.band ?? 0];
     return { x: Math.round(cx + Math.cos(a) * rad), y: Math.round(cy + Math.sin(a) * rad), a };
   });
@@ -1649,10 +1658,9 @@ function drawHill(c: HTMLCanvasElement, curve: Curve, mine: number, friend: numb
   for (let x = 0; x <= W; x++) hill.lineTo(x, top(x));
   hill.lineTo(W, base); hill.closePath();
   const peak = base - amp;
-  const shade = (a: string, b: string) => { const gr = g.createLinearGradient(0, peak, 0, base); gr.addColorStop(0, a); gr.addColorStop(1, b); return gr; };
   g.save(); g.clip(hill);
-  g.fillStyle = shade("#3a2f56", "#17132a"); g.fillRect(youX, 0, W - youX, H);
-  g.fillStyle = shade("#7a5238", "#2a1d2e"); g.fillRect(0, 0, youX, H);
+  ditherV(g, youX, W, peak, base, "#3a2f56", "#17132a");
+  ditherV(g, 0, youX, peak, base, "#7a5238", "#2a1d2e");
   g.restore();
   for (let x = 0; x < W; x++) { g.fillStyle = x < youX ? "#e0b060" : "#6a5a88"; g.fillRect(x, top(x), 1, 1); }
   g.fillStyle = "#3a2f52"; g.fillRect(0, base, W, 1);
@@ -1676,9 +1684,7 @@ function drawHill(c: HTMLCanvasElement, curve: Curve, mine: number, friend: numb
   }
   // you
   const yy = top(youX) + 1;
-  const glow = g.createRadialGradient(youX, yy - 6, 0, youX, yy - 6, 16);
-  glow.addColorStop(0, "rgba(254, 231, 97, 0.28)"); glow.addColorStop(1, "rgba(254, 231, 97, 0)");
-  g.fillStyle = glow; g.fillRect(youX - 16, yy - 22, 32, 32);
+  drawGlow(g, youX, yy - 6, 16, [st(0, "#fee761", 0.3), st(1, "#fee761", 0)], 1);
   stargazer(g, youX, yy, youX < mx ? 1 : -1, "#fee761", "#feae34", 0);
   g.fillStyle = "#fee761";
   g.fillRect(youX, yy - 21, 1, 5); g.fillRect(youX - 2, yy - 19, 5, 1);
@@ -1874,6 +1880,9 @@ async function playPastNight(dateKey: string) {
 
 function showAtlas(focus = "tonight") {
   cancelAnimationFrame(raf);
+  // community skies arrive after the first draw; redraw once they land (if the atlas is still up)
+  const had = liveSkiesSeen;
+  void liveSkies().then((l) => { liveSkiesSeen = true; if (!had && l.length && app.querySelector(".atlas")) showAtlas(focus); });
   const today = puzzleNumber(localDateKey());
   const done = store.today(localDateKey());
   const tonightTheme = dayTheme(today);
@@ -1884,7 +1893,7 @@ function showAtlas(focus = "tonight") {
   stars.push({
     id: "tonight", x: 0, y: 0, size: "huge", color: "#fee761",
     label: "TONIGHT'S SKY",
-    sub: done && !done.partial ? `${done.score} pts · next sky in ${nextSkyIn()}` : `60 seconds${CONFIG.conditionsOn ? ` · ${cond.name}` : ""}`,
+    sub: done && !done.partial ? `${done.score} pts · next sky in ${nextSkyIn()}` : `${CONFIG.runSeconds} seconds${CONFIG.conditionsOn ? ` · ${cond.name}` : ""}`,
     open: () => (done ? resultsScreen(done, "daily") : openPlay("daily")),
   });
   // past skies: one star below tonight; its card is a logbook of earlier nights by date, newest first
@@ -1916,8 +1925,8 @@ function showAtlas(focus = "tonight") {
       <p>Everything you've ever named, as moons, planets, nebulae and black holes around the night you found them.</p>
       <div class="card-actions"><button class="btn primary" id="card-cat">EXPLORE IT</button></div>`,
       wire: (c) => { c.querySelector<HTMLButtonElement>("#card-cat")!.onclick = () => void catalogueScreen(() => showAtlas("catalogue")); } },
-    { id: "community", x: 480, y: -240, size: "mid", color: "#e07ab8", dim: true, label: "COMMUNITY SKIES", sub: "coming soon",
-      card: () => `<h2>Community skies</h2><p>Soon: skies drawn and themed by other stargazers. Every empty ring out here is room for one.</p>` },
+    { id: "pvp", x: 480, y: -260, size: "mid", color: "#f6757a", dim: true, label: "PVP ARENA", sub: "coming soon",
+      card: () => `<h2>PvP arena</h2><p>Soon: race a friend or a stranger through the same sky, live, and see who names more before the clock runs out.</p>` },
     { id: "special", x: 0, y: 440, size: "mid", color: "#7fe0c4", dim: true, label: "SPECIAL SKIES", sub: "coming soon",
       card: () => `<h2>Special skies</h2><p>Soon: one-off skies for holidays, eclipses and themed weeks will rise here.</p>` },
     { id: "galaxy", x: -480, y: 120, size: "mid", color: "#ffd37a", label: "YOUR GALAXY", sub: `${store.allDays().filter((d) => !d.partial).length} nights`, card: () => `<h2>Your galaxy</h2>
@@ -1925,7 +1934,7 @@ function showAtlas(focus = "tonight") {
       <div class="card-actions"><button class="btn primary" id="card-gal">FLY IN</button></div>`,
       wire: (c) => { c.querySelector<HTMLButtonElement>("#card-gal")!.onclick = () => void catalogueScreen(() => showAtlas("galaxy")); } },
   ];
-  stars.push(...menu);
+  stars.push(...menu, ...communityStars());
   // the trail of past nights winding down from PAST SKIES: one dated star per night, newest first
   past.filter((p) => !p.test).slice(0, 14).forEach((p, i) => {
     const d = new Date(p.key + "T12:00:00").toLocaleDateString(undefined, { month: "short", day: "numeric" }).toUpperCase();
@@ -1943,11 +1952,12 @@ function showAtlas(focus = "tonight") {
     });
   });
   const regions: AtlasRegion[] = [
-    { id: "community", label: "COMMUNITY SKIES", sub: "made by players · room for hundreds", x: 480, y: -240, rx: 224, ry: 168, color: "#e07ab8", slots: 34 },
+    { id: "pvp", label: "PVP ARENA", sub: "head to head · coming soon", x: 480, y: -260, rx: 200, ry: 130, color: "#f6757a", slots: 8 },
     { id: "special", label: "SPECIAL SKIES", sub: "holidays · eclipses · themed weeks", x: 0, y: 440, rx: 208, ry: 108, color: "#7fe0c4", slots: 10 },
     { id: "galaxy", label: "YOUR GALAXY", sub: "every night you've played", x: -480, y: 120, rx: 172, ry: 132, color: "#ffd37a", galaxy: true },
+    ...communityRegions(),
   ];
-  atlasScreen(app, stars, { title: "STAR ATLAS", footer: fmtDate(localDateKey()), focus, regions, onBack: () => { whoosh(false, 1.3, 0.07); frontPage(true); } });
+  atlasScreen(app, stars, { title: "STAR ATLAS", footer: fmtDate(localDateKey()), focus, regions, homeRadius: CONFIG.community.homeRadius, onBack: () => { whoosh(false, 1.3, 0.07); frontPage(true); } });
 }
 
 // tonight's own photo set, if one has been published (falls back to the rotating themes)
@@ -1971,7 +1981,7 @@ const MENU_CARDS: Record<string, { html: () => string; wire?: (c: HTMLElement) =
       <li><b>Harder finds</b> are worth far more: ${CONFIG.bands.slice(0, SING).map((b) => b.points).join(" / ")} points by difficulty.</li>
       <li><b>${CONFIG.combo[0].at} in a row</b> multiplies your points, up to ×${CONFIG.combo[CONFIG.combo.length - 1].mult}. A skip costs ${CONFIG.skipCost}s; every answer gives you ${CONFIG.timeBonus[0]}–${CONFIG.timeBonus[BH]}s back (more for harder finds).</li>
       <li><b>One sky a night</b>, the same for everyone.</li>
-      <li>Difficulty goes outward: ${theme.bandNames.slice(0, BH).join(", ")}, then <b>${theme.bandNames[BH]}</b>.</li></ul>` },
+      <li>Difficulty goes outward: ${theme.bandNames.slice(0, BH).join(", ")}, then <b>${theme.bandNames[BH]}</b>. And some nights, something stranger: <b>???</b></li></ul>` },
   settings: { html: () => `<h2>Settings</h2>
       <div class="settings">
         <button class="btn" id="card-sound">SOUND: ${store.muted ? "OFF" : "ON"}</button>
@@ -1990,9 +2000,9 @@ const MENU_CARDS: Record<string, { html: () => string; wire?: (c: HTMLElement) =
   account: { html: () => `<h2>Your account</h2><div class="acct" id="acct"></div>`,
     wire: (c) => {
       const acct = c.querySelector<HTMLElement>("#acct")!;
-      renderAccount(acct); onAccountChange(() => acct.isConnected && renderAccount(acct)); void warmUp().then(() => acct.isConnected && renderAccount(acct));
+      renderAccount(acct); acct.insertAdjacentHTML("afterend", accountCommunityHtml()); wireAccountCommunity(c); onAccountChange(() => acct.isConnected && renderAccount(acct)); void warmUp().then(() => acct.isConnected && renderAccount(acct));
     } },
-  credits: { html: () => `<h2>Credits</h2><p>${theme.credits}</p><p class="small">Photographs generated with Qwen-Image, cut out and pixelated for the telescope.</p>` },
+  credits: { html: () => `<h2>Credits</h2><p>${theme.credits}</p><p class="small">Pictures generated with AI image tools, then cut out and pixelated for the telescope.</p>` },
 };
 
 /** The account part of Settings: sign in to keep your nights and universe on every device. */
@@ -2101,8 +2111,16 @@ function frontPage(returning = false) {
     links: [{ id: "how", label: "HOW TO PLAY" }, { id: "settings", label: "SETTINGS" }, { id: "credits", label: "CREDITS" }],
     onLink: menuSheet,
   });
-  app.querySelector(".intro")?.insertAdjacentHTML("beforeend", `<p class="intro-foot"><a href="/about">About</a><i>·</i><a href="/privacy">Privacy</a></p>`);
+  app.querySelector(".intro")?.insertAdjacentHTML("beforeend", `<p class="intro-foot"><a href="/about">About</a><i>·</i><a href="/privacy">Privacy</a>${TIP_URL ? `<i>·</i><a class="tip-link" href="${esc(TIP_URL)}" target="_blank" rel="noopener">Keep the telescope lit ☕</a>` : ""}</p>`);
 }
+
+initPixelFx();
+initCommunity({
+  app,
+  showAtlas,
+  play: (sky, objs) => { COMMUNITY = { sky, objs }; matcher = makeMatcher(OBJECTS.map((o) => o.names)); void openPlay("community"); },
+  openAccount: () => menuSheet("account"),
+});
 
 void initCloud(() => { if (app.querySelector(".intro")) frontPage(); });
 if (PREVIEW_NIGHT) void openPlay("practice");

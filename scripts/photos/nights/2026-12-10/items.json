@@ -1,0 +1,208 @@
+{
+ "date": "2026-12-10",
+ "items": [
+  {
+   "id": "wristwatch",
+   "band": 1,
+   "desc": "silver analog wristwatch with a white face and a brown leather strap",
+   "names": "watch, wristwatch, wrist watch",
+   "note": "Wristwatches caught on with soldiers in the First World War"
+  },
+  {
+   "id": "fork",
+   "band": 1,
+   "desc": "stainless steel dinner fork with four tines, angled view",
+   "names": "fork, dinner fork",
+   "note": "Forks took centuries to catch on in Europe; many thought them fussy"
+  },
+  {
+   "id": "elephant",
+   "band": 1,
+   "desc": "grey African elephant standing side view with big ears and curved tusks",
+   "names": "elephant, african elephant",
+   "note": "An elephant's trunk has tens of thousands of muscles"
+  },
+  {
+   "id": "toothpaste",
+   "band": 2,
+   "desc": "tube of toothpaste with a stripe of white and blue paste squeezed out",
+   "names": "toothpaste, toothpaste tube",
+   "note": "Ancient Egyptians cleaned their teeth with a powder of ash and eggshell"
+  },
+  {
+   "id": "goldfishbowl",
+   "band": 2,
+   "desc": "round glass goldfish bowl with one orange goldfish",
+   "names": "goldfish bowl, fishbowl, goldfish, fish bowl",
+   "note": "Goldfish were first bred in China over 1,000 years ago"
+  },
+  {
+   "id": "sandbucket",
+   "band": 2,
+   "desc": "red plastic beach bucket full of sand with a yellow spade stuck in it",
+   "names": "bucket and spade, bucket, pail, sand bucket, spade",
+   "note": "Seaside buckets and spades became popular in Victorian times"
+  },
+  {
+   "id": "skis",
+   "band": 2,
+   "desc": "pair of red downhill skis with ski poles crossed in front",
+   "names": "skis, ski, skiing",
+   "note": "The oldest skis found are about 8,000 years old"
+  },
+  {
+   "id": "safetypin",
+   "band": 2,
+   "desc": "large silver safety pin, closed",
+   "names": "safety pin",
+   "note": "The safety pin was invented in 1849 by Walter Hunt to pay a debt"
+  },
+  {
+   "id": "croissant",
+   "band": 2,
+   "desc": "golden flaky croissant",
+   "names": "croissant",
+   "note": "The croissant comes from the Austrian kipferl"
+  },
+  {
+   "id": "hotdog",
+   "band": 2,
+   "desc": "hot dog in a bun with a line of yellow mustard",
+   "names": "hot dog, hotdog, frankfurter",
+   "note": "Frankfurters are named after Frankfurt"
+  },
+  {
+   "id": "llama",
+   "band": 3,
+   "desc": "white and brown llama standing side view",
+   "names": "llama, alpaca",
+   "note": "Llamas hum to each other"
+  },
+  {
+   "id": "vhstape",
+   "band": 3,
+   "desc": "black VHS video cassette, three-quarter view",
+   "names": "vhs, vhs tape, videotape, video cassette, video tape",
+   "note": "A VHS tape holds about 250 metres of tape"
+  },
+  {
+   "id": "oilcan",
+   "band": 3,
+   "desc": "small metal oil can with a long thin spout",
+   "names": "oil can, oilcan, oiler",
+   "note": "Pressing the base pumps out a single drop of oil"
+  },
+  {
+   "id": "lifebuoy",
+   "band": 3,
+   "desc": "red and white ring lifebuoy with a rope around it",
+   "names": "life buoy, lifebuoy, life ring, life preserver, ring buoy",
+   "note": "Lifebuoys are often red or orange so they show up in water"
+  },
+  {
+   "id": "vendingmachine",
+   "band": 3,
+   "desc": "red drink vending machine with rows of bottles behind glass",
+   "names": "vending machine",
+   "note": "The first vending machine, around 50 AD, dispensed holy water"
+  },
+  {
+   "id": "crowbar",
+   "band": 3,
+   "desc": "black iron crowbar with a curved claw end",
+   "names": "crowbar, pry bar, wrecking bar",
+   "note": "A crowbar's claw end looks like a crow's foot"
+  },
+  {
+   "id": "rake",
+   "band": 3,
+   "desc": "garden leaf rake with a wooden handle and metal tines",
+   "names": "rake, leaf rake, garden rake",
+   "note": "Rakes have barely changed in over 2,000 years"
+  },
+  {
+   "id": "cottonboll",
+   "band": 4,
+   "desc": "open cotton boll with fluffy white cotton on a dried stem",
+   "names": "cotton, cotton boll, cotton plant",
+   "note": "Each boll holds about 30 seeds wrapped in fibre"
+  },
+  {
+   "id": "cuttlefish",
+   "band": 4,
+   "desc": "cuttlefish with a striped mottled body and fin skirt",
+   "names": "cuttlefish, cuttle",
+   "note": "Cuttlefish can change colour in under a second"
+  },
+  {
+   "id": "rhinobeetle",
+   "band": 4,
+   "desc": "black rhinoceros beetle with a long horn",
+   "names": "rhinoceros beetle, rhino beetle, hercules beetle, beetle",
+   "note": "Rhinoceros beetles can lift many times their own weight"
+  },
+  {
+   "id": "eggbeater",
+   "band": 4,
+   "desc": "hand-crank rotary egg beater with two metal whisks",
+   "names": "egg beater, eggbeater, hand mixer, rotary whisk, ?whisk",
+   "note": "The rotary egg beater was patented in the 1850s"
+  },
+  {
+   "id": "walkman",
+   "band": 4,
+   "desc": "blue portable cassette player with orange-foam headphones",
+   "names": "walkman, cassette player, personal stereo",
+   "note": "The Walkman first went on sale in 1979"
+  },
+  {
+   "id": "caliper",
+   "band": 4,
+   "desc": "stainless steel vernier caliper",
+   "names": "caliper, calliper, vernier caliper, calipers",
+   "note": "A vernier scale reads a tenth of a millimetre by lining up marks"
+  },
+  {
+   "id": "washboard",
+   "band": 4,
+   "desc": "wooden washboard with a ribbed metal surface",
+   "names": "washboard, wash board, scrubbing board",
+   "note": "Washboards later became instruments in skiffle and zydeco bands"
+  },
+  {
+   "id": "dulcimer",
+   "band": 5,
+   "desc": "hammered dulcimer, a trapezoid box with many strings and two small hammers",
+   "names": "hammered dulcimer, dulcimer, cimbalom, santur",
+   "note": "It's an ancestor of the piano"
+  },
+  {
+   "id": "leydenjar",
+   "band": 5,
+   "desc": "Leyden jar, a glass jar coated in metal foil with a brass rod and ball through the cork",
+   "names": "leyden jar, capacitor",
+   "note": "The Leyden jar was the first way to store electricity, in 1745"
+  },
+  {
+   "id": "tufteddeer",
+   "band": 5,
+   "desc": "tufted deer with a dark tuft on its forehead and small fangs",
+   "names": "tufted deer, deer",
+   "note": "Tufted deer males have long fang-like teeth"
+  },
+  {
+   "id": "shakuhachi",
+   "band": 5,
+   "desc": "Japanese shakuhachi bamboo flute",
+   "names": "shakuhachi, bamboo flute",
+   "note": "Zen monks played it as a form of meditation"
+  },
+  {
+   "id": "calliope",
+   "band": 6,
+   "desc": "red and gold steam calliope with a row of brass whistles on top",
+   "names": "calliope, steam organ",
+   "note": "A calliope can be heard for miles"
+  }
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "date": "2026-12-13",
+ "items": [
+  {
+   "id": "lemon",
+   "band": 1,
+   "desc": "bright yellow lemon, whole, with a small cut slice beside it",
+   "names": "lemon",
+   "note": "A lemon tree can carry flowers and fruit at the same time"
+  },
+  {
+   "id": "pear",
+   "band": 1,
+   "desc": "ripe yellow-green pear with a short brown stem and one leaf",
+   "names": "pear",
+   "note": "Pears ripen from the inside out, so they are picked while still hard",
+   "bg": "grey"
+  },
+  {
+   "id": "pumpkin",
+   "band": 1,
+   "desc": "big round orange pumpkin with a curly stem",
+   "names": "pumpkin",
+   "note": "The heaviest pumpkins weigh over 1,000 kg"
+  },
+  {
+   "id": "stapler",
+   "band": 2,
+   "desc": "black office stapler, closed, three-quarter view",
+   "names": "stapler",
+   "note": "One early stapler was made for King Louis XV of France"
+  },
+  {
+   "id": "dolphin",
+   "band": 2,
+   "desc": "bottlenose dolphin leaping, side view",
+   "names": "dolphin, bottlenose dolphin",
+   "note": "Dolphins sleep with half their brain at a time"
+  },
+  {
+   "id": "tugboat",
+   "band": 2,
+   "desc": "red and black harbour tugboat with a big rubber bumper on the bow",
+   "names": "tugboat, tug, tug boat, ?boat",
+   "note": "A tug is small but can push or pull ships many times its size"
+  },
+  {
+   "id": "blender",
+   "band": 2,
+   "desc": "kitchen blender with a glass jug full of pink smoothie on a silver base",
+   "names": "blender, liquidiser, liquidizer",
+   "note": "The blender was invented for making malted milkshakes"
+  },
+  {
+   "id": "flashlight",
+   "band": 2,
+   "desc": "black metal flashlight shining, three-quarter view",
+   "names": "flashlight, torch",
+   "note": "It was called a flash light because early batteries only made short flashes"
+  },
+  {
+   "id": "pinecone",
+   "band": 2,
+   "desc": "brown pine cone, open scales",
+   "names": "pine cone, pinecone, cone",
+   "note": "Pine cones close up in damp weather and open in dry"
+  },
+  {
+   "id": "microwave",
+   "band": 2,
+   "desc": "white countertop microwave oven with the door closed",
+   "names": "microwave, microwave oven",
+   "note": "The microwave oven was discovered when a radar engineer's chocolate bar melted"
+  },
+  {
+   "id": "shrimp",
+   "band": 3,
+   "desc": "pink cooked shrimp, curled",
+   "names": "shrimp, prawn",
+   "note": "A shrimp's heart is in its head"
+  },
+  {
+   "id": "tuba",
+   "band": 3,
+   "desc": "large shiny brass tuba with its bell pointing up",
+   "names": "tuba",
+   "note": "Unwound, a tuba's tubing is about 5.5 metres long"
+  },
+  {
+   "id": "walkietalkie",
+   "band": 3,
+   "desc": "black walkie-talkie radio with a stubby antenna",
+   "names": "walkie-talkie, walkie talkie, two-way radio, radio",
+   "note": "Walkie-talkies were first made for the Second World War"
+  },
+  {
+   "id": "pancakes",
+   "band": 3,
+   "desc": "stack of pancakes with butter and syrup dripping",
+   "names": "pancakes, pancake, hotcakes, flapjacks",
+   "note": "The tallest pancake stack measured over 1 metre"
+  },
+  {
+   "id": "papaya",
+   "band": 3,
+   "desc": "papaya cut in half lengthwise showing orange flesh and black seeds",
+   "names": "papaya, pawpaw",
+   "note": "Papaya contains an enzyme that tenderises meat"
+  },
+  {
+   "id": "maracas",
+   "band": 3,
+   "desc": "pair of painted wooden maracas",
+   "names": "maracas, maraca, shakers",
+   "note": "Maracas were first made from dried gourds full of seeds"
+  },
+  {
+   "id": "beret",
+   "band": 3,
+   "desc": "red wool beret, slightly tilted",
+   "names": "beret",
+   "note": "Berets were worn by Basque shepherds long before soldiers"
+  },
+  {
+   "id": "molamola",
+   "band": 4,
+   "desc": "ocean sunfish (mola mola), huge flat round body with tall fins, side view",
+   "names": "sunfish, ocean sunfish, mola, mola mola",
+   "note": "A female sunfish can carry 300 million eggs"
+  },
+  {
+   "id": "candlestickphone",
+   "band": 4,
+   "desc": "black 1920s candlestick telephone with a separate earpiece on a cord",
+   "names": "candlestick phone, candlestick telephone, telephone, phone",
+   "note": "You spoke into the top and held the earpiece to your ear"
+  },
+  {
+   "id": "coffeegrinder",
+   "band": 4,
+   "desc": "wooden hand coffee grinder with a brass top and crank handle",
+   "names": "coffee grinder, coffee mill, grinder",
+   "note": "A hand mill grinds more evenly than chopping blades"
+  },
+  {
+   "id": "seacucumber",
+   "band": 4,
+   "desc": "spiky orange sea cucumber",
+   "names": "sea cucumber",
+   "note": "A sea cucumber can push out its insides to escape"
+  },
+  {
+   "id": "loofah",
+   "band": 4,
+   "desc": "dried loofah sponge, beige fibrous cylinder",
+   "names": "loofah, luffa, loofah sponge",
+   "note": "Loofahs are dried gourds, not sea sponges"
+  },
+  {
+   "id": "mudskipper",
+   "band": 4,
+   "desc": "mudskipper fish propped up on its fins on mud, bulging eyes on top of its head",
+   "names": "mudskipper",
+   "note": "Mudskippers breathe through their skin when out of water"
+  },
+  {
+   "id": "dungbeetle",
+   "band": 4,
+   "desc": "dung beetle rolling a ball of dung",
+   "names": "dung beetle, scarab, scarab beetle",
+   "note": "Dung beetles steer by the Milky Way at night"
+  },
+  {
+   "id": "sedanchair",
+   "band": 5,
+   "desc": "ornate enclosed sedan chair with two long carrying poles",
+   "names": "sedan chair, litter, palanquin",
+   "note": "Two porters carried it through narrow city streets"
+  },
+  {
+   "id": "wimshurst",
+   "band": 5,
+   "desc": "Wimshurst machine, two large glass discs with brass combs and two brass spark balls",
+   "names": "wimshurst machine, wimshurst, electrostatic generator",
+   "note": "It makes sparks of several centimetres"
+  },
+  {
+   "id": "matamata",
+   "band": 5,
+   "desc": "matamata turtle, flat triangular head and bumpy shell",
+   "names": "matamata, matamata turtle",
+   "note": "It catches fish by sucking them in"
+  },
+  {
+   "id": "ophicleide",
+   "band": 5,
+   "desc": "brass ophicleide, a tall keyed bass horn with a bell pointing up",
+   "names": "ophicleide",
+   "note": "The ophicleide was replaced by the tuba"
+  },
+  {
+   "id": "zograscope",
+   "band": 6,
+   "desc": "zograscope, a large lens on a stand with a tilted mirror for viewing prints",
+   "names": "zograscope, optical diagonal machine",
+   "note": "It made flat prints look deep, a 1700s amusement"
+  }
+ ]
+}
