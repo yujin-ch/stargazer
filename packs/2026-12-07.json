@@ -1,0 +1,309 @@
+{
+ "date": "2026-12-07",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "turtle",
+   "img": "6a5d5f03b216b6ae",
+   "band": 1,
+   "names": [
+    "turtle",
+    "sea turtle",
+    "green turtle"
+   ],
+   "note": "Sea turtles return to the beach where they hatched to lay their eggs"
+  },
+  {
+   "id": "mug",
+   "img": "a4fc5445e083f290",
+   "band": 1,
+   "names": [
+    "mug",
+    "coffee mug",
+    "cup"
+   ],
+   "note": "The mug shape has been made for over 7,000 years"
+  },
+  {
+   "id": "snowman",
+   "img": "a2b6fdc4fa6dcffd",
+   "band": 1,
+   "names": [
+    "snowman",
+    "snow man"
+   ],
+   "note": "The oldest known picture of a snowman is from a book of hours around 1380"
+  },
+  {
+   "id": "acorn",
+   "img": "58c23f3f36069809",
+   "band": 2,
+   "names": [
+    "acorn"
+   ],
+   "note": "A big oak can drop 10,000 acorns in a good year"
+  },
+  {
+   "id": "treasurechest",
+   "img": "3180766903b2af98",
+   "band": 2,
+   "names": [
+    "treasure chest",
+    "chest",
+    "treasure"
+   ],
+   "note": "Real pirates rarely buried treasure; most spent it"
+  },
+  {
+   "id": "rhinoceros",
+   "img": "d1f5faf003c6569e",
+   "band": 2,
+   "names": [
+    "rhinoceros",
+    "rhino",
+    "white rhino"
+   ],
+   "note": "A rhino's horn is made of keratin, like your fingernails"
+  },
+  {
+   "id": "paperclip",
+   "img": "6e4672fbc043026f",
+   "band": 2,
+   "names": [
+    "paper clip",
+    "paperclip"
+   ],
+   "note": "The classic double-loop design is called the Gem clip"
+  },
+  {
+   "id": "bathtub",
+   "img": "735d85a859107f38",
+   "band": 2,
+   "names": [
+    "bathtub",
+    "bath",
+    "tub",
+    "clawfoot tub"
+   ],
+   "note": "Clawfoot tubs were popular in the late 1800s"
+  },
+  {
+   "id": "coconut",
+   "img": "fbc6e9fac80f8fd9",
+   "band": 2,
+   "names": [
+    "coconut"
+   ],
+   "note": "A coconut can float across oceans and still sprout"
+  },
+  {
+   "id": "piggybank",
+   "img": "4903ea026620f786",
+   "band": 2,
+   "names": [
+    "piggy bank",
+    "piggybank",
+    "money box"
+   ],
+   "note": "Piggy banks may come from pygg, an orange clay used for jars"
+  },
+  {
+   "id": "phonebooth",
+   "img": "53a8117071e36146",
+   "band": 3,
+   "names": [
+    "phone booth",
+    "telephone box",
+    "phone box",
+    "telephone booth",
+    "red phone box"
+   ],
+   "note": "The red phone box was designed by Giles Gilbert Scott"
+  },
+  {
+   "id": "fireextinguisher",
+   "img": "ef4e9d1caad8914d",
+   "band": 3,
+   "names": [
+    "fire extinguisher",
+    "extinguisher"
+   ],
+   "note": "Extinguishers are colour coded for different kinds of fires"
+  },
+  {
+   "id": "swissknife",
+   "img": "f2669c23a9fb52eb",
+   "band": 3,
+   "names": [
+    "swiss army knife",
+    "pocket knife",
+    "penknife",
+    "multitool"
+   ],
+   "note": "The Swiss Army first ordered these knives in 1891"
+  },
+  {
+   "id": "moose",
+   "img": "cb89e8d5117b9bb9",
+   "band": 3,
+   "names": [
+    "moose",
+    "elk"
+   ],
+   "note": "A moose's antlers can span nearly 2 metres"
+  },
+  {
+   "id": "birdhouse",
+   "img": "c31a91f2d4b2e3f7",
+   "band": 3,
+   "names": [
+    "birdhouse",
+    "bird house",
+    "nest box",
+    "nesting box"
+   ],
+   "note": "The size of the hole decides which birds can move in"
+  },
+  {
+   "id": "clarinet",
+   "img": "80d24de0e22abef4",
+   "band": 3,
+   "names": [
+    "clarinet"
+   ],
+   "note": "The clarinet's sound comes from a single reed"
+  },
+  {
+   "id": "pressurecooker",
+   "img": "6bdddac6bc4b03c2",
+   "band": 3,
+   "names": [
+    "pressure cooker"
+   ],
+   "note": "Higher pressure lets water boil hotter, so food cooks faster"
+  },
+  {
+   "id": "staranise",
+   "img": "f18450d8eaacedcc",
+   "band": 4,
+   "names": [
+    "star anise",
+    "anise"
+   ],
+   "note": "Star anise is a key flavour in Chinese five spice"
+  },
+  {
+   "id": "custardapple",
+   "img": "7abd1e389a96fce5",
+   "band": 4,
+   "names": [
+    "custard apple",
+    "sugar apple",
+    "sweetsop",
+    "cherimoya"
+   ],
+   "note": "Each segment of a sugar apple holds one seed"
+  },
+  {
+   "id": "tamarind",
+   "img": "aaacdcf549707825",
+   "band": 4,
+   "names": [
+    "tamarind"
+   ],
+   "note": "Tamarind is in Worcestershire sauce"
+  },
+  {
+   "id": "bittermelon",
+   "img": "b7f13a2b55e32874",
+   "band": 4,
+   "names": [
+    "bitter melon",
+    "bitter gourd",
+    "karela",
+    "goya"
+   ],
+   "note": "Bitter melon is the bitterest of all eaten vegetables"
+  },
+  {
+   "id": "multimeter",
+   "img": "4abd61d74df05308",
+   "band": 4,
+   "names": [
+    "multimeter",
+    "voltmeter",
+    "meter"
+   ],
+   "note": "One multimeter measures volts, amps and ohms"
+  },
+  {
+   "id": "truffle",
+   "img": "62e56775e4210e9d",
+   "band": 4,
+   "names": [
+    "truffle",
+    "black truffle"
+   ],
+   "note": "Pigs and dogs are trained to sniff out truffles underground"
+  },
+  {
+   "id": "aardvark",
+   "img": "cf88ceee44c1f7fc",
+   "band": 4,
+   "names": [
+    "aardvark",
+    "antbear"
+   ],
+   "note": "Aardvark means earth pig in Afrikaans"
+  },
+  {
+   "id": "praxinoscope",
+   "img": "5a3c7ecd272c63da",
+   "band": 5,
+   "names": [
+    "praxinoscope"
+   ],
+   "note": "It used mirrors instead of slits to make pictures move"
+  },
+  {
+   "id": "guiro",
+   "img": "6c74dec2c3abb89c",
+   "band": 5,
+   "names": [
+    "guiro",
+    "g\u00fciro"
+   ],
+   "note": "The guiro is played by scraping a stick over its ridges"
+  },
+  {
+   "id": "olm",
+   "img": "d61221f17e538603",
+   "band": 5,
+   "names": [
+    "olm",
+    "proteus",
+    "cave salamander"
+   ],
+   "note": "An olm can go years without eating"
+  },
+  {
+   "id": "retort",
+   "img": "66f1efa3cd3a77fb",
+   "band": 5,
+   "names": [
+    "retort"
+   ],
+   "note": "Retorts were used by alchemists to distil substances"
+  },
+  {
+   "id": "kinetoscope",
+   "img": "ffa28b5278eb98a5",
+   "band": 6,
+   "names": [
+    "kinetoscope"
+   ],
+   "note": "One person at a time watched films through its peephole"
+  }
+ ]
+}

@@ -180,9 +180,10 @@
   {
    "id": "wimshurst",
    "band": 5,
-   "desc": "Wimshurst machine, two large glass discs with brass combs and two brass spark balls",
+   "desc": "Wimshurst machine: two large upright black discs with metal foil strips, side by side on a wooden base, brass combs and two brass spark balls on rods above",
    "names": "wimshurst machine, wimshurst, electrostatic generator",
-   "note": "It makes sparks of several centimetres"
+   "note": "It makes sparks of several centimetres",
+   "bg": "grey"
   },
   {
    "id": "matamata",
@@ -194,9 +195,10 @@
   {
    "id": "ophicleide",
    "band": 5,
-   "desc": "brass ophicleide, a tall keyed bass horn with a bell pointing up",
+   "desc": "brass ophicleide: a tall conical brass bass horn folded back on itself like a bassoon, with a wide bell pointing up, large round brass key pads along the tube and a curved mouthpiece pipe",
    "names": "ophicleide",
-   "note": "The ophicleide was replaced by the tuba"
+   "note": "The ophicleide was replaced by the tuba",
+   "bg": "grey"
   },
   {
    "id": "zograscope",

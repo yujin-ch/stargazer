@@ -1,0 +1,306 @@
+{
+ "date": "2026-12-13",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "lemon",
+   "img": "3359267f889d83a7",
+   "band": 1,
+   "names": [
+    "lemon"
+   ],
+   "note": "A lemon tree can carry flowers and fruit at the same time"
+  },
+  {
+   "id": "pear",
+   "img": "f2cfe8ac6503f983",
+   "band": 1,
+   "names": [
+    "pear"
+   ],
+   "note": "Pears ripen from the inside out, so they are picked while still hard"
+  },
+  {
+   "id": "pumpkin",
+   "img": "8dd81a2cb59ad526",
+   "band": 1,
+   "names": [
+    "pumpkin"
+   ],
+   "note": "The heaviest pumpkins weigh over 1,000 kg"
+  },
+  {
+   "id": "stapler",
+   "img": "3deb54a0f2f8352e",
+   "band": 2,
+   "names": [
+    "stapler"
+   ],
+   "note": "One early stapler was made for King Louis XV of France"
+  },
+  {
+   "id": "dolphin",
+   "img": "617908771dae7e50",
+   "band": 2,
+   "names": [
+    "dolphin",
+    "bottlenose dolphin"
+   ],
+   "note": "Dolphins sleep with half their brain at a time"
+  },
+  {
+   "id": "tugboat",
+   "img": "0cd927195f7e45cb",
+   "band": 2,
+   "names": [
+    "tugboat",
+    "tug",
+    "tug boat",
+    "?boat"
+   ],
+   "note": "A tug is small but can push or pull ships many times its size"
+  },
+  {
+   "id": "blender",
+   "img": "d363b45dceffa87d",
+   "band": 2,
+   "names": [
+    "blender",
+    "liquidiser",
+    "liquidizer"
+   ],
+   "note": "The blender was invented for making malted milkshakes"
+  },
+  {
+   "id": "flashlight",
+   "img": "b7a18cd7c5ba0e2a",
+   "band": 2,
+   "names": [
+    "flashlight",
+    "torch"
+   ],
+   "note": "It was called a flash light because early batteries only made short flashes"
+  },
+  {
+   "id": "pinecone",
+   "img": "2d8688f773da4bb9",
+   "band": 2,
+   "names": [
+    "pine cone",
+    "pinecone",
+    "cone"
+   ],
+   "note": "Pine cones close up in damp weather and open in dry"
+  },
+  {
+   "id": "microwave",
+   "img": "b170f88da1c6465a",
+   "band": 2,
+   "names": [
+    "microwave",
+    "microwave oven"
+   ],
+   "note": "The microwave oven was discovered when a radar engineer's chocolate bar melted"
+  },
+  {
+   "id": "shrimp",
+   "img": "3ef25081c181d46d",
+   "band": 3,
+   "names": [
+    "shrimp",
+    "prawn"
+   ],
+   "note": "A shrimp's heart is in its head"
+  },
+  {
+   "id": "tuba",
+   "img": "e8adef99d6d05c1b",
+   "band": 3,
+   "names": [
+    "tuba"
+   ],
+   "note": "Unwound, a tuba's tubing is about 5.5 metres long"
+  },
+  {
+   "id": "walkietalkie",
+   "img": "fe02b96e87f3de71",
+   "band": 3,
+   "names": [
+    "walkie-talkie",
+    "walkie talkie",
+    "two-way radio",
+    "radio"
+   ],
+   "note": "Walkie-talkies were first made for the Second World War"
+  },
+  {
+   "id": "pancakes",
+   "img": "1d0c20f66dca2e3b",
+   "band": 3,
+   "names": [
+    "pancakes",
+    "pancake",
+    "hotcakes",
+    "flapjacks"
+   ],
+   "note": "The tallest pancake stack measured over 1 metre"
+  },
+  {
+   "id": "papaya",
+   "img": "bca168746bfc97f0",
+   "band": 3,
+   "names": [
+    "papaya",
+    "pawpaw"
+   ],
+   "note": "Papaya contains an enzyme that tenderises meat"
+  },
+  {
+   "id": "maracas",
+   "img": "14ded1865f7cdece",
+   "band": 3,
+   "names": [
+    "maracas",
+    "maraca",
+    "shakers"
+   ],
+   "note": "Maracas were first made from dried gourds full of seeds"
+  },
+  {
+   "id": "beret",
+   "img": "8a5ca3e1b0df47cc",
+   "band": 3,
+   "names": [
+    "beret"
+   ],
+   "note": "Berets were worn by Basque shepherds long before soldiers"
+  },
+  {
+   "id": "molamola",
+   "img": "d9ab4801c7c6050a",
+   "band": 4,
+   "names": [
+    "sunfish",
+    "ocean sunfish",
+    "mola",
+    "mola mola"
+   ],
+   "note": "A female sunfish can carry 300 million eggs"
+  },
+  {
+   "id": "candlestickphone",
+   "img": "36f58f2f8057e736",
+   "band": 4,
+   "names": [
+    "candlestick phone",
+    "candlestick telephone",
+    "telephone",
+    "phone"
+   ],
+   "note": "You spoke into the top and held the earpiece to your ear"
+  },
+  {
+   "id": "coffeegrinder",
+   "img": "bcf5d1bac1602d97",
+   "band": 4,
+   "names": [
+    "coffee grinder",
+    "coffee mill",
+    "grinder"
+   ],
+   "note": "A hand mill grinds more evenly than chopping blades"
+  },
+  {
+   "id": "seacucumber",
+   "img": "4fad372e4cc83c5a",
+   "band": 4,
+   "names": [
+    "sea cucumber"
+   ],
+   "note": "A sea cucumber can push out its insides to escape"
+  },
+  {
+   "id": "loofah",
+   "img": "01c4a13fa4256916",
+   "band": 4,
+   "names": [
+    "loofah",
+    "luffa",
+    "loofah sponge"
+   ],
+   "note": "Loofahs are dried gourds, not sea sponges"
+  },
+  {
+   "id": "mudskipper",
+   "img": "8e965d60bd76ae43",
+   "band": 4,
+   "names": [
+    "mudskipper"
+   ],
+   "note": "Mudskippers breathe through their skin when out of water"
+  },
+  {
+   "id": "dungbeetle",
+   "img": "0506fb6af8a82315",
+   "band": 4,
+   "names": [
+    "dung beetle",
+    "scarab",
+    "scarab beetle"
+   ],
+   "note": "Dung beetles steer by the Milky Way at night"
+  },
+  {
+   "id": "sedanchair",
+   "img": "2dde77b298d010a8",
+   "band": 5,
+   "names": [
+    "sedan chair",
+    "litter",
+    "palanquin"
+   ],
+   "note": "Two porters carried it through narrow city streets"
+  },
+  {
+   "id": "wimshurst",
+   "img": "be2dd5c2f35f8d0f",
+   "band": 5,
+   "names": [
+    "wimshurst machine",
+    "wimshurst",
+    "electrostatic generator"
+   ],
+   "note": "It makes sparks of several centimetres"
+  },
+  {
+   "id": "matamata",
+   "img": "d3bf152323a4ac77",
+   "band": 5,
+   "names": [
+    "matamata",
+    "matamata turtle"
+   ],
+   "note": "It catches fish by sucking them in"
+  },
+  {
+   "id": "ophicleide",
+   "img": "81b2a07195ca78e8",
+   "band": 5,
+   "names": [
+    "ophicleide"
+   ],
+   "note": "The ophicleide was replaced by the tuba"
+  },
+  {
+   "id": "zograscope",
+   "img": "46bae293fe4ee64b",
+   "band": 6,
+   "names": [
+    "zograscope",
+    "optical diagonal machine"
+   ],
+   "note": "It made flat prints look deep, a 1700s amusement"
+  }
+ ]
+}

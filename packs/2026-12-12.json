@@ -1,0 +1,308 @@
+{
+ "date": "2026-12-12",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "spoon",
+   "img": "69ca92c5b6853101",
+   "band": 1,
+   "names": [
+    "spoon",
+    "teaspoon",
+    "tablespoon"
+   ],
+   "note": "The word spoon once meant a chip of wood"
+  },
+  {
+   "id": "lion",
+   "img": "f33c06c9279b6d66",
+   "band": 1,
+   "names": [
+    "lion"
+   ],
+   "note": "A lion's roar can be heard about 8 km away"
+  },
+  {
+   "id": "hamburger",
+   "img": "549ea7a4197a8ce4",
+   "band": 1,
+   "names": [
+    "hamburger",
+    "burger",
+    "cheeseburger"
+   ],
+   "note": "Hamburgers are named after the city of Hamburg"
+  },
+  {
+   "id": "trophy",
+   "img": "cd8862e79b0e0390",
+   "band": 2,
+   "names": [
+    "trophy",
+    "cup",
+    "trophy cup"
+   ],
+   "note": "Ancient Greeks made trophies from captured armour"
+  },
+  {
+   "id": "parrot",
+   "img": "60023cf241f1d800",
+   "band": 2,
+   "names": [
+    "parrot",
+    "macaw",
+    "scarlet macaw"
+   ],
+   "note": "Macaws can live for over 50 years"
+  },
+  {
+   "id": "windmill",
+   "img": "5de1e57b2548512a",
+   "band": 2,
+   "names": [
+    "windmill",
+    "wind mill"
+   ],
+   "note": "Dutch windmills pumped water out to make land from the sea"
+  },
+  {
+   "id": "popcorn",
+   "img": "d007fae8c1fb84c1",
+   "band": 2,
+   "names": [
+    "popcorn"
+   ],
+   "note": "Popcorn pops because water inside the kernel turns to steam"
+  },
+  {
+   "id": "lipstick",
+   "img": "491f905b73510d58",
+   "band": 2,
+   "names": [
+    "lipstick"
+   ],
+   "note": "Ancient Mesopotamians crushed gemstones to colour their lips"
+  },
+  {
+   "id": "grater",
+   "img": "a0535a0d6cb75864",
+   "band": 2,
+   "names": [
+    "grater",
+    "cheese grater",
+    "box grater"
+   ],
+   "note": "The box grater was invented in the 1540s in France"
+  },
+  {
+   "id": "lawnmower",
+   "img": "383bab9761f2c1cd",
+   "band": 2,
+   "names": [
+    "lawn mower",
+    "lawnmower",
+    "mower"
+   ],
+   "note": "The first lawn mower, in 1830, was based on a cloth-trimming machine"
+  },
+  {
+   "id": "vulture",
+   "img": "bd907064c3ae5e36",
+   "band": 3,
+   "names": [
+    "vulture",
+    "griffon vulture"
+   ],
+   "note": "A vulture's stomach acid can kill most germs"
+  },
+  {
+   "id": "pickaxe",
+   "img": "23a7728cd7c8faab",
+   "band": 3,
+   "names": [
+    "pickaxe",
+    "pick axe",
+    "pick",
+    "mattock"
+   ],
+   "note": "A pickaxe concentrates force on a small point to break rock"
+  },
+  {
+   "id": "tapemeasure",
+   "img": "285a232b945e8909",
+   "band": 3,
+   "names": [
+    "tape measure",
+    "measuring tape"
+   ],
+   "note": "The tape's hook is loose on purpose, so it measures inside and outside the same"
+  },
+  {
+   "id": "joystick",
+   "img": "df5cbe9681384b07",
+   "band": 3,
+   "names": [
+    "joystick"
+   ],
+   "note": "The word joystick was in use for airplane controls by 1910"
+  },
+  {
+   "id": "parkingmeter",
+   "img": "dc18cdd8072959f7",
+   "band": 3,
+   "names": [
+    "parking meter",
+    "meter"
+   ],
+   "note": "The first parking meter was installed in Oklahoma City in 1935"
+  },
+  {
+   "id": "pram",
+   "img": "d76df4cd4c836602",
+   "band": 3,
+   "names": [
+    "pram",
+    "baby carriage",
+    "perambulator",
+    "stroller",
+    "buggy"
+   ],
+   "note": "Pram is short for perambulator, meaning one who walks"
+  },
+  {
+   "id": "bongos",
+   "img": "63a6748adb8674fb",
+   "band": 3,
+   "names": [
+    "bongos",
+    "bongo drums",
+    "bongo"
+   ],
+   "note": "Bongos come from eastern Cuba"
+  },
+  {
+   "id": "pitcherplant",
+   "img": "0e1df2ef315693fc",
+   "band": 4,
+   "names": [
+    "pitcher plant",
+    "nepenthes"
+   ],
+   "note": "Pitcher plants drown insects in their slippery cups"
+  },
+  {
+   "id": "ginger",
+   "img": "36146e98fcd9e2ee",
+   "band": 4,
+   "names": [
+    "ginger",
+    "ginger root"
+   ],
+   "note": "Ginger is a rhizome, an underground stem"
+  },
+  {
+   "id": "overheadprojector",
+   "img": "7dd94d4fa5b748d8",
+   "band": 4,
+   "names": [
+    "overhead projector",
+    "ohp",
+    "projector"
+   ],
+   "note": "Teachers wrote on clear sheets that it beamed onto the wall"
+  },
+  {
+   "id": "saladspinner",
+   "img": "2320a6f935de455b",
+   "band": 4,
+   "names": [
+    "salad spinner"
+   ],
+   "note": "Spinning throws water off the leaves"
+  },
+  {
+   "id": "jerboa",
+   "img": "73d70c54ee8eee45",
+   "band": 4,
+   "names": [
+    "jerboa",
+    "desert jerboa"
+   ],
+   "note": "Jerboas hop like tiny kangaroos"
+  },
+  {
+   "id": "citrusjuicer",
+   "img": "5d37c150847ab25a",
+   "band": 4,
+   "names": [
+    "citrus juicer",
+    "juicer",
+    "lemon squeezer",
+    "reamer"
+   ],
+   "note": "The ridged dome is called a reamer"
+  },
+  {
+   "id": "reeltoreel",
+   "img": "83268e31cf12cf99",
+   "band": 4,
+   "names": [
+    "reel-to-reel",
+    "reel to reel",
+    "tape recorder",
+    "tape deck"
+   ],
+   "note": "Reel-to-reel recorders were used in studios before cassettes"
+  },
+  {
+   "id": "numbat",
+   "img": "e9a512e0bb8b16cb",
+   "band": 5,
+   "names": [
+    "numbat",
+    "banded anteater"
+   ],
+   "note": "A numbat can eat 20,000 termites a day"
+  },
+  {
+   "id": "kora",
+   "img": "825cacc8f4849f94",
+   "band": 5,
+   "names": [
+    "kora"
+   ],
+   "note": "The kora has 21 strings"
+  },
+  {
+   "id": "harpsichord",
+   "img": "e1ee6bb123b69b2d",
+   "band": 5,
+   "names": [
+    "harpsichord",
+    "?piano"
+   ],
+   "note": "A harpsichord plucks its strings, a piano hits them"
+  },
+  {
+   "id": "quipu",
+   "img": "21cf82db274efed7",
+   "band": 5,
+   "names": [
+    "quipu",
+    "khipu",
+    "knot record"
+   ],
+   "note": "The Inca recorded numbers in knots on strings"
+  },
+  {
+   "id": "harmonograph",
+   "img": "2d25427fea8f842c",
+   "band": 6,
+   "names": [
+    "harmonograph"
+   ],
+   "note": "Its pendulums draw spirals that show musical ratios"
+  }
+ ]
+}

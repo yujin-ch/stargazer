@@ -160,9 +160,10 @@
   {
    "id": "protractor",
    "band": 4,
-   "desc": "clear plastic half-circle protractor with degree markings",
+   "desc": "solid opaque white plastic half-circle protractor with black degree markings and numbers, not see-through",
    "names": "protractor",
-   "note": "Protractors measure angles in degrees, 180 of them in a half circle"
+   "note": "Protractors measure angles in degrees, 180 of them in a half circle",
+   "bg": "grey"
   },
   {
    "id": "atlasmoth",

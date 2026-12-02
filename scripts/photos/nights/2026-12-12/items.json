@@ -145,9 +145,10 @@
   {
    "id": "saladspinner",
    "band": 4,
-   "desc": "clear salad spinner with a pump knob on the lid, full of lettuce",
+   "desc": "salad spinner: a white plastic bowl with a white lid and a pump knob on top, closed, no lettuce visible",
    "names": "salad spinner",
-   "note": "Spinning throws water off the leaves"
+   "note": "Spinning throws water off the leaves",
+   "bg": "grey"
   },
   {
    "id": "jerboa",

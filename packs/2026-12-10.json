@@ -1,0 +1,323 @@
+{
+ "date": "2026-12-10",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "wristwatch",
+   "img": "1a5a612e009ed9cf",
+   "band": 1,
+   "names": [
+    "watch",
+    "wristwatch",
+    "wrist watch"
+   ],
+   "note": "Wristwatches caught on with soldiers in the First World War"
+  },
+  {
+   "id": "fork",
+   "img": "43c4ca703d2b3067",
+   "band": 1,
+   "names": [
+    "fork",
+    "dinner fork"
+   ],
+   "note": "Forks took centuries to catch on in Europe; many thought them fussy"
+  },
+  {
+   "id": "elephant",
+   "img": "47d95995b5c3ec5b",
+   "band": 1,
+   "names": [
+    "elephant",
+    "african elephant"
+   ],
+   "note": "An elephant's trunk has tens of thousands of muscles"
+  },
+  {
+   "id": "toothpaste",
+   "img": "c93a58ec31bc937c",
+   "band": 2,
+   "names": [
+    "toothpaste",
+    "toothpaste tube"
+   ],
+   "note": "Ancient Egyptians cleaned their teeth with a powder of ash and eggshell"
+  },
+  {
+   "id": "goldfishbowl",
+   "img": "4d6f49e662d17c62",
+   "band": 2,
+   "names": [
+    "goldfish bowl",
+    "fishbowl",
+    "goldfish",
+    "fish bowl"
+   ],
+   "note": "Goldfish were first bred in China over 1,000 years ago"
+  },
+  {
+   "id": "sandbucket",
+   "img": "df88b7cbb1c72713",
+   "band": 2,
+   "names": [
+    "bucket and spade",
+    "bucket",
+    "pail",
+    "sand bucket",
+    "spade"
+   ],
+   "note": "Seaside buckets and spades became popular in Victorian times"
+  },
+  {
+   "id": "skis",
+   "img": "f570b3d085459c17",
+   "band": 2,
+   "names": [
+    "skis",
+    "ski",
+    "skiing"
+   ],
+   "note": "The oldest skis found are about 8,000 years old"
+  },
+  {
+   "id": "safetypin",
+   "img": "2e69470ea71143bd",
+   "band": 2,
+   "names": [
+    "safety pin"
+   ],
+   "note": "The safety pin was invented in 1849 by Walter Hunt to pay a debt"
+  },
+  {
+   "id": "croissant",
+   "img": "424bb6324e0394e8",
+   "band": 2,
+   "names": [
+    "croissant"
+   ],
+   "note": "The croissant comes from the Austrian kipferl"
+  },
+  {
+   "id": "hotdog",
+   "img": "0d9899afd642677f",
+   "band": 2,
+   "names": [
+    "hot dog",
+    "hotdog",
+    "frankfurter"
+   ],
+   "note": "Frankfurters are named after Frankfurt"
+  },
+  {
+   "id": "llama",
+   "img": "bdf4b86282c25c58",
+   "band": 3,
+   "names": [
+    "llama",
+    "alpaca"
+   ],
+   "note": "Llamas hum to each other"
+  },
+  {
+   "id": "vhstape",
+   "img": "0328970a8f6a336d",
+   "band": 3,
+   "names": [
+    "vhs",
+    "vhs tape",
+    "videotape",
+    "video cassette",
+    "video tape"
+   ],
+   "note": "A VHS tape holds about 250 metres of tape"
+  },
+  {
+   "id": "oilcan",
+   "img": "b1f6f5bcdab0d595",
+   "band": 3,
+   "names": [
+    "oil can",
+    "oilcan",
+    "oiler"
+   ],
+   "note": "Pressing the base pumps out a single drop of oil"
+  },
+  {
+   "id": "lifebuoy",
+   "img": "ae37a44974cb290a",
+   "band": 3,
+   "names": [
+    "life buoy",
+    "lifebuoy",
+    "life ring",
+    "life preserver",
+    "ring buoy"
+   ],
+   "note": "Lifebuoys are often red or orange so they show up in water"
+  },
+  {
+   "id": "vendingmachine",
+   "img": "0c477026582260c7",
+   "band": 3,
+   "names": [
+    "vending machine"
+   ],
+   "note": "The first vending machine, around 50 AD, dispensed holy water"
+  },
+  {
+   "id": "crowbar",
+   "img": "f97510bb8acfa9be",
+   "band": 3,
+   "names": [
+    "crowbar",
+    "pry bar",
+    "wrecking bar"
+   ],
+   "note": "A crowbar's claw end looks like a crow's foot"
+  },
+  {
+   "id": "rake",
+   "img": "441aeb3bae4862a5",
+   "band": 3,
+   "names": [
+    "rake",
+    "leaf rake",
+    "garden rake"
+   ],
+   "note": "Rakes have barely changed in over 2,000 years"
+  },
+  {
+   "id": "cottonboll",
+   "img": "77e0329ef3206914",
+   "band": 4,
+   "names": [
+    "cotton",
+    "cotton boll",
+    "cotton plant"
+   ],
+   "note": "Each boll holds about 30 seeds wrapped in fibre"
+  },
+  {
+   "id": "cuttlefish",
+   "img": "45f15eff57b22fb5",
+   "band": 4,
+   "names": [
+    "cuttlefish",
+    "cuttle"
+   ],
+   "note": "Cuttlefish can change colour in under a second"
+  },
+  {
+   "id": "rhinobeetle",
+   "img": "95b7076555377054",
+   "band": 4,
+   "names": [
+    "rhinoceros beetle",
+    "rhino beetle",
+    "hercules beetle",
+    "beetle"
+   ],
+   "note": "Rhinoceros beetles can lift many times their own weight"
+  },
+  {
+   "id": "eggbeater",
+   "img": "f71a7e6922228a0b",
+   "band": 4,
+   "names": [
+    "egg beater",
+    "eggbeater",
+    "hand mixer",
+    "rotary whisk",
+    "?whisk"
+   ],
+   "note": "The rotary egg beater was patented in the 1850s"
+  },
+  {
+   "id": "walkman",
+   "img": "04804a1791a09470",
+   "band": 4,
+   "names": [
+    "walkman",
+    "cassette player",
+    "personal stereo"
+   ],
+   "note": "The Walkman first went on sale in 1979"
+  },
+  {
+   "id": "caliper",
+   "img": "e11cd0006943d357",
+   "band": 4,
+   "names": [
+    "caliper",
+    "calliper",
+    "vernier caliper",
+    "calipers"
+   ],
+   "note": "A vernier scale reads a tenth of a millimetre by lining up marks"
+  },
+  {
+   "id": "washboard",
+   "img": "a70ef024ef521d5b",
+   "band": 4,
+   "names": [
+    "washboard",
+    "wash board",
+    "scrubbing board"
+   ],
+   "note": "Washboards later became instruments in skiffle and zydeco bands"
+  },
+  {
+   "id": "dulcimer",
+   "img": "a7ef50caec206951",
+   "band": 5,
+   "names": [
+    "hammered dulcimer",
+    "dulcimer",
+    "cimbalom",
+    "santur"
+   ],
+   "note": "It's an ancestor of the piano"
+  },
+  {
+   "id": "leydenjar",
+   "img": "bcf3764ed27b9e78",
+   "band": 5,
+   "names": [
+    "leyden jar",
+    "capacitor"
+   ],
+   "note": "The Leyden jar was the first way to store electricity, in 1745"
+  },
+  {
+   "id": "tufteddeer",
+   "img": "16abc8cf1931f9c6",
+   "band": 5,
+   "names": [
+    "tufted deer",
+    "deer"
+   ],
+   "note": "Tufted deer males have long fang-like teeth"
+  },
+  {
+   "id": "shakuhachi",
+   "img": "1fbd9495f1d9d06b",
+   "band": 5,
+   "names": [
+    "shakuhachi",
+    "bamboo flute"
+   ],
+   "note": "Zen monks played it as a form of meditation"
+  },
+  {
+   "id": "calliope",
+   "img": "176c73a660fddeed",
+   "band": 6,
+   "names": [
+    "calliope",
+    "steam organ"
+   ],
+   "note": "A calliope can be heard for miles"
+  }
+ ]
+}

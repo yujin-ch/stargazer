@@ -116,9 +116,10 @@
   {
    "id": "rake",
    "band": 3,
-   "desc": "garden leaf rake with a wooden handle and metal tines",
+   "desc": "garden leaf rake with a long wooden handle and a fan of thin silver metal tines",
    "names": "rake, leaf rake, garden rake",
-   "note": "Rakes have barely changed in over 2,000 years"
+   "note": "Rakes have barely changed in over 2,000 years",
+   "bg": "grey"
   },
   {
    "id": "cottonboll",

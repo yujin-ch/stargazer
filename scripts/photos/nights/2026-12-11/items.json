@@ -82,9 +82,10 @@
   {
    "id": "radish",
    "band": 3,
-   "desc": "bunch of three red radishes with green leaves",
+   "desc": "bunch of three round red radishes with short green leafy tops",
    "names": "radish, radishes",
-   "note": "Radishes can grow from seed to harvest in under a month"
+   "note": "Radishes can grow from seed to harvest in under a month",
+   "bg": "grey"
   },
   {
    "id": "otter",

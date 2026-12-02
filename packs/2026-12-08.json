@@ -1,0 +1,309 @@
+{
+ "date": "2026-12-08",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "dog",
+   "img": "b002b56a58930c06",
+   "band": 1,
+   "names": [
+    "dog",
+    "golden retriever",
+    "retriever",
+    "puppy"
+   ],
+   "note": "A dog's nose print is as unique as a fingerprint"
+  },
+  {
+   "id": "shark",
+   "img": "30c79c079234d487",
+   "band": 1,
+   "names": [
+    "shark",
+    "great white",
+    "great white shark"
+   ],
+   "note": "Sharks keep replacing their teeth all their lives"
+  },
+  {
+   "id": "butterfly",
+   "img": "7cd3190e88f3a11a",
+   "band": 1,
+   "names": [
+    "butterfly",
+    "monarch",
+    "monarch butterfly"
+   ],
+   "note": "Monarchs fly up to 4,000 km to spend the winter in Mexico"
+  },
+  {
+   "id": "feather",
+   "img": "c72138de15271bcf",
+   "band": 2,
+   "names": [
+    "feather",
+    "quill feather"
+   ],
+   "note": "Feathers are made of keratin, like hair and claws"
+  },
+  {
+   "id": "puzzlepiece",
+   "img": "633b56b7b8c34a4c",
+   "band": 2,
+   "names": [
+    "jigsaw piece",
+    "puzzle piece",
+    "jigsaw puzzle piece",
+    "jigsaw"
+   ],
+   "note": "Jigsaws began as wooden maps used to teach geography"
+  },
+  {
+   "id": "bulldozer",
+   "img": "a536304e3df42195",
+   "band": 2,
+   "names": [
+    "bulldozer",
+    "dozer",
+    "?tractor"
+   ],
+   "note": "Bulldozers run on tracks to spread their weight on soft ground"
+  },
+  {
+   "id": "hairbrush",
+   "img": "c96e00e981f56e85",
+   "band": 2,
+   "names": [
+    "hairbrush",
+    "hair brush",
+    "brush"
+   ],
+   "note": "Brushes once used boar bristles"
+  },
+  {
+   "id": "trafficlight",
+   "img": "8bbd4ce61a23761a",
+   "band": 2,
+   "names": [
+    "traffic light",
+    "traffic lights",
+    "stoplight",
+    "traffic signal"
+   ],
+   "note": "The first traffic light, in London in 1868, ran on gas"
+  },
+  {
+   "id": "squirrel",
+   "img": "83a8f652a0f9f24a",
+   "band": 2,
+   "names": [
+    "squirrel",
+    "red squirrel"
+   ],
+   "note": "Squirrels forget where they buried many of their nuts, planting trees"
+  },
+  {
+   "id": "robot",
+   "img": "90febbbb930b6c93",
+   "band": 2,
+   "names": [
+    "robot",
+    "toy robot"
+   ],
+   "note": "The word robot comes from a 1920 Czech play"
+  },
+  {
+   "id": "squid",
+   "img": "4a915d3e5fc35fd9",
+   "band": 3,
+   "names": [
+    "squid",
+    "calamari"
+   ],
+   "note": "Giant squid have the largest eyes in the animal kingdom"
+  },
+  {
+   "id": "bowlerhat",
+   "img": "21c5f60aefd9ee38",
+   "band": 3,
+   "names": [
+    "bowler hat",
+    "bowler",
+    "derby"
+   ],
+   "note": "The bowler was designed in 1849 for gamekeepers to guard against branches"
+  },
+  {
+   "id": "megaphone",
+   "img": "07f01ababe62c41b",
+   "band": 3,
+   "names": [
+    "megaphone",
+    "bullhorn",
+    "loudhailer",
+    "loud hailer"
+   ],
+   "note": "Before electricity, megaphones were simple cones"
+  },
+  {
+   "id": "trombone",
+   "img": "df87dea82e4117d9",
+   "band": 3,
+   "names": [
+    "trombone"
+   ],
+   "note": "The trombone changes notes by sliding, not by valves"
+  },
+  {
+   "id": "beaver",
+   "img": "9500bac869456d77",
+   "band": 3,
+   "names": [
+    "beaver"
+   ],
+   "note": "A beaver's teeth are orange because they contain iron"
+  },
+  {
+   "id": "fig",
+   "img": "322ad5ad657e8815",
+   "band": 3,
+   "names": [
+    "fig",
+    "figs"
+   ],
+   "note": "Figs are flowers turned inside out"
+  },
+  {
+   "id": "bbqgrill",
+   "img": "c44b66d1c2dbfb78",
+   "band": 3,
+   "names": [
+    "barbecue",
+    "bbq",
+    "grill",
+    "barbecue grill",
+    "kettle grill"
+   ],
+   "note": "The kettle grill was invented in 1952 from a buoy"
+  },
+  {
+   "id": "mandrill",
+   "img": "76cf39e245d2134b",
+   "band": 4,
+   "names": [
+    "mandrill",
+    "baboon"
+   ],
+   "note": "Mandrills are the largest monkeys"
+  },
+  {
+   "id": "okra",
+   "img": "8cb0f9fcf6388927",
+   "band": 4,
+   "names": [
+    "okra",
+    "ladies' fingers",
+    "gumbo"
+   ],
+   "note": "Okra seeds can be roasted as a coffee substitute"
+  },
+  {
+   "id": "spoonbill",
+   "img": "5abede940dde428e",
+   "band": 4,
+   "names": [
+    "spoonbill",
+    "roseate spoonbill"
+   ],
+   "note": "Spoonbills sweep their bills side to side to find food"
+  },
+  {
+   "id": "wok",
+   "img": "5ce95dd8222cb733",
+   "band": 4,
+   "names": [
+    "wok"
+   ],
+   "note": "A wok's round bottom lets you cook with a small amount of oil"
+  },
+  {
+   "id": "cocktailshaker",
+   "img": "52c59e9c221718ad",
+   "band": 4,
+   "names": [
+    "cocktail shaker",
+    "shaker"
+   ],
+   "note": "Shaking chills a drink and adds air"
+  },
+  {
+   "id": "protractor",
+   "img": "5119d44565ec0550",
+   "band": 4,
+   "names": [
+    "protractor"
+   ],
+   "note": "Protractors measure angles in degrees, 180 of them in a half circle"
+  },
+  {
+   "id": "atlasmoth",
+   "img": "acfa684d82273344",
+   "band": 4,
+   "names": [
+    "atlas moth",
+    "moth"
+   ],
+   "note": "Adult atlas moths have no mouths and live only about a week"
+  },
+  {
+   "id": "spinningjenny",
+   "img": "ef20b0f1e8013248",
+   "band": 5,
+   "names": [
+    "spinning jenny"
+   ],
+   "note": "It let one worker spin eight threads at once"
+  },
+  {
+   "id": "magiclantern",
+   "img": "7c20609246c7eb70",
+   "band": 5,
+   "names": [
+    "magic lantern",
+    "lantern projector"
+   ],
+   "note": "Magic lanterns projected pictures painted on glass"
+  },
+  {
+   "id": "bodhran",
+   "img": "5f01d0d0ed3d3240",
+   "band": 5,
+   "names": [
+    "bodhran",
+    "bodhr\u00e1n",
+    "frame drum"
+   ],
+   "note": "It's played with a double-ended stick"
+  },
+  {
+   "id": "nyckelharpa",
+   "img": "2e79e81ab6b437b3",
+   "band": 5,
+   "names": [
+    "nyckelharpa",
+    "keyed fiddle"
+   ],
+   "note": "The nyckelharpa has been played in Sweden for about 600 years"
+  },
+  {
+   "id": "aquamanile",
+   "img": "92df1f80d94aec70",
+   "band": 6,
+   "names": [
+    "aquamanile"
+   ],
+   "note": "Used for washing hands at the table"
+  }
+ ]
+}

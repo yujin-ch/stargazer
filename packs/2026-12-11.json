@@ -1,0 +1,303 @@
+{
+ "date": "2026-12-11",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "balloon",
+   "img": "d6d0ea961021720c",
+   "band": 1,
+   "names": [
+    "balloon",
+    "party balloon"
+   ],
+   "note": "The first rubber balloons were made by Michael Faraday in 1824 for experiments"
+  },
+  {
+   "id": "tomato",
+   "img": "efee5f32295842fb",
+   "band": 1,
+   "names": [
+    "tomato"
+   ],
+   "note": "Botanically a tomato is a berry"
+  },
+  {
+   "id": "sock",
+   "img": "3fc1cac1b96a12ff",
+   "band": 1,
+   "names": [
+    "sock",
+    "stocking"
+   ],
+   "note": "Socks were first made from matted animal hair"
+  },
+  {
+   "id": "tricycle",
+   "img": "591259f8eb795f76",
+   "band": 2,
+   "names": [
+    "tricycle",
+    "trike"
+   ],
+   "note": "Tricycles were popular with adults in the 1880s"
+  },
+  {
+   "id": "ladle",
+   "img": "2d5298cb41d5e421",
+   "band": 2,
+   "names": [
+    "ladle",
+    "soup ladle"
+   ],
+   "note": "A ladle's long handle keeps hands away from hot pots"
+  },
+  {
+   "id": "crocodile",
+   "img": "b81b268e507e0b3f",
+   "band": 2,
+   "names": [
+    "crocodile",
+    "croc",
+    "?alligator"
+   ],
+   "note": "A crocodile cannot stick its tongue out"
+  },
+  {
+   "id": "scallopshell",
+   "img": "b937388e61a003a8",
+   "band": 2,
+   "names": [
+    "shell",
+    "seashell",
+    "scallop",
+    "scallop shell"
+   ],
+   "note": "Scallops have up to 200 small eyes along their shell's edge"
+  },
+  {
+   "id": "taco",
+   "img": "ab7865ac3747f5ff",
+   "band": 2,
+   "names": [
+    "taco"
+   ],
+   "note": "Taco originally meant a plug or wad"
+  },
+  {
+   "id": "hairdryer",
+   "img": "5cbbb431e81145bc",
+   "band": 2,
+   "names": [
+    "hair dryer",
+    "hairdryer",
+    "blow dryer",
+    "blowdryer"
+   ],
+   "note": "Early hair dryers were adapted from vacuum cleaners"
+  },
+  {
+   "id": "dice",
+   "img": "ffdb4bde0963694b",
+   "band": 2,
+   "names": [
+    "dice",
+    "die"
+   ],
+   "note": "Opposite faces of a die always add up to seven"
+  },
+  {
+   "id": "paintroller",
+   "img": "c6c865287484096a",
+   "band": 3,
+   "names": [
+    "paint roller",
+    "roller"
+   ],
+   "note": "The paint roller was invented in Canada in 1940"
+  },
+  {
+   "id": "radish",
+   "img": "653b5cc6fff4f47d",
+   "band": 3,
+   "names": [
+    "radish",
+    "radishes"
+   ],
+   "note": "Radishes can grow from seed to harvest in under a month"
+  },
+  {
+   "id": "otter",
+   "img": "d169cc783b8c9afe",
+   "band": 3,
+   "names": [
+    "otter",
+    "sea otter",
+    "river otter"
+   ],
+   "note": "Sea otters hold hands while they sleep so they don't drift apart"
+  },
+  {
+   "id": "bowtie",
+   "img": "b579c15708d54c0d",
+   "band": 3,
+   "names": [
+    "bow tie",
+    "bowtie"
+   ],
+   "note": "Bow ties may come from scarves worn by Croatian soldiers in the 1600s"
+  },
+  {
+   "id": "bison",
+   "img": "50dfc224c88a9b36",
+   "band": 3,
+   "names": [
+    "bison",
+    "buffalo",
+    "american bison"
+   ],
+   "note": "Bison can run at over 55 km per hour"
+  },
+  {
+   "id": "meerkat",
+   "img": "4c8680d212b71d6c",
+   "band": 3,
+   "names": [
+    "meerkat",
+    "suricate"
+   ],
+   "note": "Meerkats take turns standing guard"
+  },
+  {
+   "id": "snowshoes",
+   "img": "1099222b8f12e29a",
+   "band": 3,
+   "names": [
+    "snowshoes",
+    "snowshoe"
+   ],
+   "note": "Snowshoes spread your weight so you don't sink"
+  },
+  {
+   "id": "solderingiron",
+   "img": "a2fb1871493ee407",
+   "band": 4,
+   "names": [
+    "soldering iron"
+   ],
+   "note": "Solder melts at about 180 to 230 \u00b0C"
+  },
+  {
+   "id": "pager",
+   "img": "c2767661326c647d",
+   "band": 4,
+   "names": [
+    "pager",
+    "beeper"
+   ],
+   "note": "Doctors still use pagers in many hospitals"
+  },
+  {
+   "id": "kakapo",
+   "img": "f9472e3854ff79c0",
+   "band": 4,
+   "names": [
+    "kakapo",
+    "owl parrot",
+    "?parrot"
+   ],
+   "note": "The kakapo is the world's heaviest parrot"
+  },
+  {
+   "id": "binturong",
+   "img": "c63d533565f79cd9",
+   "band": 4,
+   "names": [
+    "binturong",
+    "bearcat"
+   ],
+   "note": "Binturongs smell like buttered popcorn"
+  },
+  {
+   "id": "tortillapress",
+   "img": "b7cd6e9b4d1fa4ed",
+   "band": 4,
+   "names": [
+    "tortilla press"
+   ],
+   "note": "A press flattens a ball of masa into an even round"
+  },
+  {
+   "id": "applepeeler",
+   "img": "f812336f856d15dc",
+   "band": 4,
+   "names": [
+    "apple peeler",
+    "peeler",
+    "apple corer"
+   ],
+   "note": "It peels, cores and slices an apple in one turn"
+  },
+  {
+   "id": "coconutcrab",
+   "img": "48befe1fda932b0b",
+   "band": 4,
+   "names": [
+    "coconut crab",
+    "robber crab",
+    "?crab"
+   ],
+   "note": "The coconut crab is the largest land invertebrate"
+  },
+  {
+   "id": "fossa",
+   "img": "a1ce96625179fee9",
+   "band": 5,
+   "names": [
+    "fossa"
+   ],
+   "note": "The fossa is Madagascar's largest predator"
+  },
+  {
+   "id": "tenrec",
+   "img": "8f6b23819747874f",
+   "band": 5,
+   "names": [
+    "tenrec",
+    "streaked tenrec"
+   ],
+   "note": "Streaked tenrecs talk by rubbing quills together"
+  },
+  {
+   "id": "hornbook",
+   "img": "cdfc637058239358",
+   "band": 5,
+   "names": [
+    "hornbook",
+    "horn book"
+   ],
+   "note": "Children learned their letters from them"
+  },
+  {
+   "id": "crookestube",
+   "img": "1599022fd674717a",
+   "band": 5,
+   "names": [
+    "crookes tube",
+    "cathode ray tube"
+   ],
+   "note": "Experiments with these led to the discovery of X-rays"
+  },
+  {
+   "id": "differenceengine",
+   "img": "381cb83949709fc8",
+   "band": 6,
+   "names": [
+    "difference engine",
+    "babbage engine",
+    "babbage machine"
+   ],
+   "note": "Charles Babbage designed it in the 1820s to compute tables"
+  }
+ ]
+}

@@ -366,9 +366,10 @@
   {
    "id": "protractor",
    "band": 4,
-   "desc": "clear plastic half-circle protractor with degree markings",
+   "desc": "solid opaque white plastic half-circle protractor with black degree markings and numbers, not see-through",
    "names": "protractor",
-   "note": "Protractors measure angles in degrees, 180 of them in a half circle"
+   "note": "Protractors measure angles in degrees, 180 of them in a half circle",
+   "bg": "grey"
   },
   {
    "id": "atlasmoth",
@@ -733,9 +734,10 @@
   {
    "id": "rake",
    "band": 3,
-   "desc": "garden leaf rake with a wooden handle and metal tines",
+   "desc": "garden leaf rake with a long wooden handle and a fan of thin silver metal tines",
    "names": "rake, leaf rake, garden rake",
-   "note": "Rakes have barely changed in over 2,000 years"
+   "note": "Rakes have barely changed in over 2,000 years",
+   "bg": "grey"
   },
   {
    "id": "cottonboll",
@@ -902,9 +904,10 @@
   {
    "id": "radish",
    "band": 3,
-   "desc": "bunch of three red radishes with green leaves",
+   "desc": "bunch of three round red radishes with short green leafy tops",
    "names": "radish, radishes",
-   "note": "Radishes can grow from seed to harvest in under a month"
+   "note": "Radishes can grow from seed to harvest in under a month",
+   "bg": "grey"
   },
   {
    "id": "otter",
@@ -1170,9 +1173,10 @@
   {
    "id": "saladspinner",
    "band": 4,
-   "desc": "clear salad spinner with a pump knob on the lid, full of lettuce",
+   "desc": "salad spinner: a white plastic bowl with a white lid and a pump knob on top, closed, no lettuce visible",
    "names": "salad spinner",
-   "note": "Spinning throws water off the leaves"
+   "note": "Spinning throws water off the leaves",
+   "bg": "grey"
   },
   {
    "id": "jerboa",
@@ -1409,9 +1413,10 @@
   {
    "id": "wimshurst",
    "band": 5,
-   "desc": "Wimshurst machine, two large glass discs with brass combs and two brass spark balls",
+   "desc": "Wimshurst machine: two large upright black discs with metal foil strips, side by side on a wooden base, brass combs and two brass spark balls on rods above",
    "names": "wimshurst machine, wimshurst, electrostatic generator",
-   "note": "It makes sparks of several centimetres"
+   "note": "It makes sparks of several centimetres",
+   "bg": "grey"
   },
   {
    "id": "matamata",
@@ -1423,9 +1428,10 @@
   {
    "id": "ophicleide",
    "band": 5,
-   "desc": "brass ophicleide, a tall keyed bass horn with a bell pointing up",
+   "desc": "brass ophicleide: a tall conical brass bass horn folded back on itself like a bassoon, with a wide bell pointing up, large round brass key pads along the tube and a curved mouthpiece pipe",
    "names": "ophicleide",
-   "note": "The ophicleide was replaced by the tuba"
+   "note": "The ophicleide was replaced by the tuba",
+   "bg": "grey"
   },
   {
    "id": "zograscope",

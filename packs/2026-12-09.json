@@ -1,0 +1,314 @@
+{
+ "date": "2026-12-09",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "crayon",
+   "img": "2f5f9c5ffc0b1a55",
+   "band": 1,
+   "names": [
+    "crayon",
+    "crayons",
+    "wax crayon"
+   ],
+   "note": "Crayola's first box in 1903 had eight colours"
+  },
+  {
+   "id": "boot",
+   "img": "ee12e0f357d82db7",
+   "band": 1,
+   "names": [
+    "boot",
+    "rain boot",
+    "wellington",
+    "welly",
+    "gumboot",
+    "rubber boot"
+   ],
+   "note": "Wellingtons are named after the Duke of Wellington"
+  },
+  {
+   "id": "bell",
+   "img": "073578ef5f7bf833",
+   "band": 1,
+   "names": [
+    "bell",
+    "hand bell",
+    "handbell",
+    "school bell"
+   ],
+   "note": "A bell's pitch depends on its size and the thickness of its rim"
+  },
+  {
+   "id": "scooter",
+   "img": "0995624c0912926e",
+   "band": 2,
+   "names": [
+    "scooter",
+    "kick scooter",
+    "push scooter"
+   ],
+   "note": "Kick scooters go back over 100 years, when children built them from boards"
+  },
+  {
+   "id": "ladybug",
+   "img": "9b844244e4d378f6",
+   "band": 2,
+   "names": [
+    "ladybug",
+    "ladybird",
+    "lady beetle"
+   ],
+   "note": "A ladybug can eat about 5,000 aphids in its life"
+  },
+  {
+   "id": "kettle",
+   "img": "27139c3508fd38dd",
+   "band": 2,
+   "names": [
+    "kettle",
+    "tea kettle",
+    "whistling kettle"
+   ],
+   "note": "The whistle comes from steam squeezing through two small holes"
+  },
+  {
+   "id": "ambulance",
+   "img": "2e1e2e625195fd5a",
+   "band": 2,
+   "names": [
+    "ambulance"
+   ],
+   "note": "Ambulance is often written backwards on the front, for drivers' mirrors"
+  },
+  {
+   "id": "camel",
+   "img": "10037c65bf8c483e",
+   "band": 2,
+   "names": [
+    "camel",
+    "bactrian camel"
+   ],
+   "note": "A camel's humps store fat, not water"
+  },
+  {
+   "id": "thimble",
+   "img": "fbaedecda6034ebb",
+   "band": 2,
+   "names": [
+    "thimble"
+   ],
+   "note": "Thimbles have been found in the ruins of Pompeii"
+  },
+  {
+   "id": "igloo",
+   "img": "1d62dffd45cbd00e",
+   "band": 2,
+   "names": [
+    "igloo"
+   ],
+   "note": "Inside an igloo can be up to 40 degrees warmer than outside"
+  },
+  {
+   "id": "waffle",
+   "img": "e702fc6b18159716",
+   "band": 3,
+   "names": [
+    "waffle",
+    "belgian waffle"
+   ],
+   "note": "Waffle comes from the old Dutch word for honeycomb"
+  },
+  {
+   "id": "churros",
+   "img": "da666fbe6fbd66ad",
+   "band": 3,
+   "names": [
+    "churros",
+    "churro"
+   ],
+   "note": "Churros may be named after the horns of churra sheep"
+  },
+  {
+   "id": "hamster",
+   "img": "aedae1a913eba532",
+   "band": 3,
+   "names": [
+    "hamster",
+    "golden hamster"
+   ],
+   "note": "A hamster's cheek pouches reach back to its shoulders"
+  },
+  {
+   "id": "turntable",
+   "img": "ad8a40791fd016f1",
+   "band": 3,
+   "names": [
+    "turntable",
+    "record player",
+    "?gramophone"
+   ],
+   "note": "A vinyl groove is one single spiral, a few hundred metres long"
+  },
+  {
+   "id": "nigiri",
+   "img": "cd02614798858986",
+   "band": 3,
+   "names": [
+    "sushi",
+    "nigiri",
+    "salmon nigiri"
+   ],
+   "note": "Sushi began as a way to preserve fish in fermented rice"
+  },
+  {
+   "id": "kiwifruit",
+   "img": "5fdc76c06d44f1b1",
+   "band": 3,
+   "names": [
+    "kiwi",
+    "kiwifruit",
+    "kiwi fruit",
+    "chinese gooseberry"
+   ],
+   "note": "Kiwi fruit were renamed after New Zealand's bird for export"
+  },
+  {
+   "id": "swordfish",
+   "img": "2ad18bcab05fbeee",
+   "band": 3,
+   "names": [
+    "swordfish",
+    "marlin"
+   ],
+   "note": "Swordfish warm their eyes and brain to see better in cold water"
+  },
+  {
+   "id": "komodo",
+   "img": "cb4c5be95fa6cc59",
+   "band": 4,
+   "names": [
+    "komodo dragon",
+    "komodo",
+    "monitor lizard"
+   ],
+   "note": "Komodo dragons are the largest living lizards"
+  },
+  {
+   "id": "tabla",
+   "img": "5c48a82cea30caf5",
+   "band": 4,
+   "names": [
+    "tabla"
+   ],
+   "note": "The black spot on each drumhead tunes its pitch"
+  },
+  {
+   "id": "tuningfork",
+   "img": "565c648049df267e",
+   "band": 4,
+   "names": [
+    "tuning fork"
+   ],
+   "note": "A tuning fork's tone is almost a pure note"
+  },
+  {
+   "id": "breadfruit",
+   "img": "15ab2e25ecfa7617",
+   "band": 4,
+   "names": [
+    "breadfruit"
+   ],
+   "note": "Breadfruit tastes like freshly baked bread when roasted"
+  },
+  {
+   "id": "instantcamera",
+   "img": "a15dc4a53a727a5c",
+   "band": 4,
+   "names": [
+    "instant camera",
+    "polaroid",
+    "polaroid camera",
+    "?camera"
+   ],
+   "note": "The first instant camera went on sale in 1948"
+  },
+  {
+   "id": "celeriac",
+   "img": "54e26ab1a5726367",
+   "band": 4,
+   "names": [
+    "celeriac",
+    "celery root"
+   ],
+   "note": "Celeriac is the root of a kind of celery"
+  },
+  {
+   "id": "telegraphkey",
+   "img": "48c90511ed9dbad5",
+   "band": 4,
+   "names": [
+    "telegraph key",
+    "morse key",
+    "telegraph",
+    "morse code key"
+   ],
+   "note": "The first long telegraph message, in 1844, read What hath God wrought"
+  },
+  {
+   "id": "alembic",
+   "img": "fb931acfaa37af0a",
+   "band": 5,
+   "names": [
+    "alembic",
+    "still",
+    "pot still",
+    "distiller"
+   ],
+   "note": "Alembic comes from the Arabic al-anbiq"
+  },
+  {
+   "id": "takahe",
+   "img": "3283999fe211921c",
+   "band": 5,
+   "names": [
+    "takahe",
+    "takah\u0113"
+   ],
+   "note": "Thought extinct, the takahe was rediscovered in 1948"
+  },
+  {
+   "id": "hoatzin",
+   "img": "46dfb3430a834eb6",
+   "band": 5,
+   "names": [
+    "hoatzin",
+    "stinkbird"
+   ],
+   "note": "Hoatzin chicks have claws on their wings"
+  },
+  {
+   "id": "lorgnette",
+   "img": "d058e44868dd26d4",
+   "band": 5,
+   "names": [
+    "lorgnette",
+    "opera glasses",
+    "?glasses"
+   ],
+   "note": "You held them up instead of wearing them"
+  },
+  {
+   "id": "theorbo",
+   "img": "ade94dc9d8260646",
+   "band": 6,
+   "names": [
+    "theorbo",
+    "chitarrone",
+    "?lute"
+   ],
+   "note": "The theorbo's neck can be almost 2 metres long"
+  }
+ ]
+}
