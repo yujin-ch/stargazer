@@ -19,7 +19,7 @@ export interface Curve {
  * How sure a typical player is to know an object in each band, and how long they look before typing (seconds).
  * Set conservatively: a first-time player half-sees blurry, zoomed-in pictures, hesitates, and mistypes.
  */
-const KNOW = [0.93, 0.8, 0.68, 0.52, 0.36, 0.2];
+const KNOW = [0.96, 0.85, 0.72, 0.55, 0.38, 0.2];
 const LOOK = [1.5, 2.2, 2.6, 3.0, 3.5, 4];
 
 function gauss(rand: () => number) {
@@ -49,12 +49,14 @@ function play(sky: SkyObject[], eye: number, speed: number, rand: () => number, 
       combo++;
       const zoomed = band.pullBack > 0 && at < band.pullBack;
       score += answerPoints(o.band, zoomed, combo);
+      // the clock gives time back for each answer, as it does for you
+      t -= Math.min(CONFIG.timeBonus[o.band] ?? 0, t);
       if (o.band === 5) tally.caught++;
       delta = zoomed ? CONFIG.adapt.zoomed : CONFIG.adapt.named;
       if (o.band === 4 && ++bhNamed === CONFIG.singularityAfter) rises = secret.shift();
     } else {
-      // stare a while, try a wrong guess or two, then skip
-      t += look + 2.5 + rand() * 3 + CONFIG.skipCost;
+      // stare a while, maybe try a wrong guess, then skip
+      t += look + 1 + rand() * 2.5 + CONFIG.skipCost;
       combo = 0;
       if (t >= CONFIG.runSeconds) break;
       delta = CONFIG.adapt.skipped;
