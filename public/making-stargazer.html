@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Making Stargazer · how a night's sky is made</title>
+<meta name="description" content="A short devlog on how Stargazer is made: picking the objects, generating and hand-checking the pictures, sorting them by difficulty, and the pixel-art telescope around them." />
+<link rel="canonical" href="https://playstargazer.io/making-stargazer" />
+<link rel="stylesheet" href="/pages.css" />
+<link rel="icon" href="/logo.svg" type="image/svg+xml" />
+<link rel="icon" href="/icons/favicon-32.png" sizes="32x32" type="image/png" />
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6290030781424085" crossorigin="anonymous"></script>
+</head>
+<body>
+<main>
+  <div class="top"><a class="home" href="/"><img class="mark" src="/logo.svg" width="24" height="24" alt="" />STARGAZER</a><nav><a href="/how-to-play">How to play</a><a href="/skies/">Past skies</a><a href="/about">About</a><a href="/contact">Contact</a></nav></div>
+  <article class="card">
+    <h1>Making Stargazer</h1>
+    <p class="lead">How a night's sky gets made, honestly.</p>
+
+    <p>Stargazer started as a simple question: what would a daily puzzle look like if it were about <i>seeing</i> rather than spelling? Word games test what you can produce. A picture game tests what you can recognise, and most of us can recognise far more than we could ever list. The telescope gave that idea a world: a dark hill, a brass eyepiece, and a sky full of things that shouldn't be there.</p>
+
+    <h2>Choosing the objects</h2>
+    <p>Every week starts with a list of about two hundred objects, twenty-nine for each night. They're chosen by hand. A good Stargazer object has to be nameable from its shape alone, it shouldn't need a brand name, and it should be something people around the world might know. We avoid repeats, so no object comes back once it has been in a sky.</p>
+    <p>Each object gets a short list of accepted names. A French press is also a cafetière, a coffee press and a plunger. Some names are marked as too vague: "boat" won't do for a tugboat, so the game asks what kind. Each object also gets a one-line note with a small true fact, which you see in your observing log after a run. Writing those notes is one of the nicest parts of the job.</p>
+    <p>Finally, every object is placed in a difficulty band, from Moon (a mug, a snowman) up to Black Hole (a praxinoscope, an olm). That is a judgement call. The question we ask is: how many people would name this within three seconds of seeing a clear picture of it?</p>
+
+    <h2>The pictures</h2>
+    <p>The pictures in Stargazer are generated with an AI image model. We tried drawing every object by hand in pixel art first, and the early nights of the game used those drawings. They were charming, but at the size of a telescope eyepiece many objects became guesswork, and a week of new skies was far more than one person could draw. Generated pictures let each object look like itself.</p>
+    <p>We ask for nine objects at a time, laid out in a three-by-three grid on a flat green background, like a photo studio's green screen. A script cuts the sheet into nine pictures and removes the green. Objects that are themselves green, such as okra or a kakapo, are made on grey instead, so they don't disappear with the background.</p>
+    <p>Then every picture is checked by a person. A review sheet puts each night's twenty-nine objects side by side, with the original picture, the cut-out and the most pixelated stage. We look for the wrong object, missing parts, wrong details, and anything that won't read through the eyepiece. Some fail. In one recent week, six out of two hundred and three were redone: a clear plastic protractor that vanished against the green, a rake and a radish whose green parts were cut away with the background, and an old brass horn that came out the wrong shape. Those were made again, twice each, and the better one kept.</p>
+
+    <h2>Through the eyepiece</h2>
+    <p>Each picture is turned into a short strip of stages, from a few large pixels to the full picture. In the game, an object starts zoomed in and blocky, then pulls back and sharpens. Harder bands start blurrier and further in. That reveal is what makes the zoom bonus work: the earlier you recognise something, the more of a guess it is.</p>
+    <p>Everything around the pictures, the hill, the telescope, the brass rim and the star atlas, is drawn as pixel art in code. We keep it to a few simple rules: one pixel size per layer, no soft blurs, glows built from patterns of dots, and animation that moves in small steps. It is meant to feel like an old game you half remember.</p>
+
+    <h2>The crowd on the hill</h2>
+    <p>At the end of a run, Stargazer tells you how you did against everyone else. We decided early not to collect players' scores. Instead, the game runs a crowd of simulated stargazers through the same sky, each with a different eye and speed, and places your score among theirs. It is a model, and we tune it: in December we found it had been too generous, because the simulated players weren't getting the bonus seconds that real players earn, so they scored too low. That is fixed now.</p>
+
+    <h2>Small and independent</h2>
+    <p>Stargazer is made by a very small team. There's no app to install and no account required. If you spot a mistake in a picture, a missing name, or an object that was far too hard for its band, we really want to know. Write to <a href="mailto:hello@playstargazer.io">hello@playstargazer.io</a>.</p>
+    <a class="play" href="/">LOOK THROUGH THE TELESCOPE</a>
+  </article>
+  <footer><a href="/">Play</a> · <a href="/how-to-play">How to play</a> · <a href="/skies/">Past skies</a> · <a href="/making-stargazer">Making Stargazer</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Community rules</a> · <a href="/contact">Contact</a></footer>
+</main>
+</body>
+</html>

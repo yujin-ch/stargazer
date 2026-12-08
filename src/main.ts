@@ -2111,7 +2111,7 @@ function frontPage(returning = false) {
     links: [{ id: "how", label: "HOW TO PLAY" }, { id: "settings", label: "SETTINGS" }, { id: "credits", label: "CREDITS" }],
     onLink: menuSheet,
   });
-  app.querySelector(".intro")?.insertAdjacentHTML("beforeend", `<p class="intro-foot"><a href="/about">About</a><i>·</i><a href="/privacy">Privacy</a>${TIP_URL ? `<i>·</i><a class="tip-link" href="${esc(TIP_URL)}" target="_blank" rel="noopener">Keep the telescope lit ☕</a>` : ""}</p>`);
+  app.querySelector(".intro")?.insertAdjacentHTML("beforeend", `<p class="intro-foot"><span class="foot-wide"><a href="/skies/">Past skies</a><i>·</i></span><a href="/about">About</a><i>·</i><a href="/privacy">Privacy</a>${TIP_URL ? `<i>·</i><a class="tip-link" href="${esc(TIP_URL)}" target="_blank" rel="noopener">Keep the telescope lit ☕</a>` : ""}</p>`);
 }
 
 initPixelFx();

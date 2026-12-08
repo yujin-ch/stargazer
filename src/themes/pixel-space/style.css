@@ -1033,3 +1033,15 @@ details.secret summary span { letter-spacing: 3px; color: var(--b5); }
 }
 @media (max-width: 520px) { .skip { padding: 0 10px; } }
 @media (max-width: 420px) { .skip { font-size: 8px; } }
+
+/* the plain-text introduction below the game: shown on the front page only, slid up over the telescope scene by scrolling */
+.home-info { position: relative; z-index: 2; max-width: 680px; margin: 100vh auto 0; padding: 24px 20px 32px; background: #1a1530; border: 3px solid #4f4066; border-bottom: 0; box-shadow: inset 0 4px 0 #231c3c; font-size: 20px; line-height: 1.3; color: var(--ink); }
+.home-info h1 { margin: 0 0 12px; font-family: var(--font-display); font-weight: normal; font-size: 16px; line-height: 1.5; color: var(--accent); }
+.home-info h2 { margin: 18px 0 6px; font-family: var(--font-display); font-weight: normal; font-size: 8px; color: var(--brass-hi, #f2d38a); letter-spacing: 1px; }
+.home-info ol { padding-left: 24px; margin: 6px 0; }
+.home-info b { color: var(--accent); font-weight: normal; }
+.home-info a { color: var(--cyan); }
+.home-links { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 16px; }
+.home-noscript { position: relative; z-index: 2; text-align: center; color: var(--dim); }
+body:has(#app > :not(.intro)) .home-info { display: none; }
+@media (max-width: 480px) { .intro-foot .foot-wide { display: none; } }

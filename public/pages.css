@@ -30,3 +30,17 @@ footer { margin-top: 24px; color: var(--dim); font-size: 18px; text-align: cente
 footer a { color: var(--dim); }
 .mark { image-rendering: pixelated; image-rendering: crisp-edges; flex: none; }
 .tip-row { margin: 14px 0 0; text-align: center; }
+.top nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 14px; }
+.top nav a { margin-left: 0; }
+footer { line-height: 1.6; }
+.dim { color: var(--dim); }
+.mail { font-size: 28px; }
+.skies { list-style: none; padding: 0; columns: 2 220px; }
+.skies li { margin: 4px 0; break-inside: avoid; }
+.finds { list-style: none; padding: 0; display: grid; gap: 10px; }
+.find { display: grid; grid-template-columns: 112px 1fr; gap: 14px; align-items: start; margin: 0; padding: 10px; border: 2px solid var(--c); background: rgba(0, 0, 0, 0.25); }
+.find img { width: 112px; height: 112px; object-fit: contain; background: #f2eee6; }
+.find p { margin: 4px 0 0; font-size: 20px; }
+.find .dim { font-size: 18px; }
+.nightnav { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; font-size: 19px; }
+@media (max-width: 480px) { .find { grid-template-columns: 80px 1fr; } .find img { width: 80px; height: 80px; } }
