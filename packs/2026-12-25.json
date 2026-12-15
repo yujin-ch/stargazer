@@ -1,0 +1,297 @@
+{
+ "date": "2026-12-25",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "monkey",
+   "img": "1c89e1ff3fe44d04",
+   "band": 1,
+   "names": [
+    "monkey"
+   ],
+   "note": "Some monkeys use their tails as a fifth hand"
+  },
+  {
+   "id": "plum",
+   "img": "a1f1a021efbe766f",
+   "band": 1,
+   "names": [
+    "plum"
+   ],
+   "note": "Prunes are dried plums"
+  },
+  {
+   "id": "table",
+   "img": "2ab81b5391b17f56",
+   "band": 1,
+   "names": [
+    "table"
+   ],
+   "note": "The oldest known table is from ancient Egypt"
+  },
+  {
+   "id": "christmaspudding",
+   "img": "90a124f056d93c57",
+   "band": 2,
+   "names": [
+    "christmas pudding",
+    "plum pudding",
+    "pudding"
+   ],
+   "note": "Every family member stirs it for luck"
+  },
+  {
+   "id": "angel",
+   "img": "0261476c449d39aa",
+   "band": 2,
+   "names": [
+    "angel"
+   ],
+   "note": "Angel comes from the Greek for messenger"
+  },
+  {
+   "id": "holly",
+   "img": "e9d4581aaf372f09",
+   "band": 2,
+   "names": [
+    "holly"
+   ],
+   "note": "Holly was used in winter festivals before Christmas"
+  },
+  {
+   "id": "hyena",
+   "img": "73e1ad6973d5c894",
+   "band": 2,
+   "names": [
+    "hyena",
+    "spotted hyena"
+   ],
+   "note": "Hyenas are closer to cats than dogs"
+  },
+  {
+   "id": "drone",
+   "img": "f019795e77554e43",
+   "band": 2,
+   "names": [
+    "drone",
+    "quadcopter"
+   ],
+   "note": "Drones can deliver packages"
+  },
+  {
+   "id": "milkshake",
+   "img": "5c1e9b9292bdfda8",
+   "band": 2,
+   "names": [
+    "milkshake",
+    "shake"
+   ],
+   "note": "Early milkshakes had whisky in them"
+  },
+  {
+   "id": "chesspiece",
+   "img": "9bf9427a283851d7",
+   "band": 2,
+   "names": [
+    "chess knight",
+    "knight",
+    "chess piece",
+    "chess"
+   ],
+   "note": "The knight is the only piece that can jump"
+  },
+  {
+   "id": "yulelog",
+   "img": "3e6f876df0c54860",
+   "band": 3,
+   "names": [
+    "yule log",
+    "buche de noel",
+    "christmas log",
+    "log cake"
+   ],
+   "note": "The cake copies the yule log burnt at Christmas"
+  },
+  {
+   "id": "stollen",
+   "img": "0e5c8eb78b62ce53",
+   "band": 3,
+   "names": [
+    "stollen",
+    "christstollen"
+   ],
+   "note": "Stollen is shaped like the baby Jesus in swaddling"
+  },
+  {
+   "id": "lyre",
+   "img": "2cc455893a124810",
+   "band": 3,
+   "names": [
+    "lyre",
+    "harp"
+   ],
+   "note": "The lyre was played in ancient Greece"
+  },
+  {
+   "id": "tarantula",
+   "img": "34214129b0041e3b",
+   "band": 3,
+   "names": [
+    "tarantula",
+    "spider"
+   ],
+   "note": "Some tarantulas live 30 years"
+  },
+  {
+   "id": "eggcup",
+   "img": "79d8fc92e1a02560",
+   "band": 3,
+   "names": [
+    "egg cup",
+    "eggcup"
+   ],
+   "note": "Egg cups were found in Pompeii"
+  },
+  {
+   "id": "vikinghelmet",
+   "img": "bdb01d1a46ed911c",
+   "band": 3,
+   "names": [
+    "viking helmet",
+    "helmet",
+    "norse helmet"
+   ],
+   "note": "Real Viking helmets had no horns"
+  },
+  {
+   "id": "musicbox",
+   "img": "ae2c93ce6c820c7b",
+   "band": 3,
+   "names": [
+    "music box",
+    "jewellery box"
+   ],
+   "note": "Music boxes were invented in Switzerland in 1796"
+  },
+  {
+   "id": "civet",
+   "img": "86ad2f479adaa9b5",
+   "band": 4,
+   "names": [
+    "civet",
+    "african civet"
+   ],
+   "note": "Civets are not cats"
+  },
+  {
+   "id": "mezzaluna",
+   "img": "5efce5b9883188c6",
+   "band": 4,
+   "names": [
+    "mezzaluna",
+    "herb chopper"
+   ],
+   "note": "Mezzaluna means half moon in Italian"
+  },
+  {
+   "id": "pistachio",
+   "img": "5fbb11cf8f98acd1",
+   "band": 4,
+   "names": [
+    "pistachios",
+    "pistachio"
+   ],
+   "note": "Pistachios are related to cashews and mangoes"
+  },
+  {
+   "id": "celestialglobe",
+   "img": "e651ef270ab8cf0d",
+   "band": 4,
+   "names": [
+    "celestial globe",
+    "star globe"
+   ],
+   "note": "It shows the stars as if from outside the sky"
+  },
+  {
+   "id": "birdofparadise",
+   "img": "68d92f74fcbbfded",
+   "band": 4,
+   "names": [
+    "bird of paradise"
+   ],
+   "note": "Males dance to show off their feathers"
+  },
+  {
+   "id": "crochet",
+   "img": "046de4bb475e3101",
+   "band": 4,
+   "names": [
+    "crochet",
+    "crochet hook"
+   ],
+   "note": "Crochet comes from the French for hook"
+  },
+  {
+   "id": "sapodilla",
+   "img": "488eb7e8b323f1dd",
+   "band": 4,
+   "names": [
+    "sapodilla",
+    "chikoo",
+    "sapote"
+   ],
+   "note": "Chewing gum was first made from sapodilla tree sap"
+  },
+  {
+   "id": "guzheng",
+   "img": "a30daf204b2656c3",
+   "band": 5,
+   "names": [
+    "guzheng",
+    "zheng",
+    "chinese zither"
+   ],
+   "note": "The guzheng has been played for over 2,500 years"
+  },
+  {
+   "id": "pinkfairy",
+   "img": "bbce2a78395d84f7",
+   "band": 5,
+   "names": [
+    "pink fairy armadillo",
+    "armadillo"
+   ],
+   "note": "It's the smallest armadillo, about 10 cm long"
+  },
+  {
+   "id": "eartrumpet",
+   "img": "e3765aad8368b3a1",
+   "band": 5,
+   "names": [
+    "ear trumpet"
+   ],
+   "note": "Beethoven used ear trumpets"
+  },
+  {
+   "id": "treadwheel",
+   "img": "bf63730f8f49ca32",
+   "band": 5,
+   "names": [
+    "treadwheel crane",
+    "treadmill crane"
+   ],
+   "note": "Medieval cathedrals were built with treadwheel cranes"
+  },
+  {
+   "id": "magdeburg",
+   "img": "3015112d66c8ac55",
+   "band": 6,
+   "names": [
+    "magdeburg hemispheres"
+   ],
+   "note": "In 1654 teams of horses couldn't pull them apart"
+  }
+ ]
+}

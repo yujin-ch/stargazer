@@ -1,0 +1,304 @@
+{
+ "date": "2026-12-21",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "duck",
+   "img": "3790f57d858b0b8a",
+   "band": 1,
+   "names": [
+    "duck",
+    "mallard"
+   ],
+   "note": "Only female mallards really quack"
+  },
+  {
+   "id": "birthdaycake",
+   "img": "2016cb9dbe5cedb7",
+   "band": 1,
+   "names": [
+    "cake",
+    "birthday cake"
+   ],
+   "note": "Birthday candles may come from ancient Greek moon cakes"
+  },
+  {
+   "id": "tophat",
+   "img": "c9be0b094ee796bd",
+   "band": 1,
+   "names": [
+    "top hat",
+    "hat",
+    "topper"
+   ],
+   "note": "A top hat caused a riot when first worn in London in 1797, the story goes"
+  },
+  {
+   "id": "leopard",
+   "img": "2cfb6e0b0a4bf557",
+   "band": 2,
+   "names": [
+    "leopard"
+   ],
+   "note": "Leopards drag their prey up trees to keep it safe"
+  },
+  {
+   "id": "frenchfries",
+   "img": "f06bd8bcf5302e1d",
+   "band": 2,
+   "names": [
+    "french fries",
+    "fries",
+    "chips"
+   ],
+   "note": "Belgium and France both claim to have invented fries"
+  },
+  {
+   "id": "broom",
+   "img": "6ddcc953cca2c723",
+   "band": 2,
+   "names": [
+    "broom",
+    "broomstick"
+   ],
+   "note": "Broom is named after the shrub once used to make it"
+  },
+  {
+   "id": "submarine",
+   "img": "f671c9a1a57c0de3",
+   "band": 2,
+   "names": [
+    "submarine",
+    "sub"
+   ],
+   "note": "The first military submarine attack was in 1776"
+  },
+  {
+   "id": "turkey",
+   "img": "6295463edfdce3f0",
+   "band": 2,
+   "names": [
+    "turkey",
+    "wild turkey"
+   ],
+   "note": "Only male turkeys gobble"
+  },
+  {
+   "id": "marbles",
+   "img": "df317caa2bfbee42",
+   "band": 2,
+   "names": [
+    "marbles",
+    "marble"
+   ],
+   "note": "Marbles have been found in ancient Egyptian tombs"
+  },
+  {
+   "id": "strawberryjam",
+   "img": "f38b4f2a9ec439e2",
+   "band": 2,
+   "names": [
+    "jam",
+    "jam jar",
+    "jelly",
+    "preserves"
+   ],
+   "note": "Jam needs fruit, sugar and pectin to set"
+  },
+  {
+   "id": "alpaca",
+   "img": "911fdbaea944dfc6",
+   "band": 3,
+   "names": [
+    "alpaca",
+    "?llama"
+   ],
+   "note": "Alpacas hum to each other"
+  },
+  {
+   "id": "inkwell",
+   "img": "45a6591f849eaeb6",
+   "band": 3,
+   "names": [
+    "inkwell",
+    "ink pot",
+    "ink well",
+    "ink"
+   ],
+   "note": "Inkwells had wide bases so they wouldn't tip"
+  },
+  {
+   "id": "ramen",
+   "img": "5f58f92d399789f5",
+   "band": 3,
+   "names": [
+    "ramen",
+    "noodles",
+    "noodle soup"
+   ],
+   "note": "Instant ramen was invented in 1958"
+  },
+  {
+   "id": "glockenspiel",
+   "img": "46b355185ffa3082",
+   "band": 3,
+   "names": [
+    "glockenspiel",
+    "bells"
+   ],
+   "note": "Glockenspiel means bell play in German"
+  },
+  {
+   "id": "snorkelmask",
+   "img": "027af110e4e66fc1",
+   "band": 3,
+   "names": [
+    "snorkel",
+    "snorkel mask",
+    "diving mask",
+    "mask"
+   ],
+   "note": "Snorkels were used with hollow reeds in ancient times"
+  },
+  {
+   "id": "potatomasher",
+   "img": "9544de8114db81ba",
+   "band": 3,
+   "names": [
+    "potato masher",
+    "masher"
+   ],
+   "note": "Mashers press potatoes through a grid or wire"
+  },
+  {
+   "id": "kingfisher",
+   "img": "9d8e658b7837de7c",
+   "band": 3,
+   "names": [
+    "kingfisher"
+   ],
+   "note": "Japan's bullet train nose was shaped like a kingfisher's beak"
+  },
+  {
+   "id": "ocelot",
+   "img": "936792f139eae78a",
+   "band": 4,
+   "names": [
+    "ocelot"
+   ],
+   "note": "Salvador Dal\u00ed had a pet ocelot"
+  },
+  {
+   "id": "mokapot",
+   "img": "20a783d2f35f57ef",
+   "band": 4,
+   "names": [
+    "moka pot",
+    "stovetop espresso maker",
+    "?coffee maker"
+   ],
+   "note": "The moka pot was invented in Italy in 1933"
+  },
+  {
+   "id": "cacaopod",
+   "img": "81ae5b8c38e66de3",
+   "band": 4,
+   "names": [
+    "cacao pod",
+    "cacao",
+    "cocoa pod",
+    "cocoa"
+   ],
+   "note": "Chocolate is made from these beans"
+  },
+  {
+   "id": "hygrometer",
+   "img": "108e27caa9c4c5a8",
+   "band": 4,
+   "names": [
+    "hygrometer"
+   ],
+   "note": "Some hygrometers use a human hair that stretches when damp"
+  },
+  {
+   "id": "frogmouth",
+   "img": "237c3e658fd429da",
+   "band": 4,
+   "names": [
+    "frogmouth",
+    "tawny frogmouth"
+   ],
+   "note": "Frogmouths pose as broken branches"
+  },
+  {
+   "id": "spokeshave",
+   "img": "359d025a6327ee67",
+   "band": 4,
+   "names": [
+    "spokeshave"
+   ],
+   "note": "Wheelwrights used it to shape wheel spokes"
+  },
+  {
+   "id": "tamarillo",
+   "img": "794fb9e05918575f",
+   "band": 4,
+   "names": [
+    "tamarillo",
+    "tree tomato"
+   ],
+   "note": "Tamarillos are related to tomatoes and potatoes"
+  },
+  {
+   "id": "crumhorn",
+   "img": "f36f4bbc2b52bc67",
+   "band": 5,
+   "names": [
+    "crumhorn"
+   ],
+   "note": "Crumhorn means curved horn in German"
+  },
+  {
+   "id": "dumbooctopus",
+   "img": "32a200d6a37f2d98",
+   "band": 5,
+   "names": [
+    "dumbo octopus",
+    "dumbo"
+   ],
+   "note": "It lives deeper than any other octopus"
+  },
+  {
+   "id": "tellurion",
+   "img": "b09234a9be959ead",
+   "band": 5,
+   "names": [
+    "tellurion",
+    "tellurian"
+   ],
+   "note": "It shows why we have seasons and day and night"
+  },
+  {
+   "id": "shaduf",
+   "img": "59a6644908355aa0",
+   "band": 5,
+   "names": [
+    "shaduf",
+    "shadoof"
+   ],
+   "note": "Ancient Egyptians lifted water from the Nile with it"
+  },
+  {
+   "id": "napiersbones",
+   "img": "63dbfd1fc5300e09",
+   "band": 6,
+   "names": [
+    "napier's bones",
+    "napiers bones",
+    "napier's rods"
+   ],
+   "note": "John Napier invented them in 1617"
+  }
+ ]
+}

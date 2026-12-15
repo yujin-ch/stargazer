@@ -1,0 +1,301 @@
+{
+ "date": "2026-12-28",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "deer",
+   "img": "156fb396dca63233",
+   "band": 1,
+   "names": [
+    "deer",
+    "stag",
+    "buck"
+   ],
+   "note": "Deer grow new antlers every year"
+  },
+  {
+   "id": "cottage",
+   "img": "f63c646862d806ab",
+   "band": 1,
+   "names": [
+    "house",
+    "cottage",
+    "home"
+   ],
+   "note": "Thatched roofs can last 50 years"
+  },
+  {
+   "id": "comb",
+   "img": "4cb06de82a790a45",
+   "band": 1,
+   "names": [
+    "comb"
+   ],
+   "note": "Combs are one of the oldest tools"
+  },
+  {
+   "id": "gecko",
+   "img": "027b1df9e3d41996",
+   "band": 2,
+   "names": [
+    "gecko",
+    "leopard gecko",
+    "lizard"
+   ],
+   "note": "Geckos can lick their own eyes"
+  },
+  {
+   "id": "scorpion",
+   "img": "cb1a51687ea58ace",
+   "band": 2,
+   "names": [
+    "scorpion"
+   ],
+   "note": "Scorpions glow under UV light"
+  },
+  {
+   "id": "raspberry",
+   "img": "10aec47be2e24766",
+   "band": 2,
+   "names": [
+    "raspberries",
+    "raspberry"
+   ],
+   "note": "A raspberry is made of about 100 little fruits"
+  },
+  {
+   "id": "electricfan",
+   "img": "f64b2979d5e8923f",
+   "band": 2,
+   "names": [
+    "fan",
+    "electric fan",
+    "desk fan"
+   ],
+   "note": "The electric fan was invented in 1882"
+  },
+  {
+   "id": "sleepingbag",
+   "img": "f32ba1cbac958e15",
+   "band": 2,
+   "names": [
+    "sleeping bag"
+   ],
+   "note": "Sleeping bags are rated by temperature"
+  },
+  {
+   "id": "shovel",
+   "img": "49ef23bc49629342",
+   "band": 2,
+   "names": [
+    "shovel",
+    "spade"
+   ],
+   "note": "Shovels are for scooping, spades for digging"
+  },
+  {
+   "id": "toast",
+   "img": "2cbd7a62a3897821",
+   "band": 2,
+   "names": [
+    "toast",
+    "bread"
+   ],
+   "note": "The pop-up toaster came in 1926"
+  },
+  {
+   "id": "ferret",
+   "img": "67fd6faabd6ea0ee",
+   "band": 3,
+   "names": [
+    "ferret"
+   ],
+   "note": "Ferrets do a hopping war dance"
+  },
+  {
+   "id": "eclair",
+   "img": "b9e8a8d66461fb17",
+   "band": 3,
+   "names": [
+    "eclair",
+    "\u00e9clair"
+   ],
+   "note": "\u00c9clair means lightning in French"
+  },
+  {
+   "id": "shield",
+   "img": "24ab506e31bab771",
+   "band": 3,
+   "names": [
+    "shield"
+   ],
+   "note": "Shields were made of wood and leather"
+  },
+  {
+   "id": "flugelhorn",
+   "img": "fb27fc08ac3ee20b",
+   "band": 3,
+   "names": [
+    "flugelhorn",
+    "flugel horn",
+    "?trumpet"
+   ],
+   "note": "The flugelhorn has a mellow sound"
+  },
+  {
+   "id": "turnip",
+   "img": "2c258a635984cfbd",
+   "band": 3,
+   "names": [
+    "turnip",
+    "turnips"
+   ],
+   "note": "Jack-o'-lanterns were first carved from turnips"
+  },
+  {
+   "id": "payphone",
+   "img": "f8d877b8eb50cd37",
+   "band": 3,
+   "names": [
+    "payphone",
+    "pay phone",
+    "public phone"
+   ],
+   "note": "The first payphone was in 1889"
+  },
+  {
+   "id": "condor",
+   "img": "aefaa5500cc96958",
+   "band": 3,
+   "names": [
+    "condor",
+    "andean condor"
+   ],
+   "note": "Condors have the biggest wings of any land bird"
+  },
+  {
+   "id": "tamandua",
+   "img": "04a6493347599f65",
+   "band": 4,
+   "names": [
+    "tamandua",
+    "lesser anteater",
+    "?anteater"
+   ],
+   "note": "Tamanduas climb trees with a grasping tail"
+  },
+  {
+   "id": "conch",
+   "img": "339a485f5c1593ac",
+   "band": 4,
+   "names": [
+    "conch",
+    "conch shell"
+   ],
+   "note": "You can blow a conch like a trumpet"
+  },
+  {
+   "id": "forceps",
+   "img": "0b9c10b41be98dbe",
+   "band": 4,
+   "names": [
+    "forceps"
+   ],
+   "note": "Forceps grip like tweezers"
+  },
+  {
+   "id": "cassava",
+   "img": "4f5609ac3acf4fbb",
+   "band": 4,
+   "names": [
+    "cassava",
+    "manioc",
+    "yuca"
+   ],
+   "note": "Tapioca comes from cassava"
+  },
+  {
+   "id": "hamerkop",
+   "img": "68232c57eb23556e",
+   "band": 4,
+   "names": [
+    "hamerkop",
+    "hammerkop",
+    "hammerhead stork"
+   ],
+   "note": "Its nests can be 2 m wide"
+  },
+  {
+   "id": "embroideryhoop",
+   "img": "8f57b4de782a2212",
+   "band": 4,
+   "names": [
+    "embroidery hoop",
+    "embroidery"
+   ],
+   "note": "The hoop keeps the fabric tight"
+  },
+  {
+   "id": "cloudberry",
+   "img": "cacbfedc1a44384b",
+   "band": 4,
+   "names": [
+    "cloudberry",
+    "cloudberries",
+    "bakeapple"
+   ],
+   "note": "Cloudberries grow in the Arctic"
+  },
+  {
+   "id": "darbuka",
+   "img": "8f9ae2c1dc2c3042",
+   "band": 5,
+   "names": [
+    "darbuka",
+    "doumbek",
+    "goblet drum"
+   ],
+   "note": "It's played with the fingers"
+  },
+  {
+   "id": "gundi",
+   "img": "2de02831b81f53c5",
+   "band": 5,
+   "names": [
+    "gundi",
+    "comb rat"
+   ],
+   "note": "Gundis comb their fur with their feet"
+  },
+  {
+   "id": "comptometer",
+   "img": "1e25828a241a2101",
+   "band": 5,
+   "names": [
+    "comptometer"
+   ],
+   "note": "Its operators did sums at high speed"
+  },
+  {
+   "id": "jacquardloom",
+   "img": "1e299f1e70e2b826",
+   "band": 5,
+   "names": [
+    "jacquard loom",
+    "loom"
+   ],
+   "note": "Its punch cards inspired early computers"
+  },
+  {
+   "id": "sunshinerecorder",
+   "img": "704970e36af56dae",
+   "band": 6,
+   "names": [
+    "sunshine recorder",
+    "campbell-stokes recorder"
+   ],
+   "note": "The ball focuses sunlight to burn a line on the card"
+  }
+ ]
+}

@@ -1,0 +1,303 @@
+{
+ "date": "2026-12-26",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "brownbear",
+   "img": "bae109c601ac27fd",
+   "band": 1,
+   "names": [
+    "bear",
+    "brown bear",
+    "grizzly"
+   ],
+   "note": "Brown bears can run 50 km/h"
+  },
+  {
+   "id": "milkcarton",
+   "img": "cc0c9b991593702a",
+   "band": 1,
+   "names": [
+    "milk",
+    "milk carton"
+   ],
+   "note": "Milk cartons were invented in 1915"
+  },
+  {
+   "id": "eyeglasses",
+   "img": "df185bd8bfc6dfd7",
+   "band": 1,
+   "names": [
+    "glasses",
+    "eyeglasses",
+    "spectacles"
+   ],
+   "note": "Glasses were invented in Italy around 1290"
+  },
+  {
+   "id": "starfish",
+   "img": "424a99d76b05f7a9",
+   "band": 2,
+   "names": [
+    "starfish",
+    "sea star"
+   ],
+   "note": "A starfish can regrow lost arms"
+  },
+  {
+   "id": "cauliflower",
+   "img": "9aebfa4bbcbf0937",
+   "band": 2,
+   "names": [
+    "cauliflower"
+   ],
+   "note": "Cauliflower comes in purple, orange and green"
+  },
+  {
+   "id": "washingmachine",
+   "img": "8c094b898aaf2e79",
+   "band": 2,
+   "names": [
+    "washing machine",
+    "washer"
+   ],
+   "note": "The first washing machines were hand-cranked"
+  },
+  {
+   "id": "taxi",
+   "img": "2095cced9ca68816",
+   "band": 2,
+   "names": [
+    "taxi",
+    "cab",
+    "taxicab"
+   ],
+   "note": "Taxi comes from taximeter"
+  },
+  {
+   "id": "raven",
+   "img": "9ec4bfb243ba1578",
+   "band": 2,
+   "names": [
+    "raven",
+    "crow",
+    "?bird"
+   ],
+   "note": "Ravens can mimic human speech"
+  },
+  {
+   "id": "medal",
+   "img": "09ee8a3ff71e539f",
+   "band": 2,
+   "names": [
+    "medal",
+    "gold medal"
+   ],
+   "note": "Olympic gold medals are mostly silver"
+  },
+  {
+   "id": "bellpepper",
+   "img": "262893d51a05f3cb",
+   "band": 2,
+   "names": [
+    "bell pepper",
+    "pepper",
+    "capsicum"
+   ],
+   "note": "Red peppers have more vitamin C than oranges"
+  },
+  {
+   "id": "mongoose",
+   "img": "773ab651dce355ca",
+   "band": 3,
+   "names": [
+    "mongoose"
+   ],
+   "note": "Mongooses can fight cobras"
+  },
+  {
+   "id": "floppydisk",
+   "img": "f2a4396df2914cb4",
+   "band": 3,
+   "names": [
+    "floppy disk",
+    "floppy",
+    "diskette"
+   ],
+   "note": "The save icon is a floppy disk"
+  },
+  {
+   "id": "pierogi",
+   "img": "867eeac9196e49e2",
+   "band": 3,
+   "names": [
+    "pierogi",
+    "pierogies",
+    "pierogy",
+    "dumplings"
+   ],
+   "note": "Pierogi are Poland's national dish"
+  },
+  {
+   "id": "euphonium",
+   "img": "c74e70e01d7899fd",
+   "band": 3,
+   "names": [
+    "euphonium",
+    "baritone horn",
+    "?tuba"
+   ],
+   "note": "Euphonium means sweet-voiced in Greek"
+  },
+  {
+   "id": "knighthelmet",
+   "img": "98b9d2342c31bc1a",
+   "band": 3,
+   "names": [
+    "knight helmet",
+    "helmet",
+    "armour helmet"
+   ],
+   "note": "Knights couldn't see much through the visor"
+  },
+  {
+   "id": "bottleopener",
+   "img": "c92bbf27a7264775",
+   "band": 3,
+   "names": [
+    "bottle opener",
+    "opener"
+   ],
+   "note": "Bottle caps with crimped edges came in 1892"
+  },
+  {
+   "id": "albatross",
+   "img": "12c75cc07b4316de",
+   "band": 3,
+   "names": [
+    "albatross"
+   ],
+   "note": "Albatrosses can glide for hours without flapping"
+  },
+  {
+   "id": "coati",
+   "img": "25ab9b7f85b3fedd",
+   "band": 4,
+   "names": [
+    "coati",
+    "coatimundi"
+   ],
+   "note": "Coatis hold their tails straight up"
+  },
+  {
+   "id": "pastamachine",
+   "img": "165ea4701bea3fcb",
+   "band": 4,
+   "names": [
+    "pasta machine",
+    "pasta maker"
+   ],
+   "note": "Pasta machines roll dough thinner and thinner"
+  },
+  {
+   "id": "hazelnut",
+   "img": "fd16fbfe0ac757ea",
+   "band": 4,
+   "names": [
+    "hazelnuts",
+    "hazelnut",
+    "filbert"
+   ],
+   "note": "Hazelnuts are used in praline"
+  },
+  {
+   "id": "octant",
+   "img": "f2c865576be4db8e",
+   "band": 4,
+   "names": [
+    "octant"
+   ],
+   "note": "The octant came before the sextant"
+  },
+  {
+   "id": "jacana",
+   "img": "95a14cc72526cd98",
+   "band": 4,
+   "names": [
+    "jacana",
+    "lily trotter"
+   ],
+   "note": "Jacanas walk on floating plants"
+  },
+  {
+   "id": "awl",
+   "img": "6a11d727b9e7f2b8",
+   "band": 4,
+   "names": [
+    "awl"
+   ],
+   "note": "An awl punches holes in leather"
+  },
+  {
+   "id": "horseradish",
+   "img": "a6c4d22ffe3fb003",
+   "band": 4,
+   "names": [
+    "horseradish"
+   ],
+   "note": "Wasabi is often made from horseradish"
+  },
+  {
+   "id": "morinkhuur",
+   "img": "7d770e5b99a1e958",
+   "band": 5,
+   "names": [
+    "morin khuur",
+    "horsehead fiddle"
+   ],
+   "note": "Its strings are made of horse hair"
+  },
+  {
+   "id": "indri",
+   "img": "4206b0e3e3002761",
+   "band": 5,
+   "names": [
+    "indri",
+    "babakoto"
+   ],
+   "note": "Indris sing to each other"
+  },
+  {
+   "id": "letterscale",
+   "img": "1a36953af0419200",
+   "band": 5,
+   "names": [
+    "letter scale",
+    "postal scale"
+   ],
+   "note": "It weighed letters for postage"
+  },
+  {
+   "id": "archimedesscrew",
+   "img": "f314a4df3740f80a",
+   "band": 5,
+   "names": [
+    "archimedes screw",
+    "archimedean screw",
+    "screw pump"
+   ],
+   "note": "It is still used to pump water"
+  },
+  {
+   "id": "rushlight",
+   "img": "f304f5f9786f6f6f",
+   "band": 6,
+   "names": [
+    "rushlight holder",
+    "rushlight"
+   ],
+   "note": "Rushes dipped in fat were a cheap light"
+  }
+ ]
+}

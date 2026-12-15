@@ -1,0 +1,307 @@
+{
+ "date": "2026-12-27",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "goldfish",
+   "img": "e3271105e4124664",
+   "band": 1,
+   "names": [
+    "goldfish",
+    "fish"
+   ],
+   "note": "Goldfish can recognise their owners"
+  },
+  {
+   "id": "bed",
+   "img": "1ebb81f3ae0ac1e1",
+   "band": 1,
+   "names": [
+    "bed"
+   ],
+   "note": "Ancient Egyptians slept on raised beds with headrests"
+  },
+  {
+   "id": "bucket",
+   "img": "de92ad079699b606",
+   "band": 1,
+   "names": [
+    "bucket",
+    "pail"
+   ],
+   "note": "Kick the bucket may come from an old word for a beam"
+  },
+  {
+   "id": "clownfish",
+   "img": "702984668164b52b",
+   "band": 2,
+   "names": [
+    "clownfish",
+    "clown fish",
+    "anemonefish"
+   ],
+   "note": "Clownfish live safely among stinging anemones"
+  },
+  {
+   "id": "tortoise",
+   "img": "59c7217c2f3bf378",
+   "band": 2,
+   "names": [
+    "tortoise",
+    "giant tortoise",
+    "?turtle"
+   ],
+   "note": "Giant tortoises can live more than 150 years"
+  },
+  {
+   "id": "blueberries",
+   "img": "a8c846ef3fcd2b5d",
+   "band": 2,
+   "names": [
+    "blueberries",
+    "blueberry"
+   ],
+   "note": "Blueberries are one of few naturally blue foods"
+  },
+  {
+   "id": "fridge",
+   "img": "7217f26eb98b2ce8",
+   "band": 2,
+   "names": [
+    "fridge",
+    "refrigerator"
+   ],
+   "note": "Before fridges, people used ice boxes"
+  },
+  {
+   "id": "tram",
+   "img": "c4330faa56ccb9da",
+   "band": 2,
+   "names": [
+    "tram",
+    "streetcar",
+    "trolley"
+   ],
+   "note": "The first electric trams ran in Berlin in 1881"
+  },
+  {
+   "id": "axe",
+   "img": "c734acec8cc9b40a",
+   "band": 2,
+   "names": [
+    "axe",
+    "ax",
+    "hatchet"
+   ],
+   "note": "Stone axes are over a million years old"
+  },
+  {
+   "id": "dartboard",
+   "img": "4ec2307f33ca9a73",
+   "band": 2,
+   "names": [
+    "dartboard",
+    "darts",
+    "dart board"
+   ],
+   "note": "A dartboard has 20 numbered sections"
+  },
+  {
+   "id": "stingray",
+   "img": "838671cc5e5c99ce",
+   "band": 3,
+   "names": [
+    "stingray",
+    "ray",
+    "?manta ray"
+   ],
+   "note": "A stingray's sting is in its tail"
+  },
+  {
+   "id": "macarons",
+   "img": "59b5364f18cdb882",
+   "band": 3,
+   "names": [
+    "macarons",
+    "macaron"
+   ],
+   "note": "Macarons are made with almond flour"
+  },
+  {
+   "id": "cannon",
+   "img": "1f27410f36624a63",
+   "band": 3,
+   "names": [
+    "cannon"
+   ],
+   "note": "Cannonballs were solid iron"
+  },
+  {
+   "id": "piccolo",
+   "img": "167679178673021e",
+   "band": 3,
+   "names": [
+    "piccolo",
+    "flute"
+   ],
+   "note": "The piccolo is the highest instrument in the orchestra"
+  },
+  {
+   "id": "parsnip",
+   "img": "93cd46f32815aa80",
+   "band": 3,
+   "names": [
+    "parsnip",
+    "parsnips"
+   ],
+   "note": "Parsnips were used as sweetener before sugar"
+  },
+  {
+   "id": "cassettetape",
+   "img": "40b828104f7b682d",
+   "band": 3,
+   "names": [
+    "cassette",
+    "cassette tape",
+    "tape",
+    "audio tape"
+   ],
+   "note": "Cassette tapes came out in 1963"
+  },
+  {
+   "id": "heron",
+   "img": "3e108294cb75b2bf",
+   "band": 3,
+   "names": [
+    "heron",
+    "grey heron"
+   ],
+   "note": "Herons stand still for ages before striking fish"
+  },
+  {
+   "id": "dhole",
+   "img": "c313cc2161bb2c1c",
+   "band": 4,
+   "names": [
+    "dhole",
+    "asian wild dog",
+    "red dog"
+   ],
+   "note": "Dholes whistle to each other"
+  },
+  {
+   "id": "giantclam",
+   "img": "9752ee6982bcd48d",
+   "band": 4,
+   "names": [
+    "giant clam",
+    "clam"
+   ],
+   "note": "Giant clams can weigh 200 kg"
+  },
+  {
+   "id": "sphygmomanometer",
+   "img": "18357656b8638e91",
+   "band": 4,
+   "names": [
+    "blood pressure cuff",
+    "sphygmomanometer",
+    "blood pressure monitor"
+   ],
+   "note": "Doctors pump it up to measure blood pressure"
+  },
+  {
+   "id": "taro",
+   "img": "bd5dd44d78ecddd4",
+   "band": 4,
+   "names": [
+    "taro",
+    "taro root",
+    "dasheen"
+   ],
+   "note": "Poi in Hawaii is made from taro"
+  },
+  {
+   "id": "rhea",
+   "img": "7e9798b344395744",
+   "band": 4,
+   "names": [
+    "rhea",
+    "greater rhea",
+    "?ostrich"
+   ],
+   "note": "Male rheas sit on the eggs"
+  },
+  {
+   "id": "dropspindle",
+   "img": "a15d390fe4931ccf",
+   "band": 4,
+   "names": [
+    "drop spindle",
+    "spindle"
+   ],
+   "note": "People spun all yarn with spindles before the spinning wheel"
+  },
+  {
+   "id": "elderberries",
+   "img": "3227c11ac9de5647",
+   "band": 4,
+   "names": [
+    "elderberries",
+    "elderberry",
+    "elder"
+   ],
+   "note": "Elderberries are cooked before eating"
+  },
+  {
+   "id": "duduk",
+   "img": "cf0b4bc1fc7d664a",
+   "band": 5,
+   "names": [
+    "duduk"
+   ],
+   "note": "Its sound is in many film soundtracks"
+  },
+  {
+   "id": "colugo",
+   "img": "504accd87e4f450e",
+   "band": 5,
+   "names": [
+    "colugo",
+    "flying lemur"
+   ],
+   "note": "Colugos can glide 100 metres"
+  },
+  {
+   "id": "mimeograph",
+   "img": "2b3f5b9e8d74f0f5",
+   "band": 5,
+   "names": [
+    "mimeograph",
+    "stencil duplicator"
+   ],
+   "note": "Schools printed handouts with it"
+  },
+  {
+   "id": "leechjar",
+   "img": "7ecf4c815b50a265",
+   "band": 5,
+   "names": [
+    "leech jar"
+   ],
+   "note": "Doctors kept leeches for bloodletting"
+  },
+  {
+   "id": "jacobsstaff",
+   "img": "1fe10a08dea96d15",
+   "band": 6,
+   "names": [
+    "jacob's staff",
+    "cross-staff",
+    "cross staff"
+   ],
+   "note": "Sailors used it to measure star angles"
+  }
+ ]
+}

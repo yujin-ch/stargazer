@@ -1,0 +1,299 @@
+{
+ "date": "2026-12-29",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "goat",
+   "img": "b2d826c046d49b15",
+   "band": 1,
+   "names": [
+    "goat"
+   ],
+   "note": "Goats have rectangular pupils"
+  },
+  {
+   "id": "rowboat",
+   "img": "3149e00af7c36196",
+   "band": 1,
+   "names": [
+    "rowboat",
+    "boat",
+    "row boat"
+   ],
+   "note": "Rowing is one of the oldest sports"
+  },
+  {
+   "id": "tshirt",
+   "img": "6c5c7e06244e7aa4",
+   "band": 1,
+   "names": [
+    "t-shirt",
+    "tshirt",
+    "shirt",
+    "tee"
+   ],
+   "note": "T-shirts were underwear until the 1950s"
+  },
+  {
+   "id": "stork",
+   "img": "83b56488c7049e20",
+   "band": 2,
+   "names": [
+    "stork",
+    "white stork"
+   ],
+   "note": "Storks are said to bring babies"
+  },
+  {
+   "id": "walnut",
+   "img": "186632d5769aa87b",
+   "band": 2,
+   "names": [
+    "walnuts",
+    "walnut"
+   ],
+   "note": "Walnuts look like tiny brains"
+  },
+  {
+   "id": "radio",
+   "img": "378354c61d15246f",
+   "band": 2,
+   "names": [
+    "radio"
+   ],
+   "note": "The first radio broadcast was in 1906"
+  },
+  {
+   "id": "flowerpot",
+   "img": "99836f7ed0a249ee",
+   "band": 2,
+   "names": [
+    "flowerpot",
+    "plant pot",
+    "pot"
+   ],
+   "note": "Terracotta means baked earth"
+  },
+  {
+   "id": "dragonfly",
+   "img": "0581a0705ccdd581",
+   "band": 2,
+   "names": [
+    "dragonfly"
+   ],
+   "note": "Dragonflies are older than dinosaurs"
+  },
+  {
+   "id": "tulip",
+   "img": "b15cf07ec9fe3af3",
+   "band": 2,
+   "names": [
+    "tulip"
+   ],
+   "note": "Tulips once cost more than houses in the Netherlands"
+  },
+  {
+   "id": "whistle",
+   "img": "cae98222c87e40a1",
+   "band": 2,
+   "names": [
+    "whistle"
+   ],
+   "note": "Referees first used whistles in 1878"
+  },
+  {
+   "id": "chinchilla",
+   "img": "03ecfc080c5c3216",
+   "band": 3,
+   "names": [
+    "chinchilla"
+   ],
+   "note": "Chinchillas have the softest fur of land animals"
+  },
+  {
+   "id": "baklava",
+   "img": "a7e83b108aafe53d",
+   "band": 3,
+   "names": [
+    "baklava"
+   ],
+   "note": "Baklava has many layers of filo pastry"
+  },
+  {
+   "id": "hacksaw",
+   "img": "9d7554bc5ee3156a",
+   "band": 3,
+   "names": [
+    "hacksaw",
+    "saw"
+   ],
+   "note": "Hacksaws cut metal"
+  },
+  {
+   "id": "timpani",
+   "img": "f453c7810cd234a1",
+   "band": 3,
+   "names": [
+    "timpani",
+    "kettle drum",
+    "kettledrum"
+   ],
+   "note": "Timpani can be tuned with a pedal"
+  },
+  {
+   "id": "daikon",
+   "img": "812d0c4f224f4a96",
+   "band": 3,
+   "names": [
+    "daikon",
+    "radish",
+    "mooli"
+   ],
+   "note": "Daikon means big root in Japanese"
+  },
+  {
+   "id": "crtmonitor",
+   "img": "cebf5516ec3605ab",
+   "band": 3,
+   "names": [
+    "monitor",
+    "computer monitor",
+    "crt",
+    "crt monitor"
+   ],
+   "note": "CRT monitors were very heavy"
+  },
+  {
+   "id": "falcon",
+   "img": "38a74f6be2170265",
+   "band": 3,
+   "names": [
+    "falcon",
+    "peregrine falcon"
+   ],
+   "note": "Peregrines dive at over 300 km/h"
+  },
+  {
+   "id": "pika",
+   "img": "b3980aec594cb7d0",
+   "band": 4,
+   "names": [
+    "pika"
+   ],
+   "note": "Pikas make haypiles for winter"
+  },
+  {
+   "id": "seaanemone",
+   "img": "e877999532f9541b",
+   "band": 4,
+   "names": [
+    "sea anemone",
+    "anemone"
+   ],
+   "note": "Anemones are related to jellyfish"
+  },
+  {
+   "id": "glasssyringe",
+   "img": "e8a08977ac2ad968",
+   "band": 4,
+   "names": [
+    "syringe",
+    "glass syringe"
+   ],
+   "note": "The hypodermic syringe dates to 1853"
+  },
+  {
+   "id": "sunchoke",
+   "img": "a0e6cf88f7a09ff8",
+   "band": 4,
+   "names": [
+    "sunchoke",
+    "jerusalem artichoke"
+   ],
+   "note": "They're not artichokes, and not from Jerusalem"
+  },
+  {
+   "id": "guineafowl",
+   "img": "440b6e6e9b6b22d3",
+   "band": 4,
+   "names": [
+    "guineafowl",
+    "guinea fowl",
+    "guinea hen"
+   ],
+   "note": "Guineafowl eat ticks"
+  },
+  {
+   "id": "cobblerslast",
+   "img": "7d2990ea25e647ed",
+   "band": 4,
+   "names": [
+    "cobbler's last",
+    "shoe last",
+    "last"
+   ],
+   "note": "Shoes are built around a last"
+  },
+  {
+   "id": "lingonberry",
+   "img": "e82dd295a3e38ad1",
+   "band": 4,
+   "names": [
+    "lingonberry",
+    "lingonberries",
+    "cowberry"
+   ],
+   "note": "Lingonberry jam goes with Swedish meatballs"
+  },
+  {
+   "id": "udu",
+   "img": "6eca6a32dceb08dd",
+   "band": 5,
+   "names": [
+    "udu",
+    "pot drum"
+   ],
+   "note": "Udu means vessel in Igbo"
+  },
+  {
+   "id": "quoll",
+   "img": "adf652546b8e65ee",
+   "band": 5,
+   "names": [
+    "quoll",
+    "native cat"
+   ],
+   "note": "Quolls are marsupial predators"
+  },
+  {
+   "id": "deadeye",
+   "img": "fcb839c53ebd198a",
+   "band": 5,
+   "names": [
+    "deadeye"
+   ],
+   "note": "Deadeyes tightened the ropes holding up a ship's mast"
+  },
+  {
+   "id": "ironlung",
+   "img": "50789b8c3f32ebf8",
+   "band": 5,
+   "names": [
+    "iron lung",
+    "tank respirator"
+   ],
+   "note": "It helped polio patients breathe"
+  },
+  {
+   "id": "spurtle",
+   "img": "bcac80d1d9850dc1",
+   "band": 6,
+   "names": [
+    "spurtle",
+    "porridge stick"
+   ],
+   "note": "The World Porridge Championship gives a Golden Spurtle"
+  }
+ ]
+}

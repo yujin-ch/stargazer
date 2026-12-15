@@ -1,0 +1,298 @@
+{
+ "date": "2026-12-22",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "chicken",
+   "img": "c4276dc81f79573a",
+   "band": 1,
+   "names": [
+    "chicken",
+    "hen"
+   ],
+   "note": "Chickens are the closest living relatives of T. rex"
+  },
+  {
+   "id": "sandwich",
+   "img": "e99792b16514a842",
+   "band": 1,
+   "names": [
+    "sandwich"
+   ],
+   "note": "Named after the Earl of Sandwich"
+  },
+  {
+   "id": "crown",
+   "img": "19d5f59d1f0c7785",
+   "band": 1,
+   "names": [
+    "crown"
+   ],
+   "note": "The British crown jewels are kept in the Tower of London"
+  },
+  {
+   "id": "chimpanzee",
+   "img": "f2c3b0abfc6fbd16",
+   "band": 2,
+   "names": [
+    "chimpanzee",
+    "chimp",
+    "ape",
+    "?monkey"
+   ],
+   "note": "Chimps use sticks to fish for termites"
+  },
+  {
+   "id": "spaghetti",
+   "img": "b5ce357189fd928c",
+   "band": 2,
+   "names": [
+    "spaghetti",
+    "pasta",
+    "spaghetti and meatballs"
+   ],
+   "note": "Spaghetti means little strings"
+  },
+  {
+   "id": "mop",
+   "img": "635aa488d6a0cfde",
+   "band": 2,
+   "names": [
+    "mop",
+    "mop and bucket"
+   ],
+   "note": "The mop was patented in 1893 by Thomas Stewart"
+  },
+  {
+   "id": "yacht",
+   "img": "a61260083847c8d3",
+   "band": 2,
+   "names": [
+    "yacht",
+    "boat"
+   ],
+   "note": "Yacht comes from a Dutch word for hunt"
+  },
+  {
+   "id": "woodpecker",
+   "img": "31ca15b2a6357782",
+   "band": 2,
+   "names": [
+    "woodpecker"
+   ],
+   "note": "Woodpeckers can peck 20 times a second"
+  },
+  {
+   "id": "dominoes",
+   "img": "9ff54dc8d9979162",
+   "band": 2,
+   "names": [
+    "dominoes",
+    "domino"
+   ],
+   "note": "A standard set has 28 tiles"
+  },
+  {
+   "id": "honeyjar",
+   "img": "12b1f87b8179f33f",
+   "band": 2,
+   "names": [
+    "honey",
+    "honey jar",
+    "honey pot"
+   ],
+   "note": "Honey never spoils"
+  },
+  {
+   "id": "yak",
+   "img": "6d5d708fb9428982",
+   "band": 3,
+   "names": [
+    "yak"
+   ],
+   "note": "Yaks can live above 5,000 metres"
+  },
+  {
+   "id": "waxseal",
+   "img": "71a1044fabe0f8dd",
+   "band": 3,
+   "names": [
+    "wax seal",
+    "seal",
+    "sealing wax",
+    "seal stamp"
+   ],
+   "note": "Kings used wax seals to sign documents"
+  },
+  {
+   "id": "paella",
+   "img": "0370cbda36cb574d",
+   "band": 3,
+   "names": [
+    "paella"
+   ],
+   "note": "Paella is named after the pan"
+  },
+  {
+   "id": "panflute",
+   "img": "25ca15adbc40c070",
+   "band": 3,
+   "names": [
+    "pan flute",
+    "panpipes",
+    "pan pipes"
+   ],
+   "note": "Named after the Greek god Pan"
+  },
+  {
+   "id": "flippers",
+   "img": "da27655dfeb3d3e2",
+   "band": 3,
+   "names": [
+    "flippers",
+    "swim fins",
+    "fins"
+   ],
+   "note": "Benjamin Franklin made swim fins as a boy"
+  },
+  {
+   "id": "icecreamscoop",
+   "img": "909cef8d3dda50bc",
+   "band": 3,
+   "names": [
+    "ice cream scoop",
+    "scoop"
+   ],
+   "note": "The scoop was patented in 1897 by Alfred Cralle"
+  },
+  {
+   "id": "cockatoo",
+   "img": "acc258f4444caff0",
+   "band": 3,
+   "names": [
+    "cockatoo"
+   ],
+   "note": "Cockatoos can live over 70 years"
+  },
+  {
+   "id": "cloudedleopard",
+   "img": "bcd7a4b54230490d",
+   "band": 4,
+   "names": [
+    "clouded leopard"
+   ],
+   "note": "It has the longest canine teeth of any cat for its size"
+  },
+  {
+   "id": "siphoncoffee",
+   "img": "a3a5cb84688de5fa",
+   "band": 4,
+   "names": [
+    "siphon coffee maker",
+    "vacuum coffee maker",
+    "syphon"
+   ],
+   "note": "It brews coffee by vapour pressure"
+  },
+  {
+   "id": "coffeecherry",
+   "img": "3c2f1e2515dbace7",
+   "band": 4,
+   "names": [
+    "coffee cherries",
+    "coffee cherry",
+    "coffee berries",
+    "coffee"
+   ],
+   "note": "Each coffee cherry holds two beans"
+  },
+  {
+   "id": "raingauge",
+   "img": "9a5d2b95b4dae69e",
+   "band": 4,
+   "names": [
+    "rain gauge",
+    "rain meter"
+   ],
+   "note": "Rain is measured in millimetres"
+  },
+  {
+   "id": "kookaburra",
+   "img": "7c30a5b9563604ca",
+   "band": 4,
+   "names": [
+    "kookaburra",
+    "laughing kookaburra"
+   ],
+   "note": "Its call sounds like loud laughter"
+  },
+  {
+   "id": "froe",
+   "img": "70301d303867d22f",
+   "band": 4,
+   "names": [
+    "froe",
+    "frow"
+   ],
+   "note": "Used to split wood into shingles"
+  },
+  {
+   "id": "rhubarb",
+   "img": "b45b1134e2f5eae0",
+   "band": 4,
+   "names": [
+    "rhubarb"
+   ],
+   "note": "Rhubarb leaves are poisonous"
+  },
+  {
+   "id": "sackbut",
+   "img": "ece6c71d1ddc26af",
+   "band": 5,
+   "names": [
+    "sackbut"
+   ],
+   "note": "Sackbut comes from French for push-pull"
+  },
+  {
+   "id": "vampiresquid",
+   "img": "61f71727b956ec84",
+   "band": 5,
+   "names": [
+    "vampire squid"
+   ],
+   "note": "It's neither a squid nor an octopus"
+  },
+  {
+   "id": "noria",
+   "img": "022e2da1affd365a",
+   "band": 5,
+   "names": [
+    "noria"
+   ],
+   "note": "The norias of Hama in Syria are centuries old"
+  },
+  {
+   "id": "tinderbox",
+   "img": "7b49a35fe68dc2ac",
+   "band": 5,
+   "names": [
+    "tinderbox",
+    "tinder box",
+    "flint and steel"
+   ],
+   "note": "Before matches, fire was struck with flint and steel"
+  },
+  {
+   "id": "antikythera",
+   "img": "d7d6dc48909dfaae",
+   "band": 6,
+   "names": [
+    "antikythera mechanism",
+    "antikythera"
+   ],
+   "note": "It's an ancient Greek analog computer from around 100 BC"
+  }
+ ]
+}

@@ -1,0 +1,290 @@
+{
+ "date": "2026-12-23",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "mouse",
+   "img": "fb1a1f0bcf34a8b2",
+   "band": 1,
+   "names": [
+    "mouse"
+   ],
+   "note": "Mice can squeeze through a hole the size of a pen"
+  },
+  {
+   "id": "egg",
+   "img": "d0c140b6b0fa1ae5",
+   "band": 1,
+   "names": [
+    "egg"
+   ],
+   "note": "An ostrich egg is the biggest bird egg"
+  },
+  {
+   "id": "soccerball",
+   "img": "28420eda2f6d33b1",
+   "band": 1,
+   "names": [
+    "football",
+    "soccer ball",
+    "ball"
+   ],
+   "note": "The classic football has 32 panels"
+  },
+  {
+   "id": "orangutan",
+   "img": "83272cbfb96bb04f",
+   "band": 2,
+   "names": [
+    "orangutan",
+    "ape"
+   ],
+   "note": "Orangutan means person of the forest"
+  },
+  {
+   "id": "muffin",
+   "img": "235b37149cd00076",
+   "band": 2,
+   "names": [
+    "muffin",
+    "blueberry muffin"
+   ],
+   "note": "English muffins are not like American muffins"
+  },
+  {
+   "id": "vacuumcleaner",
+   "img": "bdd2192ce57f0522",
+   "band": 2,
+   "names": [
+    "vacuum cleaner",
+    "vacuum",
+    "hoover"
+   ],
+   "note": "Early vacuums were pulled by horses"
+  },
+  {
+   "id": "speedboat",
+   "img": "b98d0b439297fe37",
+   "band": 2,
+   "names": [
+    "speedboat",
+    "motorboat",
+    "boat"
+   ],
+   "note": "Speedboats skim on top of the water"
+  },
+  {
+   "id": "pigeon",
+   "img": "565738f1a668e6e2",
+   "band": 2,
+   "names": [
+    "pigeon",
+    "dove"
+   ],
+   "note": "Pigeons can find their way home from far away"
+  },
+  {
+   "id": "playingcards",
+   "img": "a4eec1ef900f9ffb",
+   "band": 2,
+   "names": [
+    "playing cards",
+    "cards",
+    "deck of cards"
+   ],
+   "note": "A deck has 52 cards"
+  },
+  {
+   "id": "chocolatebar",
+   "img": "b6e983156f1b84d0",
+   "band": 2,
+   "names": [
+    "chocolate bar",
+    "chocolate"
+   ],
+   "note": "Swiss people eat about 10 kg of chocolate a year"
+  },
+  {
+   "id": "lynx",
+   "img": "82c525e172687d1a",
+   "band": 3,
+   "names": [
+    "lynx"
+   ],
+   "note": "A lynx can spot a mouse 75 m away"
+  },
+  {
+   "id": "filmreel",
+   "img": "1f7d6541326846c4",
+   "band": 3,
+   "names": [
+    "film reel",
+    "reel",
+    "movie reel"
+   ],
+   "note": "Old film was very flammable"
+  },
+  {
+   "id": "empanada",
+   "img": "afacb301c84401fe",
+   "band": 3,
+   "names": [
+    "empanada",
+    "empanadas"
+   ],
+   "note": "Empanada comes from the Spanish to wrap in bread"
+  },
+  {
+   "id": "recorder",
+   "img": "cb5758fca7179863",
+   "band": 3,
+   "names": [
+    "recorder"
+   ],
+   "note": "Many children learn to play the recorder at school"
+  },
+  {
+   "id": "pithhelmet",
+   "img": "384c9039ac9abc5e",
+   "band": 3,
+   "names": [
+    "pith helmet",
+    "safari helmet"
+   ],
+   "note": "They were made of pith from a plant"
+  },
+  {
+   "id": "garlicpress",
+   "img": "19ac87869c01f4f3",
+   "band": 3,
+   "names": [
+    "garlic press"
+   ],
+   "note": "Some chefs say crushing garlic makes it stronger"
+  },
+  {
+   "id": "pheasant",
+   "img": "a107a0f1bcf8bd2f",
+   "band": 3,
+   "names": [
+    "pheasant"
+   ],
+   "note": "Pheasants come from Asia"
+  },
+  {
+   "id": "margay",
+   "img": "433a7b071f760609",
+   "band": 4,
+   "names": [
+    "margay"
+   ],
+   "note": "Margays can rotate their back ankles 180 degrees"
+  },
+  {
+   "id": "molcajete",
+   "img": "61f16a2d2d632f5b",
+   "band": 4,
+   "names": [
+    "molcajete"
+   ],
+   "note": "Used in Mexico to grind salsa"
+  },
+  {
+   "id": "saffron",
+   "img": "fd221b7bc074f257",
+   "band": 4,
+   "names": [
+    "saffron"
+   ],
+   "note": "Saffron is the most expensive spice"
+  },
+  {
+   "id": "windsock",
+   "img": "8db94fdc2605f2d8",
+   "band": 4,
+   "names": [
+    "windsock",
+    "wind sock"
+   ],
+   "note": "Airports use windsocks to show wind direction"
+  },
+  {
+   "id": "ibis",
+   "img": "228bf0c6f205c198",
+   "band": 4,
+   "names": [
+    "ibis",
+    "scarlet ibis"
+   ],
+   "note": "Scarlet ibis get their colour from eating red shellfish"
+  },
+  {
+   "id": "auger",
+   "img": "2d0376b69e3c74f3",
+   "band": 4,
+   "names": [
+    "auger",
+    "hand auger"
+   ],
+   "note": "Augers bore holes in wood or ice"
+  },
+  {
+   "id": "jicama",
+   "img": "5ae3d4e2423f272b",
+   "band": 4,
+   "names": [
+    "jicama",
+    "yam bean"
+   ],
+   "note": "Jicama is a root that tastes like apple"
+  },
+  {
+   "id": "rebec",
+   "img": "31095dd10f3a49c4",
+   "band": 5,
+   "names": [
+    "rebec"
+   ],
+   "note": "It was played in Europe in the Middle Ages"
+  },
+  {
+   "id": "seapig",
+   "img": "b163e0003be66564",
+   "band": 5,
+   "names": [
+    "sea pig",
+    "scotoplanes"
+   ],
+   "note": "Sea pigs walk on tube feet"
+  },
+  {
+   "id": "planimeter",
+   "img": "17db2e42bf9e21ce",
+   "band": 5,
+   "names": [
+    "planimeter"
+   ],
+   "note": "It measures the area of any shape by tracing its outline"
+  },
+  {
+   "id": "candleclock",
+   "img": "8e76e8b18283315c",
+   "band": 5,
+   "names": [
+    "candle clock"
+   ],
+   "note": "King Alfred is said to have used candle clocks"
+  },
+  {
+   "id": "niddynoddy",
+   "img": "7fc80d66fada8b1a",
+   "band": 6,
+   "names": [
+    "niddy noddy",
+    "niddy-noddy"
+   ],
+   "note": "Spinners wind yarn into skeins with it"
+  }
+ ]
+}

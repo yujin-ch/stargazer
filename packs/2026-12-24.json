@@ -1,0 +1,302 @@
+{
+ "date": "2026-12-24",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "santahat",
+   "img": "59e45ee137d19bb8",
+   "band": 1,
+   "names": [
+    "santa hat",
+    "christmas hat",
+    "hat"
+   ],
+   "note": "Santa's red suit was popular well before Coca-Cola ads"
+  },
+  {
+   "id": "robin",
+   "img": "2395f77019c7f00d",
+   "band": 1,
+   "names": [
+    "robin",
+    "robin redbreast"
+   ],
+   "note": "Robins are a classic sight on British Christmas cards"
+  },
+  {
+   "id": "teacup",
+   "img": "45890cc0aca2973c",
+   "band": 1,
+   "names": [
+    "teacup",
+    "cup",
+    "cup of tea",
+    "tea"
+   ],
+   "note": "Saucers were once used to cool tea"
+  },
+  {
+   "id": "gingerbreadhouse",
+   "img": "14793031a91e6228",
+   "band": 2,
+   "names": [
+    "gingerbread house"
+   ],
+   "note": "They became popular after Hansel and Gretel"
+  },
+  {
+   "id": "poinsettia",
+   "img": "d3e2996c6f693147",
+   "band": 2,
+   "names": [
+    "poinsettia",
+    "christmas star"
+   ],
+   "note": "The red parts are leaves, not petals"
+  },
+  {
+   "id": "fireplace",
+   "img": "200fd7e71d3c87a7",
+   "band": 2,
+   "names": [
+    "fireplace",
+    "hearth",
+    "fire"
+   ],
+   "note": "Chimneys spread in Europe in the 1100s"
+  },
+  {
+   "id": "badger",
+   "img": "389b66cb1f93e96d",
+   "band": 2,
+   "names": [
+    "badger"
+   ],
+   "note": "A group of badgers is a clan"
+  },
+  {
+   "id": "toyblocks",
+   "img": "74da7fabc14e9789",
+   "band": 2,
+   "names": [
+    "blocks",
+    "building blocks",
+    "toy blocks",
+    "alphabet blocks"
+   ],
+   "note": "Wooden blocks have been toys since the 1600s"
+  },
+  {
+   "id": "applepie",
+   "img": "2f6f2aae81ce697b",
+   "band": 2,
+   "names": [
+    "apple pie",
+    "pie"
+   ],
+   "note": "Apple pie recipes date back to 1381 in England"
+  },
+  {
+   "id": "laptop",
+   "img": "399952fcf82ea33b",
+   "band": 2,
+   "names": [
+    "laptop",
+    "computer",
+    "notebook"
+   ],
+   "note": "The first laptops weighed over 10 kg"
+  },
+  {
+   "id": "panettone",
+   "img": "0801f4f3608aabb7",
+   "band": 3,
+   "names": [
+    "panettone"
+   ],
+   "note": "Panettone comes from Milan"
+  },
+  {
+   "id": "mistletoe",
+   "img": "dfd5c2311039810e",
+   "band": 3,
+   "names": [
+    "mistletoe"
+   ],
+   "note": "Kissing under mistletoe started in England"
+  },
+  {
+   "id": "harmonium",
+   "img": "71a5d034ff595a03",
+   "band": 3,
+   "names": [
+    "harmonium",
+    "pump organ",
+    "reed organ"
+   ],
+   "note": "It's played by pumping air with the hands or feet"
+  },
+  {
+   "id": "cobra",
+   "img": "3c74c94b1496af39",
+   "band": 3,
+   "names": [
+    "cobra",
+    "king cobra",
+    "snake"
+   ],
+   "note": "The king cobra is the longest venomous snake"
+  },
+  {
+   "id": "cookiecutter",
+   "img": "65d12ab664598227",
+   "band": 3,
+   "names": [
+    "cookie cutter",
+    "cookie cutters",
+    "pastry cutter"
+   ],
+   "note": "Cookie cutters date back to the 1500s"
+  },
+  {
+   "id": "monocle",
+   "img": "f5986e53ed8157e7",
+   "band": 3,
+   "names": [
+    "monocle",
+    "eyeglass"
+   ],
+   "note": "Monocles were fashionable in the 1800s"
+  },
+  {
+   "id": "snowleopard",
+   "img": "ecd02f8a1eef9943",
+   "band": 3,
+   "names": [
+    "snow leopard"
+   ],
+   "note": "Snow leopards can't roar"
+  },
+  {
+   "id": "manedwolf",
+   "img": "582072fbd7de2852",
+   "band": 4,
+   "names": [
+    "maned wolf"
+   ],
+   "note": "It looks like a fox on stilts"
+  },
+  {
+   "id": "dutchoven",
+   "img": "292b81557e270728",
+   "band": 4,
+   "names": [
+    "dutch oven",
+    "casserole",
+    "cast iron pot"
+   ],
+   "note": "Dutch ovens can be put right in a campfire"
+  },
+  {
+   "id": "juniper",
+   "img": "2780955a17a2de22",
+   "band": 4,
+   "names": [
+    "juniper",
+    "juniper berries"
+   ],
+   "note": "Gin is flavoured with juniper"
+  },
+  {
+   "id": "stevensonscreen",
+   "img": "c4f391c14f3b3c1c",
+   "band": 4,
+   "names": [
+    "stevenson screen",
+    "weather box",
+    "instrument shelter"
+   ],
+   "note": "It shields thermometers from the sun"
+  },
+  {
+   "id": "quetzal",
+   "img": "996dc1d6f5491ae4",
+   "band": 4,
+   "names": [
+    "quetzal",
+    "resplendent quetzal"
+   ],
+   "note": "The quetzal is Guatemala's national bird and currency"
+  },
+  {
+   "id": "drawingcompass",
+   "img": "7847f4b16e473d42",
+   "band": 4,
+   "names": [
+    "compass",
+    "drawing compass",
+    "pair of compasses"
+   ],
+   "note": "Euclid built geometry around compass and straightedge"
+  },
+  {
+   "id": "chestnut",
+   "img": "982dc8435774c30d",
+   "band": 4,
+   "names": [
+    "chestnut",
+    "chestnuts",
+    "sweet chestnut"
+   ],
+   "note": "Roasted chestnuts are a classic winter treat"
+  },
+  {
+   "id": "kantele",
+   "img": "5d2d767f26b21aea",
+   "band": 5,
+   "names": [
+    "kantele"
+   ],
+   "note": "The kantele is Finland's national instrument"
+  },
+  {
+   "id": "giantisopod",
+   "img": "ed4749a4b558d2cd",
+   "band": 5,
+   "names": [
+    "giant isopod",
+    "isopod"
+   ],
+   "note": "Giant isopods can go years without eating"
+  },
+  {
+   "id": "arithmometer",
+   "img": "431f4a55621341be",
+   "band": 5,
+   "names": [
+    "arithmometer"
+   ],
+   "note": "It was the first mass-produced calculator, from 1851"
+  },
+  {
+   "id": "pomander",
+   "img": "abd3e2955212ba1a",
+   "band": 5,
+   "names": [
+    "pomander"
+   ],
+   "note": "People carried pomanders of spices to mask smells"
+  },
+  {
+   "id": "incenseclock",
+   "img": "4592c9b8f7578e4c",
+   "band": 6,
+   "names": [
+    "incense clock",
+    "dragon boat clock"
+   ],
+   "note": "When the incense burnt through a thread, a bell dropped"
+  }
+ ]
+}
