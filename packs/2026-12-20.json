@@ -1,0 +1,301 @@
+{
+ "date": "2026-12-20",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "pig",
+   "img": "50fd0461259daf30",
+   "band": 1,
+   "names": [
+    "pig",
+    "piglet",
+    "hog"
+   ],
+   "note": "Pigs are smarter than dogs"
+  },
+  {
+   "id": "snake",
+   "img": "2085b508075b0297",
+   "band": 1,
+   "names": [
+    "snake"
+   ],
+   "note": "Snakes smell with their tongues"
+  },
+  {
+   "id": "book",
+   "img": "98a4cb36ec827893",
+   "band": 1,
+   "names": [
+    "book"
+   ],
+   "note": "The oldest printed book with a date is from 868"
+  },
+  {
+   "id": "gumballmachine",
+   "img": "ca4dd6a1468a6736",
+   "band": 2,
+   "names": [
+    "gumball machine",
+    "gum machine"
+   ],
+   "note": "Gumball machines first came out in 1907"
+  },
+  {
+   "id": "hockeystick",
+   "img": "59ab8e2b003c1c4c",
+   "band": 2,
+   "names": [
+    "hockey stick",
+    "hockey",
+    "puck"
+   ],
+   "note": "The first hockey pucks were frozen cow dung"
+  },
+  {
+   "id": "snowboard",
+   "img": "b08a9fe725d3385b",
+   "band": 2,
+   "names": [
+    "snowboard"
+   ],
+   "note": "Snowboarding joined the Olympics in 1998"
+  },
+  {
+   "id": "ant",
+   "img": "ce82fe43822b6a90",
+   "band": 2,
+   "names": [
+    "ant"
+   ],
+   "note": "Ants can lift 50 times their weight"
+  },
+  {
+   "id": "potato",
+   "img": "ca4a05369add8f7b",
+   "band": 2,
+   "names": [
+    "potato",
+    "spud"
+   ],
+   "note": "Potatoes were the first vegetable grown in space"
+  },
+  {
+   "id": "garbagetruck",
+   "img": "d1c6502e09e22f49",
+   "band": 2,
+   "names": [
+    "garbage truck",
+    "bin lorry",
+    "rubbish truck",
+    "dump truck"
+   ],
+   "note": "Garbage trucks crush rubbish to fit more in"
+  },
+  {
+   "id": "sofa",
+   "img": "e423e1829be99d6a",
+   "band": 2,
+   "names": [
+    "sofa",
+    "couch",
+    "settee"
+   ],
+   "note": "Couch comes from the French word to lie down"
+  },
+  {
+   "id": "sleighbell",
+   "img": "26b245f8edb235c7",
+   "band": 3,
+   "names": [
+    "sleigh bells",
+    "jingle bells",
+    "bells"
+   ],
+   "note": "Jingle Bells was written for Thanksgiving"
+  },
+  {
+   "id": "warthog",
+   "img": "39eaa3ae4183ba82",
+   "band": 3,
+   "names": [
+    "warthog"
+   ],
+   "note": "Warthogs kneel to eat grass"
+  },
+  {
+   "id": "kitchenscale",
+   "img": "4d3e8709100c4369",
+   "band": 3,
+   "names": [
+    "kitchen scale",
+    "scale",
+    "scales"
+   ],
+   "note": "Pounds come from Roman weight libra"
+  },
+  {
+   "id": "cowbell",
+   "img": "3374ec36f1443934",
+   "band": 3,
+   "names": [
+    "cowbell"
+   ],
+   "note": "Swiss cows wear bells so farmers can find them"
+  },
+  {
+   "id": "samosa",
+   "img": "49aa2f5c1e8ce355",
+   "band": 3,
+   "names": [
+    "samosa",
+    "samosas"
+   ],
+   "note": "Samosas came to India from the Middle East"
+  },
+  {
+   "id": "arcade",
+   "img": "e4a0c4297de9f58c",
+   "band": 3,
+   "names": [
+    "arcade machine",
+    "arcade cabinet",
+    "arcade game"
+   ],
+   "note": "Pong started the arcade craze in 1972"
+  },
+  {
+   "id": "lifejacket",
+   "img": "af93e6f33c4fb713",
+   "band": 3,
+   "names": [
+    "life jacket",
+    "life vest",
+    "lifejacket"
+   ],
+   "note": "Life jackets were once made of cork"
+  },
+  {
+   "id": "flail",
+   "img": "6359044069204aff",
+   "band": 4,
+   "names": [
+    "flail",
+    "threshing flail"
+   ],
+   "note": "Flails beat grain from straw"
+  },
+  {
+   "id": "ibex",
+   "img": "6c3d9d2e753c8f6f",
+   "band": 4,
+   "names": [
+    "ibex",
+    "alpine ibex"
+   ],
+   "note": "Ibex climb near-vertical dam walls"
+  },
+  {
+   "id": "cranberry",
+   "img": "62920bb983071a38",
+   "band": 4,
+   "names": [
+    "cranberries",
+    "cranberry"
+   ],
+   "note": "Cranberries bounce when ripe"
+  },
+  {
+   "id": "testtube",
+   "img": "b6a2ceed19c55916",
+   "band": 4,
+   "names": [
+    "test tubes",
+    "test tube",
+    "test tube rack"
+   ],
+   "note": "Test tubes are rounded at the bottom so they're easy to clean"
+  },
+  {
+   "id": "feijoa",
+   "img": "52f841ea1e465a33",
+   "band": 4,
+   "names": [
+    "feijoa",
+    "pineapple guava"
+   ],
+   "note": "Feijoa tastes like pineapple and mint"
+  },
+  {
+   "id": "sextant",
+   "img": "d34af6734e80e0d4",
+   "band": 4,
+   "names": [
+    "sextant"
+   ],
+   "note": "Sailors measured the sun's angle with a sextant"
+  },
+  {
+   "id": "mantisshrimp",
+   "img": "0fa064a152452df2",
+   "band": 4,
+   "names": [
+    "mantis shrimp",
+    "peacock mantis shrimp"
+   ],
+   "note": "Mantis shrimp punch as fast as a bullet"
+  },
+  {
+   "id": "pipa",
+   "img": "fc78d4b97bc7908b",
+   "band": 5,
+   "names": [
+    "pipa",
+    "chinese lute"
+   ],
+   "note": "The pipa has been played for 2,000 years"
+  },
+  {
+   "id": "kagu",
+   "img": "56665fb587a5313d",
+   "band": 5,
+   "names": [
+    "kagu"
+   ],
+   "note": "The kagu lives only on New Caledonia"
+  },
+  {
+   "id": "seismograph",
+   "img": "982d240e178cd131",
+   "band": 5,
+   "names": [
+    "seismograph",
+    "seismometer"
+   ],
+   "note": "Seismographs record earthquakes worldwide"
+  },
+  {
+   "id": "drinkingbird",
+   "img": "8fdbe3ae1fdc0a1f",
+   "band": 5,
+   "names": [
+    "drinking bird",
+    "dippy bird"
+   ],
+   "note": "It's a tiny heat engine"
+  },
+  {
+   "id": "velocipede",
+   "img": "bd91b32b13e30b79",
+   "band": 6,
+   "names": [
+    "draisine",
+    "dandy horse",
+    "running machine",
+    "laufmaschine"
+   ],
+   "note": "Karl Drais invented it in 1817"
+  }
+ ]
+}

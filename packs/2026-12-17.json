@@ -1,0 +1,306 @@
+{
+ "date": "2026-12-17",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "whale",
+   "img": "fac294bc961396c8",
+   "band": 1,
+   "names": [
+    "whale",
+    "blue whale"
+   ],
+   "note": "The blue whale is the largest animal ever"
+  },
+  {
+   "id": "candycane",
+   "img": "9d2d01908e141b72",
+   "band": 1,
+   "names": [
+    "candy cane",
+    "candy stick"
+   ],
+   "note": "Candy canes are said to come from Cologne in 1670"
+  },
+  {
+   "id": "rabbit",
+   "img": "803ff831584552a0",
+   "band": 1,
+   "names": [
+    "rabbit",
+    "bunny",
+    "hare"
+   ],
+   "note": "A rabbit's teeth never stop growing"
+  },
+  {
+   "id": "stocking",
+   "img": "9a7063f04779f866",
+   "band": 2,
+   "names": [
+    "stocking",
+    "christmas stocking"
+   ],
+   "note": "Stockings were hung by the fire to dry"
+  },
+  {
+   "id": "hummingbird",
+   "img": "1ceb3268573e0781",
+   "band": 2,
+   "names": [
+    "hummingbird",
+    "humming bird"
+   ],
+   "note": "Hummingbirds can fly backwards"
+  },
+  {
+   "id": "cookie",
+   "img": "2a143f460585796f",
+   "band": 2,
+   "names": [
+    "cookie",
+    "chocolate chip cookie",
+    "biscuit"
+   ],
+   "note": "The chocolate chip cookie was invented in 1938"
+  },
+  {
+   "id": "excavator",
+   "img": "fb0b5bb405b326f9",
+   "band": 2,
+   "names": [
+    "excavator",
+    "digger"
+   ],
+   "note": "An excavator's cab can spin all the way round"
+  },
+  {
+   "id": "envelope",
+   "img": "f613e8c809c80a38",
+   "band": 2,
+   "names": [
+    "envelope",
+    "letter"
+   ],
+   "note": "Pre-gummed envelopes came out in the 1800s"
+  },
+  {
+   "id": "wolf",
+   "img": "aa9d81c4986a5991",
+   "band": 2,
+   "names": [
+    "wolf",
+    "grey wolf",
+    "gray wolf"
+   ],
+   "note": "Wolves can hear other wolves 10 km away"
+  },
+  {
+   "id": "onion",
+   "img": "5b83ae56c4db2b15",
+   "band": 2,
+   "names": [
+    "onion"
+   ],
+   "note": "Cutting onions releases a gas that makes you cry"
+  },
+  {
+   "id": "iceskate",
+   "img": "95a4309fd70fe52c",
+   "band": 3,
+   "names": [
+    "ice skate",
+    "skate",
+    "figure skate"
+   ],
+   "note": "Early skates were made of animal bone"
+  },
+  {
+   "id": "seal",
+   "img": "46bf8883253fbf80",
+   "band": 3,
+   "names": [
+    "seal",
+    "harbour seal",
+    "harbor seal"
+   ],
+   "note": "Seals can sleep underwater"
+  },
+  {
+   "id": "holepunch",
+   "img": "e65f89ae23bf9cbe",
+   "band": 3,
+   "names": [
+    "hole punch",
+    "hole puncher",
+    "paper punch"
+   ],
+   "note": "The hole punch was patented in 1886"
+  },
+  {
+   "id": "drumkit",
+   "img": "f6c8497b5f2c50ce",
+   "band": 3,
+   "names": [
+    "drum kit",
+    "drums",
+    "drum set"
+   ],
+   "note": "Early drum kits were called trap sets"
+  },
+  {
+   "id": "dumpling",
+   "img": "4822659bdbb24226",
+   "band": 3,
+   "names": [
+    "dumplings",
+    "dim sum",
+    "dumpling",
+    "xiaolongbao"
+   ],
+   "note": "Soup dumplings hold hot broth inside"
+  },
+  {
+   "id": "rubikscube",
+   "img": "95536ea87f1c29f3",
+   "band": 3,
+   "names": [
+    "rubik's cube",
+    "rubiks cube",
+    "cube",
+    "puzzle cube"
+   ],
+   "note": "A Rubik's cube has 43 quintillion arrangements"
+  },
+  {
+   "id": "blimp",
+   "img": "4285fe829a5498f8",
+   "band": 3,
+   "names": [
+    "blimp",
+    "airship",
+    "zeppelin"
+   ],
+   "note": "Blimps keep their shape from gas pressure alone"
+  },
+  {
+   "id": "sickle",
+   "img": "60c7ba9f91bad969",
+   "band": 4,
+   "names": [
+    "sickle"
+   ],
+   "note": "Sickles harvested grain for thousands of years"
+  },
+  {
+   "id": "kudu",
+   "img": "33bbb900d4e2ba30",
+   "band": 4,
+   "names": [
+    "kudu",
+    "greater kudu"
+   ],
+   "note": "A kudu's horns can grow 1.8 m along the spiral"
+  },
+  {
+   "id": "cardamom",
+   "img": "a321222ed4bd50d0",
+   "band": 4,
+   "names": [
+    "cardamom",
+    "cardamom pods"
+   ],
+   "note": "Cardamom is one of the world's most expensive spices"
+  },
+  {
+   "id": "vacuumtube",
+   "img": "3067feb4f2a8c6c2",
+   "band": 4,
+   "names": [
+    "vacuum tube",
+    "valve",
+    "electron tube"
+   ],
+   "note": "Early computers used thousands of vacuum tubes"
+  },
+  {
+   "id": "soursop",
+   "img": "39b586a668cc7048",
+   "band": 4,
+   "names": [
+    "soursop",
+    "guanabana",
+    "graviola"
+   ],
+   "note": "Soursop tastes like strawberry and pineapple"
+  },
+  {
+   "id": "porthole",
+   "img": "1cb9fbd257094f30",
+   "band": 4,
+   "names": [
+    "porthole",
+    "ship window"
+   ],
+   "note": "Portholes are round because corners crack under stress"
+  },
+  {
+   "id": "petridish",
+   "img": "77c19693f4786ed6",
+   "band": 4,
+   "names": [
+    "petri dish",
+    "culture dish"
+   ],
+   "note": "Julius Petri's assistant invented it in 1887"
+  },
+  {
+   "id": "sarangi",
+   "img": "c9ae7112b775784b",
+   "band": 5,
+   "names": [
+    "sarangi"
+   ],
+   "note": "Sarangi means a hundred colours"
+  },
+  {
+   "id": "desman",
+   "img": "2084d5de79d42656",
+   "band": 5,
+   "names": [
+    "desman",
+    "pyrenean desman"
+   ],
+   "note": "Desmans hunt underwater with their trunk snout"
+  },
+  {
+   "id": "cameralucida",
+   "img": "c5afa27afbc2e7f2",
+   "band": 5,
+   "names": [
+    "camera lucida"
+   ],
+   "note": "Artists used it to trace a scene onto paper"
+  },
+  {
+   "id": "mutoscope",
+   "img": "4fe8219316cf3213",
+   "band": 5,
+   "names": [
+    "mutoscope"
+   ],
+   "note": "It showed flip-book films with a hand crank"
+  },
+  {
+   "id": "nocturnal",
+   "img": "49851477c7887321",
+   "band": 6,
+   "names": [
+    "nocturnal",
+    "nocturlabe"
+   ],
+   "note": "Sailors told time at night by lining it up with the Pole Star"
+  }
+ ]
+}

@@ -1,0 +1,299 @@
+{
+ "date": "2026-12-15",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "octopus",
+   "img": "c3d068bcc9184606",
+   "band": 1,
+   "names": [
+    "octopus"
+   ],
+   "note": "An octopus has three hearts"
+  },
+  {
+   "id": "pencil",
+   "img": "fa689939e5a5fcb2",
+   "band": 1,
+   "names": [
+    "pencil"
+   ],
+   "note": "A pencil can draw a line about 55 km long"
+  },
+  {
+   "id": "polarbear",
+   "img": "b492d89d336d1abe",
+   "band": 1,
+   "names": [
+    "polar bear",
+    "bear",
+    "ice bear"
+   ],
+   "note": "A polar bear's skin is black under its fur"
+  },
+  {
+   "id": "nutcracker",
+   "img": "6a34d4476a5d4c3f",
+   "band": 2,
+   "names": [
+    "nutcracker",
+    "nutcracker soldier",
+    "nutcracker doll"
+   ],
+   "note": "Tchaikovsky's ballet made the nutcracker a Christmas icon"
+  },
+  {
+   "id": "mailbox",
+   "img": "a3e70ec1bb42570e",
+   "band": 2,
+   "names": [
+    "mailbox",
+    "postbox",
+    "mail box",
+    "letterbox"
+   ],
+   "note": "Some mailboxes are now protected as historic objects"
+  },
+  {
+   "id": "cheetah",
+   "img": "42c534161b2aec9f",
+   "band": 2,
+   "names": [
+    "cheetah"
+   ],
+   "note": "A cheetah can reach 100 km/h in about three seconds"
+  },
+  {
+   "id": "bagel",
+   "img": "ab63a2b13736e92a",
+   "band": 2,
+   "names": [
+    "bagel"
+   ],
+   "note": "Bagels are boiled before they are baked"
+  },
+  {
+   "id": "backpack",
+   "img": "e228c9f009ca2423",
+   "band": 2,
+   "names": [
+    "backpack",
+    "rucksack",
+    "school bag",
+    "bag"
+   ],
+   "note": "The first nylon backpacks appeared in the 1960s"
+  },
+  {
+   "id": "ferriswheel",
+   "img": "b6e48d6a051af6ec",
+   "band": 2,
+   "names": [
+    "ferris wheel",
+    "big wheel",
+    "observation wheel"
+   ],
+   "note": "The first Ferris wheel was built for the 1893 Chicago fair"
+  },
+  {
+   "id": "swan",
+   "img": "801deed750335270",
+   "band": 2,
+   "names": [
+    "swan",
+    "mute swan"
+   ],
+   "note": "Swans mate for life"
+  },
+  {
+   "id": "abacus",
+   "img": "1f39dc4c1136db1d",
+   "band": 3,
+   "names": [
+    "abacus"
+   ],
+   "note": "Skilled users can beat a calculator with an abacus"
+  },
+  {
+   "id": "chameleon",
+   "img": "8c2e6a2eeb9aae81",
+   "band": 3,
+   "names": [
+    "chameleon"
+   ],
+   "note": "A chameleon's tongue can be longer than its body"
+  },
+  {
+   "id": "pizzacutter",
+   "img": "f813d86ebd099f36",
+   "band": 3,
+   "names": [
+    "pizza cutter",
+    "pizza wheel"
+   ],
+   "note": "The rolling blade cuts without dragging the toppings"
+  },
+  {
+   "id": "xylophone",
+   "img": "a619cb35629f806b",
+   "band": 3,
+   "names": [
+    "xylophone"
+   ],
+   "note": "Xylophone comes from Greek for wood sound"
+  },
+  {
+   "id": "clapperboard",
+   "img": "5c62fac27239bb46",
+   "band": 3,
+   "names": [
+    "clapperboard",
+    "clapper",
+    "slate",
+    "film slate"
+   ],
+   "note": "The clap helps sync sound and picture in editing"
+  },
+  {
+   "id": "wombat",
+   "img": "df26ed9076a46c32",
+   "band": 3,
+   "names": [
+    "wombat"
+   ],
+   "note": "Wombats produce cube-shaped droppings"
+  },
+  {
+   "id": "fortunecookie",
+   "img": "49a897b58188a6a7",
+   "band": 3,
+   "names": [
+    "fortune cookie"
+   ],
+   "note": "Fortune cookies probably came from Japan, not China"
+  },
+  {
+   "id": "scythe",
+   "img": "43eb4c97d211a5b9",
+   "band": 4,
+   "names": [
+    "scythe"
+   ],
+   "note": "A scythe lets one person mow a field by hand"
+  },
+  {
+   "id": "longan",
+   "img": "94d06ba3ad477f87",
+   "band": 4,
+   "names": [
+    "longan",
+    "dragon eye"
+   ],
+   "note": "Longan means dragon eye in Chinese"
+  },
+  {
+   "id": "oscilloscope",
+   "img": "a2434c400346d8f7",
+   "band": 4,
+   "names": [
+    "oscilloscope",
+    "scope"
+   ],
+   "note": "It draws electrical signals as moving lines"
+  },
+  {
+   "id": "caracal",
+   "img": "a43cd3085978bb8d",
+   "band": 4,
+   "names": [
+    "caracal",
+    "desert lynx"
+   ],
+   "note": "A caracal can leap 3 metres to catch birds"
+  },
+  {
+   "id": "nutmeg",
+   "img": "bc0bc7e8d2e0ac7b",
+   "band": 4,
+   "names": [
+    "nutmeg",
+    "mace"
+   ],
+   "note": "Nutmeg and mace come from the same fruit"
+  },
+  {
+   "id": "weathervane",
+   "img": "403cdd4259ed03c9",
+   "band": 4,
+   "names": [
+    "weathervane",
+    "weather vane",
+    "wind vane"
+   ],
+   "note": "The rooster points into the wind"
+  },
+  {
+   "id": "anglerfish",
+   "img": "e3a01cc62dc205d7",
+   "band": 4,
+   "names": [
+    "anglerfish",
+    "angler fish",
+    "monkfish"
+   ],
+   "note": "The anglerfish's lure glows with bacteria"
+  },
+  {
+   "id": "santoor",
+   "img": "af8da18a9610eb2f",
+   "band": 5,
+   "names": [
+    "santoor",
+    "santur",
+    "?dulcimer"
+   ],
+   "note": "The santoor is played with light walnut mallets"
+  },
+  {
+   "id": "phenakistiscope",
+   "img": "f79d1410f6ffcc10",
+   "band": 5,
+   "names": [
+    "phenakistiscope",
+    "phenakistoscope"
+   ],
+   "note": "It was viewed in a mirror through its slits"
+  },
+  {
+   "id": "hellbender",
+   "img": "572c23fe34501628",
+   "band": 5,
+   "names": [
+    "hellbender",
+    "snot otter",
+    "giant salamander"
+   ],
+   "note": "Hellbenders breathe through their wrinkly skin"
+  },
+  {
+   "id": "heliograph",
+   "img": "85b01808306bf775",
+   "band": 5,
+   "names": [
+    "heliograph"
+   ],
+   "note": "Armies flashed sunlight messages over 50 km"
+  },
+  {
+   "id": "crwth",
+   "img": "818bcb57a17ef91b",
+   "band": 6,
+   "names": [
+    "crwth",
+    "crowd"
+   ],
+   "note": "The crwth was played in Wales into the 1800s"
+  }
+ ]
+}

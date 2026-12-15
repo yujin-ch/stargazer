@@ -1,0 +1,292 @@
+{
+ "date": "2026-12-18",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "bread",
+   "img": "beffe4b15ee7cfce",
+   "band": 1,
+   "names": [
+    "bread",
+    "loaf",
+    "bread loaf"
+   ],
+   "note": "Bread is one of the oldest made foods"
+  },
+  {
+   "id": "gorilla",
+   "img": "ea4a19a825add8cf",
+   "band": 1,
+   "names": [
+    "gorilla",
+    "silverback",
+    "ape"
+   ],
+   "note": "Gorillas can learn sign language"
+  },
+  {
+   "id": "spider",
+   "img": "d1a8b90833bff0d2",
+   "band": 1,
+   "names": [
+    "spider"
+   ],
+   "note": "Most spiders have eight eyes"
+  },
+  {
+   "id": "wreath",
+   "img": "83479de78055a67a",
+   "band": 2,
+   "names": [
+    "wreath",
+    "christmas wreath"
+   ],
+   "note": "Wreaths come from ancient Roman victory crowns"
+  },
+  {
+   "id": "bat",
+   "img": "e205719b097fc7bc",
+   "band": 2,
+   "names": [
+    "bat",
+    "fruit bat"
+   ],
+   "note": "Bats are the only mammals that can truly fly"
+  },
+  {
+   "id": "burrito",
+   "img": "75403455e229ca4d",
+   "band": 2,
+   "names": [
+    "burrito",
+    "wrap"
+   ],
+   "note": "Burrito means little donkey in Spanish"
+  },
+  {
+   "id": "forklift",
+   "img": "627d29a9ec63eee9",
+   "band": 2,
+   "names": [
+    "forklift",
+    "fork lift",
+    "forklift truck"
+   ],
+   "note": "Forklifts steer with their back wheels"
+  },
+  {
+   "id": "easel",
+   "img": "5ef1876daff5d1dd",
+   "band": 2,
+   "names": [
+    "easel"
+   ],
+   "note": "Easel comes from the Dutch word for donkey"
+  },
+  {
+   "id": "skunk",
+   "img": "2a14fd010620bb6c",
+   "band": 2,
+   "names": [
+    "skunk"
+   ],
+   "note": "A skunk can spray 3 metres"
+  },
+  {
+   "id": "peach",
+   "img": "eb3748c06cc3b5d9",
+   "band": 2,
+   "names": [
+    "peach"
+   ],
+   "note": "Peaches originally came from China"
+  },
+  {
+   "id": "earmuffs",
+   "img": "4959da0480e60528",
+   "band": 3,
+   "names": [
+    "earmuffs",
+    "ear muffs"
+   ],
+   "note": "Earmuffs were invented by a 15-year-old in 1873"
+  },
+  {
+   "id": "orca",
+   "img": "0914dd6861c2fad9",
+   "band": 3,
+   "names": [
+    "orca",
+    "killer whale"
+   ],
+   "note": "Orcas are actually the largest dolphins"
+  },
+  {
+   "id": "tapedispenser",
+   "img": "005de9703e62dbd1",
+   "band": 3,
+   "names": [
+    "tape dispenser",
+    "tape",
+    "sticky tape"
+   ],
+   "note": "Scotch tape was invented in 1930"
+  },
+  {
+   "id": "djembe",
+   "img": "329be8e590ce5673",
+   "band": 3,
+   "names": [
+    "djembe",
+    "drum"
+   ],
+   "note": "The djembe comes from West Africa"
+  },
+  {
+   "id": "chopsticks",
+   "img": "0f7b22b042afd9bd",
+   "band": 3,
+   "names": [
+    "chopsticks"
+   ],
+   "note": "Chopsticks were first used for cooking"
+  },
+  {
+   "id": "boombox",
+   "img": "12c1d5e19f200c0b",
+   "band": 3,
+   "names": [
+    "boombox",
+    "boom box",
+    "ghetto blaster",
+    "radio"
+   ],
+   "note": "Boomboxes were big in 1980s hip hop"
+  },
+  {
+   "id": "tandem",
+   "img": "4c96db99d6f48743",
+   "band": 3,
+   "names": [
+    "tandem",
+    "tandem bicycle",
+    "bicycle built for two"
+   ],
+   "note": "The back rider on a tandem is called the stoker"
+  },
+  {
+   "id": "hoe",
+   "img": "94932c2aa30c4eb7",
+   "band": 4,
+   "names": [
+    "hoe"
+   ],
+   "note": "Hoes are used to weed and loosen soil"
+  },
+  {
+   "id": "oryx",
+   "img": "27918729d94281d5",
+   "band": 4,
+   "names": [
+    "oryx",
+    "gemsbok"
+   ],
+   "note": "The oryx may have inspired unicorn myths"
+  },
+  {
+   "id": "turmeric",
+   "img": "7df2782ddebc5f7e",
+   "band": 4,
+   "names": [
+    "turmeric"
+   ],
+   "note": "Turmeric turns curry yellow"
+  },
+  {
+   "id": "graduatedcylinder",
+   "img": "222b62e534f29aae",
+   "band": 4,
+   "names": [
+    "graduated cylinder",
+    "measuring cylinder"
+   ],
+   "note": "You read it at the bottom of the curved surface"
+  },
+  {
+   "id": "kiwano",
+   "img": "0371b46cdef198a9",
+   "band": 4,
+   "names": [
+    "kiwano",
+    "horned melon"
+   ],
+   "note": "Kiwano is a melon from Africa"
+  },
+  {
+   "id": "harpoon",
+   "img": "b0acb0a45ed30aed",
+   "band": 4,
+   "names": [
+    "harpoon"
+   ],
+   "note": "Harpoons have barbs so they stay put"
+  },
+  {
+   "id": "reflexhammer",
+   "img": "0a9fd4b828e5d347",
+   "band": 4,
+   "names": [
+    "reflex hammer",
+    "tendon hammer"
+   ],
+   "note": "Doctors tap your knee to test reflexes"
+  },
+  {
+   "id": "bouzouki",
+   "img": "843a9b7cbb60ffda",
+   "band": 5,
+   "names": [
+    "bouzouki"
+   ],
+   "note": "The bouzouki is at the heart of Greek rebetiko music"
+  },
+  {
+   "id": "aardwolf",
+   "img": "49bcde65dd80e7b8",
+   "band": 5,
+   "names": [
+    "aardwolf"
+   ],
+   "note": "The aardwolf eats up to 300,000 termites a night"
+  },
+  {
+   "id": "barograph",
+   "img": "738c021e53f485d5",
+   "band": 5,
+   "names": [
+    "barograph"
+   ],
+   "note": "It records air pressure over a week"
+  },
+  {
+   "id": "vandegraaff",
+   "img": "35a8ad7130b261b1",
+   "band": 5,
+   "names": [
+    "van de graaff generator",
+    "van de graaff"
+   ],
+   "note": "It builds static electricity that makes hair stand up"
+  },
+  {
+   "id": "phonautograph",
+   "img": "3dd183754312f1fa",
+   "band": 6,
+   "names": [
+    "phonautograph"
+   ],
+   "note": "It recorded sound in 1857, but could not play it back"
+  }
+ ]
+}

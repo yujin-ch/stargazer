@@ -1,0 +1,297 @@
+{
+ "date": "2026-12-19",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "sheep",
+   "img": "b60db23b285ae644",
+   "band": 1,
+   "names": [
+    "sheep",
+    "lamb"
+   ],
+   "note": "A sheep's fleece keeps growing all its life"
+  },
+  {
+   "id": "orange",
+   "img": "2ab9c0c01b070674",
+   "band": 1,
+   "names": [
+    "orange"
+   ],
+   "note": "Oranges are a cross of pomelo and mandarin"
+  },
+  {
+   "id": "mitten",
+   "img": "efc4f188302c1e7c",
+   "band": 1,
+   "names": [
+    "mittens",
+    "mitten",
+    "gloves"
+   ],
+   "note": "Mittens keep hands warmer than gloves"
+  },
+  {
+   "id": "ornament",
+   "img": "c79fbbca0bb30d0d",
+   "band": 2,
+   "names": [
+    "bauble",
+    "ornament",
+    "christmas ornament"
+   ],
+   "note": "Glass baubles were first blown in Germany"
+  },
+  {
+   "id": "eagle",
+   "img": "2d16278d0bc77c0c",
+   "band": 2,
+   "names": [
+    "eagle",
+    "bald eagle"
+   ],
+   "note": "The bald eagle is the national bird of the USA"
+  },
+  {
+   "id": "crane",
+   "img": "ef2729273b5e791b",
+   "band": 2,
+   "names": [
+    "crane",
+    "tower crane"
+   ],
+   "note": "Tower cranes build themselves taller as the building grows"
+  },
+  {
+   "id": "glue",
+   "img": "44a2b641c9bd9225",
+   "band": 2,
+   "names": [
+    "glue",
+    "glue bottle",
+    "pva"
+   ],
+   "note": "White glue is called PVA"
+  },
+  {
+   "id": "fox",
+   "img": "82204bc66aa2fa95",
+   "band": 2,
+   "names": [
+    "fox",
+    "red fox"
+   ],
+   "note": "Foxes use the Earth's magnetic field to pounce"
+  },
+  {
+   "id": "mango",
+   "img": "24df9636d0a597c7",
+   "band": 2,
+   "names": [
+    "mango"
+   ],
+   "note": "Mango is the national fruit of India"
+  },
+  {
+   "id": "television",
+   "img": "53bf8135adebdb3b",
+   "band": 2,
+   "names": [
+    "television",
+    "tv",
+    "telly"
+   ],
+   "note": "Colour TV broadcasts began in the 1950s"
+  },
+  {
+   "id": "scarf",
+   "img": "8a53a45950a3ada2",
+   "band": 3,
+   "names": [
+    "scarf"
+   ],
+   "note": "Roman soldiers wore scarves called focale"
+  },
+  {
+   "id": "sealion",
+   "img": "9539d9c6508ba954",
+   "band": 3,
+   "names": [
+    "sea lion",
+    "sealion",
+    "?seal"
+   ],
+   "note": "Sea lions can walk on all four flippers"
+  },
+  {
+   "id": "pencilsharpener",
+   "img": "4500c7dffb7dd76e",
+   "band": 3,
+   "names": [
+    "pencil sharpener",
+    "sharpener"
+   ],
+   "note": "Before sharpeners, people used knives"
+  },
+  {
+   "id": "triangle",
+   "img": "b9fd6a77ebb0894f",
+   "band": 3,
+   "names": [
+    "triangle"
+   ],
+   "note": "The triangle is open at one corner so it rings"
+  },
+  {
+   "id": "whisk",
+   "img": "51a9baa93aedd163",
+   "band": 3,
+   "names": [
+    "whisk",
+    "balloon whisk"
+   ],
+   "note": "Whisks add air to cream and eggs"
+  },
+  {
+   "id": "flipphone",
+   "img": "ec4f5055a508aa72",
+   "band": 3,
+   "names": [
+    "flip phone",
+    "phone",
+    "mobile phone",
+    "clamshell phone"
+   ],
+   "note": "Flip phones were the coolest phones of the early 2000s"
+  },
+  {
+   "id": "parachute",
+   "img": "eef9e1b2f296750c",
+   "band": 3,
+   "names": [
+    "parachute"
+   ],
+   "note": "Leonardo da Vinci sketched a parachute in 1485"
+  },
+  {
+   "id": "yoke",
+   "img": "be926fb45036b8a1",
+   "band": 4,
+   "names": [
+    "yoke",
+    "ox yoke"
+   ],
+   "note": "A yoke lets two oxen pull together"
+  },
+  {
+   "id": "springbok",
+   "img": "84f3e5fa3f14b364",
+   "band": 4,
+   "names": [
+    "springbok"
+   ],
+   "note": "Springboks jump straight up in the air, called pronking"
+  },
+  {
+   "id": "cloves",
+   "img": "d1f391053887de21",
+   "band": 4,
+   "names": [
+    "cloves",
+    "clove"
+   ],
+   "note": "Cloves are dried flower buds"
+  },
+  {
+   "id": "pipette",
+   "img": "e7389611e2757689",
+   "band": 4,
+   "names": [
+    "pipette",
+    "dropper"
+   ],
+   "note": "Pipettes move tiny amounts of liquid"
+  },
+  {
+   "id": "chayote",
+   "img": "f8224df3cc834ec9",
+   "band": 4,
+   "names": [
+    "chayote",
+    "choko",
+    "mirliton"
+   ],
+   "note": "The whole chayote plant can be eaten"
+  },
+  {
+   "id": "chronometer",
+   "img": "89e35dc82c0618e9",
+   "band": 4,
+   "names": [
+    "chronometer",
+    "marine chronometer"
+   ],
+   "note": "John Harrison's chronometer solved finding longitude at sea"
+  },
+  {
+   "id": "slowloris",
+   "img": "397fb2d86b8eeb90",
+   "band": 4,
+   "names": [
+    "slow loris",
+    "loris"
+   ],
+   "note": "The slow loris is the only venomous primate"
+  },
+  {
+   "id": "charango",
+   "img": "ced973e3aef606b5",
+   "band": 5,
+   "names": [
+    "charango"
+   ],
+   "note": "Early charangos were made with armadillo shells"
+  },
+  {
+   "id": "mara",
+   "img": "517870350b8bf5ed",
+   "band": 5,
+   "names": [
+    "mara",
+    "patagonian mara",
+    "patagonian hare"
+   ],
+   "note": "Maras pair up for life"
+  },
+  {
+   "id": "fresnellens",
+   "img": "7809f452b6030f7a",
+   "band": 5,
+   "names": [
+    "fresnel lens",
+    "lighthouse lens"
+   ],
+   "note": "Its rings bend light into a beam seen 30 km away"
+  },
+  {
+   "id": "galvanometer",
+   "img": "6a0ac4ac55817856",
+   "band": 5,
+   "names": [
+    "galvanometer"
+   ],
+   "note": "Named after Luigi Galvani"
+  },
+  {
+   "id": "orchestrion",
+   "img": "e131cf429d173afd",
+   "band": 6,
+   "names": [
+    "orchestrion"
+   ],
+   "note": "An orchestrion plays like a whole band by itself"
+  }
+ ]
+}

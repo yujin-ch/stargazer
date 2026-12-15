@@ -5,7 +5,7 @@
  "items": [
   {
    "id": "apple",
-   "img": "2d21b117b9309515",
+   "img": "aa14cdb85ae0cd58",
    "band": 1,
    "names": [
     "apple",
@@ -15,7 +15,7 @@
   },
   {
    "id": "cow",
-   "img": "a9d6af6a19228817",
+   "img": "10a5d8726c7c09e9",
    "band": 1,
    "names": [
     "cow",
@@ -25,8 +25,19 @@
    "note": "A dairy cow can drink a bathtub of water a day"
   },
   {
+   "id": "christmastree",
+   "img": "a69e5570a342a211",
+   "band": 1,
+   "names": [
+    "christmas tree",
+    "xmas tree",
+    "tree"
+   ],
+   "note": "Decorated trees spread from Germany in the 1500s"
+  },
+  {
    "id": "reindeer",
-   "img": "53547c7eb39f2c7c",
+   "img": "1194f4b3e417e05d",
    "band": 2,
    "names": [
     "reindeer",
@@ -37,7 +48,7 @@
   },
   {
    "id": "gingerbreadman",
-   "img": "fe3c9060be09eaa0",
+   "img": "011dec7a8bdb6796",
    "band": 2,
    "names": [
     "gingerbread man",
@@ -48,7 +59,7 @@
   },
   {
    "id": "lighthouse",
-   "img": "91a1d9b4100b22e0",
+   "img": "1f7891cf4d90aa28",
    "band": 2,
    "names": [
     "lighthouse"
@@ -57,7 +68,7 @@
   },
   {
    "id": "panda",
-   "img": "9b5c93287ea5caa0",
+   "img": "d409355268b2d939",
    "band": 2,
    "names": [
     "panda",
@@ -68,7 +79,7 @@
   },
   {
    "id": "firehydrant",
-   "img": "484f571086defd42",
+   "img": "4818df3443ca6a65",
    "band": 2,
    "names": [
     "fire hydrant",
@@ -78,7 +89,7 @@
   },
   {
    "id": "paintbrush",
-   "img": "437d8956e1c580f8",
+   "img": "2b3d935c02602356",
    "band": 2,
    "names": [
     "paintbrush",
@@ -88,8 +99,18 @@
    "note": "Fine brushes are often made of sable hair"
   },
   {
+   "id": "jellyfish",
+   "img": "4f4af95976d8c35a",
+   "band": 2,
+   "names": [
+    "jellyfish",
+    "jelly"
+   ],
+   "note": "Jellyfish have no brain, heart or bones"
+  },
+  {
    "id": "metronome",
-   "img": "1af327f03e37052c",
+   "img": "5358653f7b0f4fc2",
    "band": 3,
    "names": [
     "metronome"
@@ -98,7 +119,7 @@
   },
   {
    "id": "menorah",
-   "img": "e3f9009a03822697",
+   "img": "f4a8d962609f3d7d",
    "band": 3,
    "names": [
     "menorah",
@@ -109,7 +130,7 @@
   },
   {
    "id": "lemur",
-   "img": "5ac372e64cbe2e2c",
+   "img": "1b972bf2c978dc8b",
    "band": 3,
    "names": [
     "lemur",
@@ -119,7 +140,7 @@
   },
   {
    "id": "colander",
-   "img": "6478d3a58379202b",
+   "img": "040153ef053b4735",
    "band": 3,
    "names": [
     "colander",
@@ -130,7 +151,7 @@
   },
   {
    "id": "mandolin",
-   "img": "4d762c2ce116ff42",
+   "img": "ff868475cb6067b8",
    "band": 3,
    "names": [
     "mandolin"
@@ -139,7 +160,7 @@
   },
   {
    "id": "jukebox",
-   "img": "c00f265813950031",
+   "img": "f6adbcc2851515ab",
    "band": 3,
    "names": [
     "jukebox",
@@ -149,7 +170,7 @@
   },
   {
    "id": "beluga",
-   "img": "c94165c1ea9d0efa",
+   "img": "0fffd2df95070304",
    "band": 3,
    "names": [
     "beluga",
@@ -160,7 +181,7 @@
   },
   {
    "id": "bellows",
-   "img": "0913b504be1f495f",
+   "img": "033f823b99bd8ea2",
    "band": 4,
    "names": [
     "bellows"
@@ -169,7 +190,7 @@
   },
   {
    "id": "echidna",
-   "img": "9ffd2107a5a02119",
+   "img": "b1402b1f64306329",
    "band": 4,
    "names": [
     "echidna",
@@ -179,7 +200,7 @@
   },
   {
    "id": "vanilla",
-   "img": "bc7192f542654aad",
+   "img": "675a477812b35d6d",
    "band": 4,
    "names": [
     "vanilla",
@@ -190,7 +211,7 @@
   },
   {
    "id": "anemometer",
-   "img": "a8045680c922adad",
+   "img": "576f174362e33a3b",
    "band": 4,
    "names": [
     "anemometer",
@@ -200,7 +221,7 @@
   },
   {
    "id": "lotusroot",
-   "img": "529236004d6146c1",
+   "img": "cbefad76931dd526",
    "band": 4,
    "names": [
     "lotus root",
@@ -210,7 +231,7 @@
   },
   {
    "id": "kinkajou",
-   "img": "469d6f5cbd07bc88",
+   "img": "cdb07d1a7274fab5",
    "band": 4,
    "names": [
     "kinkajou",
@@ -220,7 +241,7 @@
   },
   {
    "id": "micrometer",
-   "img": "eebe6f3a17e3f4a4",
+   "img": "c4512fa41bc0d8c9",
    "band": 4,
    "names": [
     "micrometer",
@@ -230,7 +251,7 @@
   },
   {
    "id": "sitar",
-   "img": "01e9ca2883e22352",
+   "img": "4a144a0b6ce7713a",
    "band": 5,
    "names": [
     "sitar"
@@ -239,7 +260,7 @@
   },
   {
    "id": "thaumatrope",
-   "img": "07a0069b6575b131",
+   "img": "171eb053cd6ad21b",
    "band": 5,
    "names": [
     "thaumatrope"
@@ -248,7 +269,7 @@
   },
   {
    "id": "takin",
-   "img": "6436573c6307cdef",
+   "img": "200e479882200dc0",
    "band": 5,
    "names": [
     "takin",
@@ -257,8 +278,18 @@
    "note": "The takin is the national animal of Bhutan"
   },
   {
+   "id": "galileothermometer",
+   "img": "22a7927c67579b98",
+   "band": 5,
+   "names": [
+    "galileo thermometer",
+    "thermometer"
+   ],
+   "note": "The bulbs rise and sink as the liquid's density changes"
+  },
+  {
    "id": "aeolipile",
-   "img": "517cb21d38c676ce",
+   "img": "50599503f2f38939",
    "band": 6,
    "names": [
     "aeolipile",
