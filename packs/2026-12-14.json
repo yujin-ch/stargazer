@@ -1,0 +1,271 @@
+{
+ "date": "2026-12-14",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "apple",
+   "img": "2d21b117b9309515",
+   "band": 1,
+   "names": [
+    "apple",
+    "red apple"
+   ],
+   "note": "There are more than 7,500 kinds of apple"
+  },
+  {
+   "id": "cow",
+   "img": "a9d6af6a19228817",
+   "band": 1,
+   "names": [
+    "cow",
+    "dairy cow",
+    "holstein"
+   ],
+   "note": "A dairy cow can drink a bathtub of water a day"
+  },
+  {
+   "id": "reindeer",
+   "img": "53547c7eb39f2c7c",
+   "band": 2,
+   "names": [
+    "reindeer",
+    "caribou",
+    "?deer"
+   ],
+   "note": "Both male and female reindeer grow antlers"
+  },
+  {
+   "id": "gingerbreadman",
+   "img": "fe3c9060be09eaa0",
+   "band": 2,
+   "names": [
+    "gingerbread man",
+    "gingerbread",
+    "gingerbread cookie"
+   ],
+   "note": "Queen Elizabeth I had gingerbread made to look like her guests"
+  },
+  {
+   "id": "lighthouse",
+   "img": "91a1d9b4100b22e0",
+   "band": 2,
+   "names": [
+    "lighthouse"
+   ],
+   "note": "The Pharos of Alexandria was one of the seven wonders"
+  },
+  {
+   "id": "panda",
+   "img": "9b5c93287ea5caa0",
+   "band": 2,
+   "names": [
+    "panda",
+    "giant panda",
+    "panda bear"
+   ],
+   "note": "A panda eats bamboo for up to 14 hours a day"
+  },
+  {
+   "id": "firehydrant",
+   "img": "484f571086defd42",
+   "band": 2,
+   "names": [
+    "fire hydrant",
+    "hydrant"
+   ],
+   "note": "Early hydrants were wooden pipes plugged in the street"
+  },
+  {
+   "id": "paintbrush",
+   "img": "437d8956e1c580f8",
+   "band": 2,
+   "names": [
+    "paintbrush",
+    "paint brush",
+    "brush"
+   ],
+   "note": "Fine brushes are often made of sable hair"
+  },
+  {
+   "id": "metronome",
+   "img": "1af327f03e37052c",
+   "band": 3,
+   "names": [
+    "metronome"
+   ],
+   "note": "Beethoven was one of the first composers to mark metronome speeds"
+  },
+  {
+   "id": "menorah",
+   "img": "e3f9009a03822697",
+   "band": 3,
+   "names": [
+    "menorah",
+    "hanukkiah",
+    "hanukkah menorah"
+   ],
+   "note": "A Hanukkah menorah holds nine candles, one for each night plus a helper"
+  },
+  {
+   "id": "lemur",
+   "img": "5ac372e64cbe2e2c",
+   "band": 3,
+   "names": [
+    "lemur",
+    "ring-tailed lemur"
+   ],
+   "note": "Lemurs live in the wild only on Madagascar"
+  },
+  {
+   "id": "colander",
+   "img": "6478d3a58379202b",
+   "band": 3,
+   "names": [
+    "colander",
+    "strainer",
+    "sieve"
+   ],
+   "note": "Colanders are used to drain pasta and wash vegetables"
+  },
+  {
+   "id": "mandolin",
+   "img": "4d762c2ce116ff42",
+   "band": 3,
+   "names": [
+    "mandolin"
+   ],
+   "note": "A mandolin is tuned like a violin"
+  },
+  {
+   "id": "jukebox",
+   "img": "c00f265813950031",
+   "band": 3,
+   "names": [
+    "jukebox",
+    "juke box"
+   ],
+   "note": "A coin bought one song on early jukeboxes"
+  },
+  {
+   "id": "beluga",
+   "img": "c94165c1ea9d0efa",
+   "band": 3,
+   "names": [
+    "beluga",
+    "beluga whale",
+    "white whale"
+   ],
+   "note": "Belugas are called sea canaries for their chirps"
+  },
+  {
+   "id": "bellows",
+   "img": "0913b504be1f495f",
+   "band": 4,
+   "names": [
+    "bellows"
+   ],
+   "note": "Squeezing bellows blows air to make a fire burn hotter"
+  },
+  {
+   "id": "echidna",
+   "img": "9ffd2107a5a02119",
+   "band": 4,
+   "names": [
+    "echidna",
+    "spiny anteater"
+   ],
+   "note": "The echidna is one of only two mammals that lay eggs"
+  },
+  {
+   "id": "vanilla",
+   "img": "bc7192f542654aad",
+   "band": 4,
+   "names": [
+    "vanilla",
+    "vanilla pod",
+    "vanilla bean"
+   ],
+   "note": "Vanilla comes from an orchid"
+  },
+  {
+   "id": "anemometer",
+   "img": "a8045680c922adad",
+   "band": 4,
+   "names": [
+    "anemometer",
+    "wind gauge"
+   ],
+   "note": "The faster the cups spin, the stronger the wind"
+  },
+  {
+   "id": "lotusroot",
+   "img": "529236004d6146c1",
+   "band": 4,
+   "names": [
+    "lotus root",
+    "renkon"
+   ],
+   "note": "Air channels let lotus roots breathe under the mud"
+  },
+  {
+   "id": "kinkajou",
+   "img": "469d6f5cbd07bc88",
+   "band": 4,
+   "names": [
+    "kinkajou",
+    "honey bear"
+   ],
+   "note": "The kinkajou can turn its feet backwards to climb down headfirst"
+  },
+  {
+   "id": "micrometer",
+   "img": "eebe6f3a17e3f4a4",
+   "band": 4,
+   "names": [
+    "micrometer",
+    "micrometer screw gauge"
+   ],
+   "note": "A micrometer can measure to a thousandth of a millimetre"
+  },
+  {
+   "id": "sitar",
+   "img": "01e9ca2883e22352",
+   "band": 5,
+   "names": [
+    "sitar"
+   ],
+   "note": "Ravi Shankar made the sitar famous in the West"
+  },
+  {
+   "id": "thaumatrope",
+   "img": "07a0069b6575b131",
+   "band": 5,
+   "names": [
+    "thaumatrope"
+   ],
+   "note": "Spinning it makes the bird appear inside the cage"
+  },
+  {
+   "id": "takin",
+   "img": "6436573c6307cdef",
+   "band": 5,
+   "names": [
+    "takin",
+    "golden takin"
+   ],
+   "note": "The takin is the national animal of Bhutan"
+  },
+  {
+   "id": "aeolipile",
+   "img": "517cb21d38c676ce",
+   "band": 6,
+   "names": [
+    "aeolipile",
+    "hero's engine",
+    "heron's engine"
+   ],
+   "note": "Hero of Alexandria described this steam turbine 2,000 years ago"
+  }
+ ]
+}
