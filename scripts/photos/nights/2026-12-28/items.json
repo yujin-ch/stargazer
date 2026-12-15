@@ -1,0 +1,209 @@
+{
+ "date": "2026-12-28",
+ "items": [
+  {
+   "id": "deer",
+   "band": 1,
+   "desc": "white-tailed deer standing with antlers",
+   "names": "deer, stag, buck",
+   "note": "Deer grow new antlers every year"
+  },
+  {
+   "id": "cottage",
+   "band": 1,
+   "desc": "small white cottage with a red roof and a chimney",
+   "names": "house, cottage, home",
+   "note": "Thatched roofs can last 50 years"
+  },
+  {
+   "id": "comb",
+   "band": 1,
+   "desc": "black plastic hair comb",
+   "names": "comb",
+   "note": "Combs are one of the oldest tools"
+  },
+  {
+   "id": "gecko",
+   "band": 2,
+   "desc": "leopard gecko, yellow with black spots",
+   "names": "gecko, leopard gecko, lizard",
+   "note": "Geckos can lick their own eyes"
+  },
+  {
+   "id": "scorpion",
+   "band": 2,
+   "desc": "black scorpion with a curled tail",
+   "names": "scorpion",
+   "note": "Scorpions glow under UV light"
+  },
+  {
+   "id": "raspberry",
+   "band": 2,
+   "desc": "pile of red raspberries",
+   "names": "raspberries, raspberry",
+   "note": "A raspberry is made of about 100 little fruits"
+  },
+  {
+   "id": "electricfan",
+   "band": 2,
+   "desc": "white electric fan",
+   "names": "fan, electric fan, desk fan",
+   "note": "The electric fan was invented in 1882"
+  },
+  {
+   "id": "sleepingbag",
+   "band": 2,
+   "desc": "blue sleeping bag partly rolled",
+   "names": "sleeping bag",
+   "note": "Sleeping bags are rated by temperature"
+  },
+  {
+   "id": "shovel",
+   "band": 2,
+   "desc": "garden shovel",
+   "names": "shovel, spade",
+   "note": "Shovels are for scooping, spades for digging"
+  },
+  {
+   "id": "toast",
+   "band": 2,
+   "desc": "two slices of toast with butter",
+   "names": "toast, bread",
+   "note": "The pop-up toaster came in 1926"
+  },
+  {
+   "id": "ferret",
+   "band": 3,
+   "desc": "white ferret",
+   "names": "ferret",
+   "note": "Ferrets do a hopping war dance"
+  },
+  {
+   "id": "eclair",
+   "band": 3,
+   "desc": "chocolate eclair",
+   "names": "eclair, éclair",
+   "note": "Éclair means lightning in French"
+  },
+  {
+   "id": "shield",
+   "band": 3,
+   "desc": "round wooden shield with a metal boss",
+   "names": "shield",
+   "note": "Shields were made of wood and leather"
+  },
+  {
+   "id": "flugelhorn",
+   "band": 3,
+   "desc": "brass flugelhorn",
+   "names": "flugelhorn, flugel horn, ?trumpet",
+   "note": "The flugelhorn has a mellow sound"
+  },
+  {
+   "id": "turnip",
+   "band": 3,
+   "desc": "purple and white turnip with leaves",
+   "names": "turnip, turnips",
+   "note": "Jack-o'-lanterns were first carved from turnips"
+  },
+  {
+   "id": "payphone",
+   "band": 3,
+   "desc": "silver payphone with a handset and coin slot",
+   "names": "payphone, pay phone, public phone",
+   "note": "The first payphone was in 1889"
+  },
+  {
+   "id": "condor",
+   "band": 3,
+   "desc": "Andean condor with huge spread wings",
+   "names": "condor, andean condor",
+   "note": "Condors have the biggest wings of any land bird"
+  },
+  {
+   "id": "tamandua",
+   "band": 4,
+   "desc": "tamandua, an anteater with a tan and black vest pattern",
+   "names": "tamandua, lesser anteater, ?anteater",
+   "note": "Tamanduas climb trees with a grasping tail"
+  },
+  {
+   "id": "conch",
+   "band": 4,
+   "desc": "pink queen conch shell",
+   "names": "conch, conch shell",
+   "note": "You can blow a conch like a trumpet"
+  },
+  {
+   "id": "forceps",
+   "band": 4,
+   "desc": "stainless steel surgical forceps",
+   "names": "forceps",
+   "note": "Forceps grip like tweezers"
+  },
+  {
+   "id": "cassava",
+   "band": 4,
+   "desc": "cassava roots, long and brown, one cut showing white flesh",
+   "names": "cassava, manioc, yuca",
+   "note": "Tapioca comes from cassava"
+  },
+  {
+   "id": "hamerkop",
+   "band": 4,
+   "desc": "hamerkop, a brown wading bird with a hammer-shaped head",
+   "names": "hamerkop, hammerkop, hammerhead stork",
+   "note": "Its nests can be 2 m wide"
+  },
+  {
+   "id": "embroideryhoop",
+   "band": 4,
+   "desc": "wooden embroidery hoop with floral stitching",
+   "names": "embroidery hoop, embroidery",
+   "note": "The hoop keeps the fabric tight"
+  },
+  {
+   "id": "cloudberry",
+   "band": 4,
+   "desc": "cloudberries, orange raspberry-like berries",
+   "names": "cloudberry, cloudberries, bakeapple",
+   "note": "Cloudberries grow in the Arctic"
+  },
+  {
+   "id": "darbuka",
+   "band": 5,
+   "desc": "darbuka, a goblet-shaped Middle Eastern drum with a metal body",
+   "names": "darbuka, doumbek, goblet drum",
+   "note": "It's played with the fingers"
+  },
+  {
+   "id": "gundi",
+   "band": 5,
+   "desc": "gundi, a round fluffy rodent on rocks",
+   "names": "gundi, comb rat",
+   "note": "Gundis comb their fur with their feet"
+  },
+  {
+   "id": "comptometer",
+   "band": 5,
+   "desc": "comptometer, a key-driven mechanical calculator with columns of keys",
+   "names": "comptometer",
+   "note": "Its operators did sums at high speed"
+  },
+  {
+   "id": "jacquardloom",
+   "band": 5,
+   "desc": "Jacquard loom with punch cards on top",
+   "names": "jacquard loom, loom",
+   "note": "Its punch cards inspired early computers"
+  },
+  {
+   "id": "sunshinerecorder",
+   "band": 6,
+   "desc": "Campbell-Stokes sunshine recorder, a glass ball on a stand above a curved card",
+   "names": "sunshine recorder, campbell-stokes recorder",
+   "note": "The ball focuses sunlight to burn a line on the card",
+   "bg": "grey"
+  }
+ ]
+}

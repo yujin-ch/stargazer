@@ -1,0 +1,210 @@
+{
+ "date": "2026-12-22",
+ "items": [
+  {
+   "id": "chicken",
+   "band": 1,
+   "desc": "brown hen standing side view",
+   "names": "chicken, hen",
+   "note": "Chickens are the closest living relatives of T. rex"
+  },
+  {
+   "id": "sandwich",
+   "band": 1,
+   "desc": "sandwich with lettuce, tomato and cheese cut diagonally",
+   "names": "sandwich",
+   "note": "Named after the Earl of Sandwich"
+  },
+  {
+   "id": "crown",
+   "band": 1,
+   "desc": "gold royal crown with red jewels",
+   "names": "crown",
+   "note": "The British crown jewels are kept in the Tower of London"
+  },
+  {
+   "id": "chimpanzee",
+   "band": 2,
+   "desc": "chimpanzee sitting",
+   "names": "chimpanzee, chimp, ape, ?monkey",
+   "note": "Chimps use sticks to fish for termites"
+  },
+  {
+   "id": "spaghetti",
+   "band": 2,
+   "desc": "plate of spaghetti with tomato sauce and meatballs",
+   "names": "spaghetti, pasta, spaghetti and meatballs",
+   "note": "Spaghetti means little strings"
+  },
+  {
+   "id": "mop",
+   "band": 2,
+   "desc": "string mop in a yellow bucket",
+   "names": "mop, mop and bucket",
+   "note": "The mop was patented in 1893 by Thomas Stewart"
+  },
+  {
+   "id": "yacht",
+   "band": 2,
+   "desc": "white motor yacht side view",
+   "names": "yacht, boat",
+   "note": "Yacht comes from a Dutch word for hunt"
+  },
+  {
+   "id": "woodpecker",
+   "band": 2,
+   "desc": "red-headed woodpecker on a tree trunk",
+   "names": "woodpecker",
+   "note": "Woodpeckers can peck 20 times a second"
+  },
+  {
+   "id": "dominoes",
+   "band": 2,
+   "desc": "row of black dominoes with white dots",
+   "names": "dominoes, domino",
+   "note": "A standard set has 28 tiles"
+  },
+  {
+   "id": "honeyjar",
+   "band": 2,
+   "desc": "jar of golden honey with a wooden honey dipper",
+   "names": "honey, honey jar, honey pot",
+   "note": "Honey never spoils"
+  },
+  {
+   "id": "yak",
+   "band": 3,
+   "desc": "shaggy black yak with horns",
+   "names": "yak",
+   "note": "Yaks can live above 5,000 metres"
+  },
+  {
+   "id": "waxseal",
+   "band": 3,
+   "desc": "brass wax seal stamp beside a red wax seal on a letter",
+   "names": "wax seal, seal, sealing wax, seal stamp",
+   "note": "Kings used wax seals to sign documents"
+  },
+  {
+   "id": "paella",
+   "band": 3,
+   "desc": "wide pan of paella with yellow rice, prawns and mussels",
+   "names": "paella",
+   "note": "Paella is named after the pan"
+  },
+  {
+   "id": "panflute",
+   "band": 3,
+   "desc": "bamboo pan flute with pipes of different lengths",
+   "names": "pan flute, panpipes, pan pipes",
+   "note": "Named after the Greek god Pan"
+  },
+  {
+   "id": "flippers",
+   "band": 3,
+   "desc": "pair of blue swim fins",
+   "names": "flippers, swim fins, fins",
+   "note": "Benjamin Franklin made swim fins as a boy"
+  },
+  {
+   "id": "icecreamscoop",
+   "band": 3,
+   "desc": "ice cream scoop with a ball of vanilla ice cream",
+   "names": "ice cream scoop, scoop",
+   "note": "The scoop was patented in 1897 by Alfred Cralle"
+  },
+  {
+   "id": "cockatoo",
+   "band": 3,
+   "desc": "white sulphur-crested cockatoo",
+   "names": "cockatoo",
+   "note": "Cockatoos can live over 70 years"
+  },
+  {
+   "id": "cloudedleopard",
+   "band": 4,
+   "desc": "clouded leopard on a branch, cloud-shaped markings",
+   "names": "clouded leopard",
+   "note": "It has the longest canine teeth of any cat for its size"
+  },
+  {
+   "id": "siphoncoffee",
+   "band": 4,
+   "desc": "glass siphon coffee maker, two stacked glass bulbs on a stand",
+   "names": "siphon coffee maker, vacuum coffee maker, syphon",
+   "note": "It brews coffee by vapour pressure",
+   "bg": "grey"
+  },
+  {
+   "id": "coffeecherry",
+   "band": 4,
+   "desc": "branch of red coffee cherries with green leaves",
+   "names": "coffee cherries, coffee cherry, coffee berries, coffee",
+   "note": "Each coffee cherry holds two beans"
+  },
+  {
+   "id": "raingauge",
+   "band": 4,
+   "desc": "clear plastic rain gauge with measuring marks",
+   "names": "rain gauge, rain meter",
+   "note": "Rain is measured in millimetres",
+   "bg": "grey"
+  },
+  {
+   "id": "kookaburra",
+   "band": 4,
+   "desc": "laughing kookaburra perched",
+   "names": "kookaburra, laughing kookaburra",
+   "note": "Its call sounds like loud laughter"
+  },
+  {
+   "id": "froe",
+   "band": 4,
+   "desc": "froe, an L-shaped splitting blade with a wooden mallet",
+   "names": "froe, frow",
+   "note": "Used to split wood into shingles"
+  },
+  {
+   "id": "rhubarb",
+   "band": 4,
+   "desc": "stalks of red rhubarb with big leaves",
+   "names": "rhubarb",
+   "note": "Rhubarb leaves are poisonous"
+  },
+  {
+   "id": "sackbut",
+   "band": 5,
+   "desc": "sackbut, an early brass trombone with a narrow bell",
+   "names": "sackbut",
+   "note": "Sackbut comes from French for push-pull"
+  },
+  {
+   "id": "vampiresquid",
+   "band": 5,
+   "desc": "vampire squid, a dark red squid with webbed arms",
+   "names": "vampire squid",
+   "note": "It's neither a squid nor an octopus"
+  },
+  {
+   "id": "noria",
+   "band": 5,
+   "desc": "noria, a big wooden water wheel with pots around its rim",
+   "names": "noria",
+   "note": "The norias of Hama in Syria are centuries old"
+  },
+  {
+   "id": "tinderbox",
+   "band": 5,
+   "desc": "tinderbox, a tin box with flint, steel striker and tinder",
+   "names": "tinderbox, tinder box, flint and steel",
+   "note": "Before matches, fire was struck with flint and steel"
+  },
+  {
+   "id": "antikythera",
+   "band": 6,
+   "desc": "Antikythera mechanism, a corroded bronze fragment with gears",
+   "names": "antikythera mechanism, antikythera",
+   "note": "It's an ancient Greek analog computer from around 100 BC"
+  }
+ ]
+}

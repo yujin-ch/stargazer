@@ -1,0 +1,209 @@
+{
+ "date": "2026-12-29",
+ "items": [
+  {
+   "id": "goat",
+   "band": 1,
+   "desc": "white goat with horns",
+   "names": "goat",
+   "note": "Goats have rectangular pupils"
+  },
+  {
+   "id": "rowboat",
+   "band": 1,
+   "desc": "wooden rowboat with two oars",
+   "names": "rowboat, boat, row boat",
+   "note": "Rowing is one of the oldest sports"
+  },
+  {
+   "id": "tshirt",
+   "band": 1,
+   "desc": "plain blue t-shirt",
+   "names": "t-shirt, tshirt, shirt, tee",
+   "note": "T-shirts were underwear until the 1950s"
+  },
+  {
+   "id": "stork",
+   "band": 2,
+   "desc": "white stork on one leg",
+   "names": "stork, white stork",
+   "note": "Storks are said to bring babies"
+  },
+  {
+   "id": "walnut",
+   "band": 2,
+   "desc": "walnuts, one cracked open",
+   "names": "walnuts, walnut",
+   "note": "Walnuts look like tiny brains"
+  },
+  {
+   "id": "radio",
+   "band": 2,
+   "desc": "vintage wooden radio with a dial",
+   "names": "radio",
+   "note": "The first radio broadcast was in 1906"
+  },
+  {
+   "id": "flowerpot",
+   "band": 2,
+   "desc": "terracotta flowerpot with a daisy plant",
+   "names": "flowerpot, plant pot, pot",
+   "note": "Terracotta means baked earth"
+  },
+  {
+   "id": "dragonfly",
+   "band": 2,
+   "desc": "blue dragonfly",
+   "names": "dragonfly",
+   "note": "Dragonflies are older than dinosaurs"
+  },
+  {
+   "id": "tulip",
+   "band": 2,
+   "desc": "red tulip",
+   "names": "tulip",
+   "note": "Tulips once cost more than houses in the Netherlands"
+  },
+  {
+   "id": "whistle",
+   "band": 2,
+   "desc": "silver referee whistle",
+   "names": "whistle",
+   "note": "Referees first used whistles in 1878"
+  },
+  {
+   "id": "chinchilla",
+   "band": 3,
+   "desc": "grey chinchilla",
+   "names": "chinchilla",
+   "note": "Chinchillas have the softest fur of land animals"
+  },
+  {
+   "id": "baklava",
+   "band": 3,
+   "desc": "tray of baklava with pistachios",
+   "names": "baklava",
+   "note": "Baklava has many layers of filo pastry"
+  },
+  {
+   "id": "hacksaw",
+   "band": 3,
+   "desc": "hacksaw with a blue frame",
+   "names": "hacksaw, saw",
+   "note": "Hacksaws cut metal"
+  },
+  {
+   "id": "timpani",
+   "band": 3,
+   "desc": "copper timpani kettle drum",
+   "names": "timpani, kettle drum, kettledrum",
+   "note": "Timpani can be tuned with a pedal"
+  },
+  {
+   "id": "daikon",
+   "band": 3,
+   "desc": "long white daikon radish",
+   "names": "daikon, radish, mooli",
+   "note": "Daikon means big root in Japanese"
+  },
+  {
+   "id": "crtmonitor",
+   "band": 3,
+   "desc": "beige 1990s CRT computer monitor",
+   "names": "monitor, computer monitor, crt, crt monitor",
+   "note": "CRT monitors were very heavy"
+  },
+  {
+   "id": "falcon",
+   "band": 3,
+   "desc": "peregrine falcon perched",
+   "names": "falcon, peregrine falcon",
+   "note": "Peregrines dive at over 300 km/h"
+  },
+  {
+   "id": "pika",
+   "band": 4,
+   "desc": "pika, a small round-eared rodent-like animal on rocks",
+   "names": "pika",
+   "note": "Pikas make haypiles for winter"
+  },
+  {
+   "id": "seaanemone",
+   "band": 4,
+   "desc": "pink sea anemone with waving tentacles",
+   "names": "sea anemone, anemone",
+   "note": "Anemones are related to jellyfish"
+  },
+  {
+   "id": "glasssyringe",
+   "band": 4,
+   "desc": "antique glass syringe with metal finger rings",
+   "names": "syringe, glass syringe",
+   "note": "The hypodermic syringe dates to 1853",
+   "bg": "grey"
+  },
+  {
+   "id": "sunchoke",
+   "band": 4,
+   "desc": "knobbly sunchokes",
+   "names": "sunchoke, jerusalem artichoke",
+   "note": "They're not artichokes, and not from Jerusalem"
+  },
+  {
+   "id": "guineafowl",
+   "band": 4,
+   "desc": "helmeted guineafowl with spotted feathers",
+   "names": "guineafowl, guinea fowl, guinea hen",
+   "note": "Guineafowl eat ticks"
+  },
+  {
+   "id": "cobblerslast",
+   "band": 4,
+   "desc": "wooden cobbler's last shaped like a foot",
+   "names": "cobbler's last, shoe last, last",
+   "note": "Shoes are built around a last"
+  },
+  {
+   "id": "lingonberry",
+   "band": 4,
+   "desc": "lingonberries, small red berries with leaves",
+   "names": "lingonberry, lingonberries, cowberry",
+   "note": "Lingonberry jam goes with Swedish meatballs"
+  },
+  {
+   "id": "udu",
+   "band": 5,
+   "desc": "udu, a clay pot drum with a hole in the side",
+   "names": "udu, pot drum",
+   "note": "Udu means vessel in Igbo"
+  },
+  {
+   "id": "quoll",
+   "band": 5,
+   "desc": "spotted quoll, a brown cat-sized marsupial with white spots",
+   "names": "quoll, native cat",
+   "note": "Quolls are marsupial predators"
+  },
+  {
+   "id": "deadeye",
+   "band": 5,
+   "desc": "wooden deadeye, a round block with three holes and rope",
+   "names": "deadeye",
+   "note": "Deadeyes tightened the ropes holding up a ship's mast"
+  },
+  {
+   "id": "ironlung",
+   "band": 5,
+   "desc": "iron lung, a big metal tank respirator with a head opening and portholes",
+   "names": "iron lung, tank respirator",
+   "note": "It helped polio patients breathe"
+  },
+  {
+   "id": "spurtle",
+   "band": 6,
+   "desc": "spurtle, a Scottish wooden stick for stirring porridge",
+   "names": "spurtle, porridge stick",
+   "note": "The World Porridge Championship gives a Golden Spurtle"
+  }
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "date": "2026-12-25",
+ "items": [
+  {
+   "id": "monkey",
+   "band": 1,
+   "desc": "brown monkey sitting holding a banana",
+   "names": "monkey",
+   "note": "Some monkeys use their tails as a fifth hand"
+  },
+  {
+   "id": "plum",
+   "band": 1,
+   "desc": "purple plum with a leaf",
+   "names": "plum",
+   "note": "Prunes are dried plums"
+  },
+  {
+   "id": "table",
+   "band": 1,
+   "desc": "wooden kitchen table with four legs",
+   "names": "table",
+   "note": "The oldest known table is from ancient Egypt"
+  },
+  {
+   "id": "christmaspudding",
+   "band": 2,
+   "desc": "Christmas pudding with holly on top",
+   "names": "christmas pudding, plum pudding, pudding",
+   "note": "Every family member stirs it for luck"
+  },
+  {
+   "id": "angel",
+   "band": 2,
+   "desc": "white angel figurine with wings and a halo",
+   "names": "angel",
+   "note": "Angel comes from the Greek for messenger"
+  },
+  {
+   "id": "holly",
+   "band": 2,
+   "desc": "sprig of holly with spiky leaves and red berries",
+   "names": "holly",
+   "note": "Holly was used in winter festivals before Christmas",
+   "bg": "grey"
+  },
+  {
+   "id": "hyena",
+   "band": 2,
+   "desc": "spotted hyena",
+   "names": "hyena, spotted hyena",
+   "note": "Hyenas are closer to cats than dogs"
+  },
+  {
+   "id": "drone",
+   "band": 2,
+   "desc": "white quadcopter drone",
+   "names": "drone, quadcopter",
+   "note": "Drones can deliver packages"
+  },
+  {
+   "id": "milkshake",
+   "band": 2,
+   "desc": "tall strawberry milkshake with whipped cream and a straw",
+   "names": "milkshake, shake",
+   "note": "Early milkshakes had whisky in them"
+  },
+  {
+   "id": "chesspiece",
+   "band": 2,
+   "desc": "black chess knight piece",
+   "names": "chess knight, knight, chess piece, chess",
+   "note": "The knight is the only piece that can jump"
+  },
+  {
+   "id": "yulelog",
+   "band": 3,
+   "desc": "bûche de Noël, a chocolate log cake with icing bark",
+   "names": "yule log, buche de noel, christmas log, log cake",
+   "note": "The cake copies the yule log burnt at Christmas"
+  },
+  {
+   "id": "stollen",
+   "band": 3,
+   "desc": "German stollen loaf dusted with powdered sugar, one slice cut",
+   "names": "stollen, christstollen",
+   "note": "Stollen is shaped like the baby Jesus in swaddling"
+  },
+  {
+   "id": "lyre",
+   "band": 3,
+   "desc": "golden Greek lyre with strings",
+   "names": "lyre, harp",
+   "note": "The lyre was played in ancient Greece"
+  },
+  {
+   "id": "tarantula",
+   "band": 3,
+   "desc": "hairy brown tarantula",
+   "names": "tarantula, spider",
+   "note": "Some tarantulas live 30 years"
+  },
+  {
+   "id": "eggcup",
+   "band": 3,
+   "desc": "white egg cup with a soft boiled egg",
+   "names": "egg cup, eggcup",
+   "note": "Egg cups were found in Pompeii"
+  },
+  {
+   "id": "vikinghelmet",
+   "band": 3,
+   "desc": "iron Viking helmet with no horns, rounded with a nose guard",
+   "names": "viking helmet, helmet, norse helmet",
+   "note": "Real Viking helmets had no horns"
+  },
+  {
+   "id": "musicbox",
+   "band": 3,
+   "desc": "open wooden music box with a ballerina figure",
+   "names": "music box, jewellery box",
+   "note": "Music boxes were invented in Switzerland in 1796"
+  },
+  {
+   "id": "civet",
+   "band": 4,
+   "desc": "African civet with black and white bands",
+   "names": "civet, african civet",
+   "note": "Civets are not cats"
+  },
+  {
+   "id": "mezzaluna",
+   "band": 4,
+   "desc": "mezzaluna, a curved double-handled chopping blade",
+   "names": "mezzaluna, herb chopper",
+   "note": "Mezzaluna means half moon in Italian"
+  },
+  {
+   "id": "pistachio",
+   "band": 4,
+   "desc": "pile of pistachios in their cracked shells",
+   "names": "pistachios, pistachio",
+   "note": "Pistachios are related to cashews and mangoes"
+  },
+  {
+   "id": "celestialglobe",
+   "band": 4,
+   "desc": "antique celestial globe with star constellations on a stand",
+   "names": "celestial globe, star globe",
+   "note": "It shows the stars as if from outside the sky"
+  },
+  {
+   "id": "birdofparadise",
+   "band": 4,
+   "desc": "bird of paradise with long ornamental plumes",
+   "names": "bird of paradise",
+   "note": "Males dance to show off their feathers"
+  },
+  {
+   "id": "crochet",
+   "band": 4,
+   "desc": "crochet hook and a ball of yarn with crocheted squares",
+   "names": "crochet, crochet hook",
+   "note": "Crochet comes from the French for hook"
+  },
+  {
+   "id": "sapodilla",
+   "band": 4,
+   "desc": "sapodilla, brown round fruit cut showing brown flesh and black seeds",
+   "names": "sapodilla, chikoo, sapote",
+   "note": "Chewing gum was first made from sapodilla tree sap"
+  },
+  {
+   "id": "guzheng",
+   "band": 5,
+   "desc": "guzheng, a long Chinese zither with movable bridges",
+   "names": "guzheng, zheng, chinese zither",
+   "note": "The guzheng has been played for over 2,500 years"
+  },
+  {
+   "id": "pinkfairy",
+   "band": 5,
+   "desc": "pink fairy armadillo, a tiny pink-shelled armadillo",
+   "names": "pink fairy armadillo, armadillo",
+   "note": "It's the smallest armadillo, about 10 cm long"
+  },
+  {
+   "id": "eartrumpet",
+   "band": 5,
+   "desc": "brass ear trumpet, a cone-shaped hearing aid",
+   "names": "ear trumpet",
+   "note": "Beethoven used ear trumpets"
+  },
+  {
+   "id": "treadwheel",
+   "band": 5,
+   "desc": "treadwheel crane, a big wooden wheel with a hook",
+   "names": "treadwheel crane, treadmill crane",
+   "note": "Medieval cathedrals were built with treadwheel cranes"
+  },
+  {
+   "id": "magdeburg",
+   "band": 6,
+   "desc": "Magdeburg hemispheres, two copper half-spheres with handles joined together",
+   "names": "magdeburg hemispheres",
+   "note": "In 1654 teams of horses couldn't pull them apart"
+  }
+ ]
+}

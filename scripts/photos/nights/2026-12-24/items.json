@@ -1,0 +1,212 @@
+{
+ "date": "2026-12-24",
+ "items": [
+  {
+   "id": "santahat",
+   "band": 1,
+   "desc": "red Santa hat with white fluffy trim and pompom",
+   "names": "santa hat, christmas hat, hat",
+   "note": "Santa's red suit was popular well before Coca-Cola ads"
+  },
+  {
+   "id": "robin",
+   "band": 1,
+   "desc": "European robin with an orange-red breast on a twig",
+   "names": "robin, robin redbreast",
+   "note": "Robins are a classic sight on British Christmas cards"
+  },
+  {
+   "id": "teacup",
+   "band": 1,
+   "desc": "white teacup with a saucer and steaming tea",
+   "names": "teacup, cup, cup of tea, tea",
+   "note": "Saucers were once used to cool tea"
+  },
+  {
+   "id": "gingerbreadhouse",
+   "band": 2,
+   "desc": "gingerbread house with white icing and sweets",
+   "names": "gingerbread house",
+   "note": "They became popular after Hansel and Gretel"
+  },
+  {
+   "id": "poinsettia",
+   "band": 2,
+   "desc": "red poinsettia plant in a pot",
+   "names": "poinsettia, christmas star",
+   "note": "The red parts are leaves, not petals"
+  },
+  {
+   "id": "fireplace",
+   "band": 2,
+   "desc": "brick fireplace with a fire burning and stockings hung",
+   "names": "fireplace, hearth, fire",
+   "note": "Chimneys spread in Europe in the 1100s"
+  },
+  {
+   "id": "badger",
+   "band": 2,
+   "desc": "European badger with a black and white striped face",
+   "names": "badger",
+   "note": "A group of badgers is a clan"
+  },
+  {
+   "id": "toyblocks",
+   "band": 2,
+   "desc": "stack of wooden alphabet blocks",
+   "names": "blocks, building blocks, toy blocks, alphabet blocks",
+   "note": "Wooden blocks have been toys since the 1600s"
+  },
+  {
+   "id": "applepie",
+   "band": 2,
+   "desc": "apple pie with a lattice crust",
+   "names": "apple pie, pie",
+   "note": "Apple pie recipes date back to 1381 in England"
+  },
+  {
+   "id": "laptop",
+   "band": 2,
+   "desc": "open silver laptop",
+   "names": "laptop, computer, notebook",
+   "note": "The first laptops weighed over 10 kg"
+  },
+  {
+   "id": "panettone",
+   "band": 3,
+   "desc": "tall domed panettone with raisins and candied fruit",
+   "names": "panettone",
+   "note": "Panettone comes from Milan"
+  },
+  {
+   "id": "mistletoe",
+   "band": 3,
+   "desc": "sprig of mistletoe with white berries and red ribbon",
+   "names": "mistletoe",
+   "note": "Kissing under mistletoe started in England",
+   "bg": "grey"
+  },
+  {
+   "id": "harmonium",
+   "band": 3,
+   "desc": "wooden harmonium with keys and bellows",
+   "names": "harmonium, pump organ, reed organ",
+   "note": "It's played by pumping air with the hands or feet"
+  },
+  {
+   "id": "cobra",
+   "band": 3,
+   "desc": "king cobra raised with hood spread",
+   "names": "cobra, king cobra, snake",
+   "note": "The king cobra is the longest venomous snake"
+  },
+  {
+   "id": "cookiecutter",
+   "band": 3,
+   "desc": "metal star and tree cookie cutters",
+   "names": "cookie cutter, cookie cutters, pastry cutter",
+   "note": "Cookie cutters date back to the 1500s"
+  },
+  {
+   "id": "monocle",
+   "band": 3,
+   "desc": "gold monocle with a chain",
+   "names": "monocle, eyeglass",
+   "note": "Monocles were fashionable in the 1800s"
+  },
+  {
+   "id": "snowleopard",
+   "band": 3,
+   "desc": "snow leopard with a long thick tail on a rock",
+   "names": "snow leopard",
+   "note": "Snow leopards can't roar"
+  },
+  {
+   "id": "manedwolf",
+   "band": 4,
+   "desc": "maned wolf with long legs and red fur",
+   "names": "maned wolf",
+   "note": "It looks like a fox on stilts"
+  },
+  {
+   "id": "dutchoven",
+   "band": 4,
+   "desc": "black cast iron Dutch oven with a lid",
+   "names": "dutch oven, casserole, cast iron pot",
+   "note": "Dutch ovens can be put right in a campfire"
+  },
+  {
+   "id": "juniper",
+   "band": 4,
+   "desc": "sprig of juniper with blue berries",
+   "names": "juniper, juniper berries",
+   "note": "Gin is flavoured with juniper",
+   "bg": "grey"
+  },
+  {
+   "id": "stevensonscreen",
+   "band": 4,
+   "desc": "white Stevenson screen, a slatted weather box on legs",
+   "names": "stevenson screen, weather box, instrument shelter",
+   "note": "It shields thermometers from the sun"
+  },
+  {
+   "id": "quetzal",
+   "band": 4,
+   "desc": "resplendent quetzal with long green tail feathers",
+   "names": "quetzal, resplendent quetzal",
+   "note": "The quetzal is Guatemala's national bird and currency",
+   "bg": "grey"
+  },
+  {
+   "id": "drawingcompass",
+   "band": 4,
+   "desc": "metal drawing compass for drawing circles with a pencil",
+   "names": "compass, drawing compass, pair of compasses",
+   "note": "Euclid built geometry around compass and straightedge"
+  },
+  {
+   "id": "chestnut",
+   "band": 4,
+   "desc": "spiky green chestnut burr open showing brown chestnuts",
+   "names": "chestnut, chestnuts, sweet chestnut",
+   "note": "Roasted chestnuts are a classic winter treat",
+   "bg": "grey"
+  },
+  {
+   "id": "kantele",
+   "band": 5,
+   "desc": "kantele, a Finnish wing-shaped plucked string instrument",
+   "names": "kantele",
+   "note": "The kantele is Finland's national instrument"
+  },
+  {
+   "id": "giantisopod",
+   "band": 5,
+   "desc": "giant isopod, a big pale grey woodlouse-like sea creature",
+   "names": "giant isopod, isopod",
+   "note": "Giant isopods can go years without eating"
+  },
+  {
+   "id": "arithmometer",
+   "band": 5,
+   "desc": "arithmometer, a brass and wood mechanical calculator with sliders and a crank",
+   "names": "arithmometer",
+   "note": "It was the first mass-produced calculator, from 1851"
+  },
+  {
+   "id": "pomander",
+   "band": 5,
+   "desc": "silver pomander ball with holes on a chain",
+   "names": "pomander",
+   "note": "People carried pomanders of spices to mask smells"
+  },
+  {
+   "id": "incenseclock",
+   "band": 6,
+   "desc": "incense clock, a Chinese dragon-shaped boat with a stick of incense and little bells on strings",
+   "names": "incense clock, dragon boat clock",
+   "note": "When the incense burnt through a thread, a bell dropped"
+  }
+ ]
+}

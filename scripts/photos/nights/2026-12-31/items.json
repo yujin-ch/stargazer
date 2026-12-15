@@ -1,0 +1,214 @@
+{
+ "date": "2026-12-31",
+ "items": [
+  {
+   "id": "wallclock",
+   "band": 1,
+   "desc": "round wall clock",
+   "names": "clock, wall clock",
+   "note": "Clock comes from Latin for bell"
+  },
+  {
+   "id": "diamondring",
+   "band": 1,
+   "desc": "gold ring with a diamond",
+   "names": "ring, diamond ring",
+   "note": "Diamonds are the hardest natural material"
+  },
+  {
+   "id": "frypan",
+   "band": 1,
+   "desc": "black frying pan",
+   "names": "frying pan, pan, skillet",
+   "note": "Non-stick pans were invented in 1954"
+  },
+  {
+   "id": "partypopper",
+   "band": 2,
+   "desc": "party popper with streamers bursting out",
+   "names": "party popper, popper",
+   "note": "Party poppers make a bang with a small pull string"
+  },
+  {
+   "id": "partyhorn",
+   "band": 2,
+   "desc": "party blower horn, unrolled",
+   "names": "party horn, blower, noisemaker",
+   "note": "Party horns unroll when you blow"
+  },
+  {
+   "id": "grasshopper",
+   "band": 2,
+   "desc": "green grasshopper",
+   "names": "grasshopper",
+   "note": "Grasshoppers hear with their bellies",
+   "bg": "grey"
+  },
+  {
+   "id": "cucumber",
+   "band": 2,
+   "desc": "cucumber and slices",
+   "names": "cucumber",
+   "note": "Cucumbers are 95% water",
+   "bg": "grey"
+  },
+  {
+   "id": "chilipepper",
+   "band": 2,
+   "desc": "red chili peppers",
+   "names": "chili, chili pepper, chilli",
+   "note": "Birds can't taste chili heat"
+  },
+  {
+   "id": "mapleleaf",
+   "band": 2,
+   "desc": "red maple leaf",
+   "names": "maple leaf, leaf",
+   "note": "The maple leaf is on Canada's flag"
+  },
+  {
+   "id": "lettuce",
+   "band": 2,
+   "desc": "head of lettuce",
+   "names": "lettuce",
+   "note": "Lettuce is a member of the sunflower family",
+   "bg": "grey"
+  },
+  {
+   "id": "sparkler",
+   "band": 3,
+   "desc": "lit sparkler",
+   "names": "sparkler",
+   "note": "Sparklers burn at over 1,000 °C"
+  },
+  {
+   "id": "mole",
+   "band": 3,
+   "desc": "mole with big pink digging hands",
+   "names": "mole",
+   "note": "Moles can dig 18 m in one day"
+  },
+  {
+   "id": "mochi",
+   "band": 3,
+   "desc": "pink, white and green mochi",
+   "names": "mochi, rice cake",
+   "note": "Mochi is pounded rice"
+  },
+  {
+   "id": "kazoo",
+   "band": 3,
+   "desc": "red plastic kazoo",
+   "names": "kazoo",
+   "note": "You hum into a kazoo"
+  },
+  {
+   "id": "gooseberry",
+   "band": 3,
+   "desc": "green striped gooseberries",
+   "names": "gooseberries, gooseberry",
+   "note": "Gooseberries can be green, red or yellow",
+   "bg": "grey"
+  },
+  {
+   "id": "gluegun",
+   "band": 3,
+   "desc": "hot glue gun",
+   "names": "glue gun, hot glue gun",
+   "note": "Hot glue melts at about 120 °C"
+  },
+  {
+   "id": "lionfish",
+   "band": 3,
+   "desc": "striped lionfish with spiny fins",
+   "names": "lionfish, lion fish",
+   "note": "Its spines are venomous"
+  },
+  {
+   "id": "hyrax",
+   "band": 4,
+   "desc": "rock hyrax",
+   "names": "hyrax, rock hyrax, dassie",
+   "note": "The hyrax's closest relatives are elephants"
+  },
+  {
+   "id": "sawfish",
+   "band": 4,
+   "desc": "sawfish with a toothed snout",
+   "names": "sawfish",
+   "note": "It uses its saw to find and hit prey"
+  },
+  {
+   "id": "burette",
+   "band": 4,
+   "desc": "glass burette with a tap on a clamp stand",
+   "names": "burette",
+   "note": "It drips exact amounts of liquid",
+   "bg": "grey"
+  },
+  {
+   "id": "wasabi",
+   "band": 4,
+   "desc": "fresh wasabi root, knobbly green",
+   "names": "wasabi, wasabi root",
+   "note": "Real wasabi is grated on sharkskin",
+   "bg": "grey"
+  },
+  {
+   "id": "thornydevil",
+   "band": 4,
+   "desc": "thorny devil, a spiky desert lizard",
+   "names": "thorny devil, thorny dragon, moloch",
+   "note": "It drinks through its skin"
+  },
+  {
+   "id": "marlinspike",
+   "band": 4,
+   "desc": "steel marlinspike",
+   "names": "marlinspike, marline spike",
+   "note": "Sailors use it to untangle rope"
+  },
+  {
+   "id": "yuzu",
+   "band": 4,
+   "desc": "yuzu, a bumpy yellow citrus",
+   "names": "yuzu",
+   "note": "Japanese take yuzu baths on the winter solstice"
+  },
+  {
+   "id": "valiha",
+   "band": 5,
+   "desc": "valiha, a bamboo tube zither from Madagascar",
+   "names": "valiha",
+   "note": "The valiha is Madagascar's national instrument"
+  },
+  {
+   "id": "goblinshark",
+   "band": 5,
+   "desc": "goblin shark with a long flat snout",
+   "names": "goblin shark",
+   "note": "Its jaws shoot forward to catch prey"
+  },
+  {
+   "id": "tattingshuttle",
+   "band": 5,
+   "desc": "tatting shuttle with thread and lace",
+   "names": "tatting shuttle, tatting",
+   "note": "Tatting makes lace with knots"
+  },
+  {
+   "id": "seeddrill",
+   "band": 5,
+   "desc": "horse-drawn wooden seed drill with a seed hopper on two big wheels",
+   "names": "seed drill",
+   "note": "Jethro Tull improved the seed drill in 1701 so seeds were sown in neat rows"
+  },
+  {
+   "id": "tyg",
+   "band": 6,
+   "desc": "tyg, a pottery mug with many handles",
+   "names": "tyg",
+   "note": "A tyg was passed around so each drinker had a handle"
+  }
+ ]
+}

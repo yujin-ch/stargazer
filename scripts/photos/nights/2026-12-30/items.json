@@ -1,0 +1,214 @@
+{
+ "date": "2026-12-30",
+ "items": [
+  {
+   "id": "donkey",
+   "band": 1,
+   "desc": "grey donkey standing side view",
+   "names": "donkey, ass, burro",
+   "note": "Donkeys can remember places for 25 years"
+  },
+  {
+   "id": "pickuptruck",
+   "band": 1,
+   "desc": "red pickup truck",
+   "names": "pickup truck, truck, pickup",
+   "note": "Pickups were first sold by Ford in 1925"
+  },
+  {
+   "id": "handmirror",
+   "band": 1,
+   "desc": "round hand mirror",
+   "names": "mirror, hand mirror",
+   "note": "The first mirrors were polished obsidian"
+  },
+  {
+   "id": "caterpillar",
+   "band": 2,
+   "desc": "green caterpillar on a leaf",
+   "names": "caterpillar",
+   "note": "Caterpillars have 12 eyes",
+   "bg": "grey"
+  },
+  {
+   "id": "beetroot",
+   "band": 2,
+   "desc": "beetroot with leaves, one cut showing dark red rings",
+   "names": "beetroot, beet",
+   "note": "Beets can turn your pee pink"
+  },
+  {
+   "id": "sponge",
+   "band": 2,
+   "desc": "yellow kitchen sponge with green scourer",
+   "names": "sponge",
+   "note": "Natural sponges are animals"
+  },
+  {
+   "id": "palmtree",
+   "band": 2,
+   "desc": "coconut palm tree",
+   "names": "palm tree, palm, coconut palm",
+   "note": "There are over 2,500 kinds of palm",
+   "bg": "grey"
+  },
+  {
+   "id": "rose",
+   "band": 2,
+   "desc": "red rose",
+   "names": "rose",
+   "note": "Roses are related to apples",
+   "bg": "grey"
+  },
+  {
+   "id": "peanut",
+   "band": 2,
+   "desc": "peanuts in shells",
+   "names": "peanuts, peanut",
+   "note": "Peanuts are legumes, not nuts"
+  },
+  {
+   "id": "cerealbowl",
+   "band": 2,
+   "desc": "bowl of cereal with milk and a spoon",
+   "names": "cereal, cereal bowl",
+   "note": "Cornflakes were invented in 1894"
+  },
+  {
+   "id": "magpie",
+   "band": 3,
+   "desc": "black and white magpie",
+   "names": "magpie",
+   "note": "Magpies recognise themselves in a mirror"
+  },
+  {
+   "id": "crepe",
+   "band": 3,
+   "desc": "folded crepe with strawberries",
+   "names": "crepe, crêpe, pancake",
+   "note": "Crêpes come from Brittany"
+  },
+  {
+   "id": "pipewrench",
+   "band": 3,
+   "desc": "red pipe wrench",
+   "names": "pipe wrench, wrench, stillson",
+   "note": "The pipe wrench was patented in 1869"
+  },
+  {
+   "id": "congas",
+   "band": 3,
+   "desc": "pair of tall conga drums",
+   "names": "congas, conga drums, conga",
+   "note": "Congas come from Cuba"
+  },
+  {
+   "id": "pomelo",
+   "band": 3,
+   "desc": "pomelo, a giant pale yellow-green citrus, one segment peeled",
+   "names": "pomelo, pummelo",
+   "note": "Pomelo is the biggest citrus fruit",
+   "bg": "grey"
+  },
+  {
+   "id": "saltshaker",
+   "band": 3,
+   "desc": "glass salt and pepper shakers",
+   "names": "salt and pepper shakers, salt shaker, pepper shaker, salt and pepper",
+   "note": "Salt was once used as money",
+   "bg": "grey"
+  },
+  {
+   "id": "eel",
+   "band": 3,
+   "desc": "moray eel with open mouth",
+   "names": "eel, moray eel, moray",
+   "note": "Moray eels have a second set of jaws"
+  },
+  {
+   "id": "agouti",
+   "band": 4,
+   "desc": "agouti, a brown long-legged rodent",
+   "names": "agouti",
+   "note": "Agoutis can crack Brazil nut shells"
+  },
+  {
+   "id": "abalone",
+   "band": 4,
+   "desc": "abalone shell, inside rainbow mother-of-pearl",
+   "names": "abalone, abalone shell, ormer, paua",
+   "note": "Abalone shells have holes along the edge"
+  },
+  {
+   "id": "crucible",
+   "band": 4,
+   "desc": "ceramic crucible with tongs",
+   "names": "crucible, crucible tongs",
+   "note": "Crucibles hold metal while it melts"
+  },
+  {
+   "id": "fennel",
+   "band": 4,
+   "desc": "fennel bulb with feathery fronds",
+   "names": "fennel, fennel bulb",
+   "note": "Fennel tastes like aniseed",
+   "bg": "grey"
+  },
+  {
+   "id": "capercaillie",
+   "band": 4,
+   "desc": "capercaillie, a big black grouse with a fanned tail",
+   "names": "capercaillie, wood grouse, grouse",
+   "note": "Males sing to impress females"
+  },
+  {
+   "id": "windlass",
+   "band": 4,
+   "desc": "wooden windlass with a crank and rope",
+   "names": "windlass, winch",
+   "note": "It hoists buckets from wells"
+  },
+  {
+   "id": "physalis",
+   "band": 4,
+   "desc": "physalis berries in papery husks",
+   "names": "physalis, cape gooseberry, golden berry, groundcherry",
+   "note": "The husk looks like a Chinese lantern"
+  },
+  {
+   "id": "angklung",
+   "band": 5,
+   "desc": "angklung, a bamboo instrument with tubes in a frame",
+   "names": "angklung",
+   "note": "Each angklung plays one note"
+  },
+  {
+   "id": "bilby",
+   "band": 5,
+   "desc": "bilby, a marsupial with long rabbit ears and a long nose",
+   "names": "bilby, rabbit-bandicoot",
+   "note": "Australians have Easter bilbies instead of bunnies"
+  },
+  {
+   "id": "blotter",
+   "band": 5,
+   "desc": "wooden rocker ink blotter",
+   "names": "blotter, ink blotter, rocker blotter",
+   "note": "It dried wet ink"
+  },
+  {
+   "id": "bobbinlace",
+   "band": 5,
+   "desc": "bobbin lace pillow with wooden bobbins and pins",
+   "names": "bobbin lace, lace pillow",
+   "note": "Lace made with bobbins dates to the 1500s"
+  },
+  {
+   "id": "ondesmartenot",
+   "band": 6,
+   "desc": "ondes Martenot, an early electronic keyboard with a ring and speakers",
+   "names": "ondes martenot, ondes",
+   "note": "It was invented in 1928"
+  }
+ ]
+}

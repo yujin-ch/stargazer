@@ -1,0 +1,208 @@
+{
+ "date": "2026-12-27",
+ "items": [
+  {
+   "id": "goldfish",
+   "band": 1,
+   "desc": "orange goldfish swimming side view",
+   "names": "goldfish, fish",
+   "note": "Goldfish can recognise their owners"
+  },
+  {
+   "id": "bed",
+   "band": 1,
+   "desc": "wooden bed with a white pillow and a blue quilt",
+   "names": "bed",
+   "note": "Ancient Egyptians slept on raised beds with headrests"
+  },
+  {
+   "id": "bucket",
+   "band": 1,
+   "desc": "red plastic bucket with a handle",
+   "names": "bucket, pail",
+   "note": "Kick the bucket may come from an old word for a beam"
+  },
+  {
+   "id": "clownfish",
+   "band": 2,
+   "desc": "orange and white striped clownfish",
+   "names": "clownfish, clown fish, anemonefish",
+   "note": "Clownfish live safely among stinging anemones"
+  },
+  {
+   "id": "tortoise",
+   "band": 2,
+   "desc": "giant tortoise walking side view",
+   "names": "tortoise, giant tortoise, ?turtle",
+   "note": "Giant tortoises can live more than 150 years"
+  },
+  {
+   "id": "blueberries",
+   "band": 2,
+   "desc": "pile of blueberries",
+   "names": "blueberries, blueberry",
+   "note": "Blueberries are one of few naturally blue foods"
+  },
+  {
+   "id": "fridge",
+   "band": 2,
+   "desc": "white two-door fridge",
+   "names": "fridge, refrigerator",
+   "note": "Before fridges, people used ice boxes"
+  },
+  {
+   "id": "tram",
+   "band": 2,
+   "desc": "red and cream vintage tram",
+   "names": "tram, streetcar, trolley",
+   "note": "The first electric trams ran in Berlin in 1881"
+  },
+  {
+   "id": "axe",
+   "band": 2,
+   "desc": "wood-chopping axe with a red head and a wooden handle",
+   "names": "axe, ax, hatchet",
+   "note": "Stone axes are over a million years old"
+  },
+  {
+   "id": "dartboard",
+   "band": 2,
+   "desc": "dartboard with three darts in it",
+   "names": "dartboard, darts, dart board",
+   "note": "A dartboard has 20 numbered sections"
+  },
+  {
+   "id": "stingray",
+   "band": 3,
+   "desc": "stingray swimming, seen from above",
+   "names": "stingray, ray, ?manta ray",
+   "note": "A stingray's sting is in its tail"
+  },
+  {
+   "id": "macarons",
+   "band": 3,
+   "desc": "stack of colourful French macarons",
+   "names": "macarons, macaron",
+   "note": "Macarons are made with almond flour"
+  },
+  {
+   "id": "cannon",
+   "band": 3,
+   "desc": "old black iron cannon on a wooden carriage with wheels",
+   "names": "cannon",
+   "note": "Cannonballs were solid iron"
+  },
+  {
+   "id": "piccolo",
+   "band": 3,
+   "desc": "silver piccolo, a small flute",
+   "names": "piccolo, flute",
+   "note": "The piccolo is the highest instrument in the orchestra"
+  },
+  {
+   "id": "parsnip",
+   "band": 3,
+   "desc": "creamy white parsnips with green tops",
+   "names": "parsnip, parsnips",
+   "note": "Parsnips were used as sweetener before sugar"
+  },
+  {
+   "id": "cassettetape",
+   "band": 3,
+   "desc": "audio cassette tape",
+   "names": "cassette, cassette tape, tape, audio tape",
+   "note": "Cassette tapes came out in 1963"
+  },
+  {
+   "id": "heron",
+   "band": 3,
+   "desc": "grey heron standing in water",
+   "names": "heron, grey heron",
+   "note": "Herons stand still for ages before striking fish"
+  },
+  {
+   "id": "dhole",
+   "band": 4,
+   "desc": "dhole, a red Asian wild dog",
+   "names": "dhole, asian wild dog, red dog",
+   "note": "Dholes whistle to each other"
+  },
+  {
+   "id": "giantclam",
+   "band": 4,
+   "desc": "giant clam, open showing a blue and purple mantle",
+   "names": "giant clam, clam",
+   "note": "Giant clams can weigh 200 kg"
+  },
+  {
+   "id": "sphygmomanometer",
+   "band": 4,
+   "desc": "blood pressure cuff with a gauge and a rubber bulb",
+   "names": "blood pressure cuff, sphygmomanometer, blood pressure monitor",
+   "note": "Doctors pump it up to measure blood pressure"
+  },
+  {
+   "id": "taro",
+   "band": 4,
+   "desc": "taro root, brown and hairy, one cut showing purple-speckled flesh",
+   "names": "taro, taro root, dasheen",
+   "note": "Poi in Hawaii is made from taro"
+  },
+  {
+   "id": "rhea",
+   "band": 4,
+   "desc": "greater rhea, a large grey flightless bird",
+   "names": "rhea, greater rhea, ?ostrich",
+   "note": "Male rheas sit on the eggs"
+  },
+  {
+   "id": "dropspindle",
+   "band": 4,
+   "desc": "wooden drop spindle with spun yarn",
+   "names": "drop spindle, spindle",
+   "note": "People spun all yarn with spindles before the spinning wheel"
+  },
+  {
+   "id": "elderberries",
+   "band": 4,
+   "desc": "clusters of dark purple elderberries on red stems",
+   "names": "elderberries, elderberry, elder",
+   "note": "Elderberries are cooked before eating"
+  },
+  {
+   "id": "duduk",
+   "band": 5,
+   "desc": "duduk, an Armenian wooden flute with a big double reed",
+   "names": "duduk",
+   "note": "Its sound is in many film soundtracks"
+  },
+  {
+   "id": "colugo",
+   "band": 5,
+   "desc": "colugo, a gliding mammal with skin stretched between its legs",
+   "names": "colugo, flying lemur",
+   "note": "Colugos can glide 100 metres"
+  },
+  {
+   "id": "mimeograph",
+   "band": 5,
+   "desc": "mimeograph, a hand-cranked stencil copier with a drum",
+   "names": "mimeograph, stencil duplicator",
+   "note": "Schools printed handouts with it"
+  },
+  {
+   "id": "leechjar",
+   "band": 5,
+   "desc": "ceramic leech jar with a pierced lid",
+   "names": "leech jar",
+   "note": "Doctors kept leeches for bloodletting"
+  },
+  {
+   "id": "jacobsstaff",
+   "band": 6,
+   "desc": "Jacob's staff, a long wooden rod with a sliding crosspiece",
+   "names": "jacob's staff, cross-staff, cross staff",
+   "note": "Sailors used it to measure star angles"
+  }
+ ]
+}

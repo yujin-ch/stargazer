@@ -1,0 +1,210 @@
+{
+ "date": "2026-12-21",
+ "items": [
+  {
+   "id": "duck",
+   "band": 1,
+   "desc": "yellow-billed mallard duck standing, green head",
+   "names": "duck, mallard",
+   "note": "Only female mallards really quack",
+   "bg": "grey"
+  },
+  {
+   "id": "birthdaycake",
+   "band": 1,
+   "desc": "birthday cake with pink icing and lit candles",
+   "names": "cake, birthday cake",
+   "note": "Birthday candles may come from ancient Greek moon cakes"
+  },
+  {
+   "id": "tophat",
+   "band": 1,
+   "desc": "tall black silk top hat",
+   "names": "top hat, hat, topper",
+   "note": "A top hat caused a riot when first worn in London in 1797, the story goes"
+  },
+  {
+   "id": "leopard",
+   "band": 2,
+   "desc": "leopard lying on a branch, spotted coat",
+   "names": "leopard",
+   "note": "Leopards drag their prey up trees to keep it safe"
+  },
+  {
+   "id": "frenchfries",
+   "band": 2,
+   "desc": "red carton of golden french fries",
+   "names": "french fries, fries, chips",
+   "note": "Belgium and France both claim to have invented fries"
+  },
+  {
+   "id": "broom",
+   "band": 2,
+   "desc": "wooden broom with straw bristles",
+   "names": "broom, broomstick",
+   "note": "Broom is named after the shrub once used to make it"
+  },
+  {
+   "id": "submarine",
+   "band": 2,
+   "desc": "yellow submarine with a periscope and propeller",
+   "names": "submarine, sub",
+   "note": "The first military submarine attack was in 1776"
+  },
+  {
+   "id": "turkey",
+   "band": 2,
+   "desc": "wild turkey displaying its fanned tail feathers",
+   "names": "turkey, wild turkey",
+   "note": "Only male turkeys gobble"
+  },
+  {
+   "id": "marbles",
+   "band": 2,
+   "desc": "pile of glass marbles with coloured swirls",
+   "names": "marbles, marble",
+   "note": "Marbles have been found in ancient Egyptian tombs"
+  },
+  {
+   "id": "strawberryjam",
+   "band": 2,
+   "desc": "glass jar of red strawberry jam with a spoon",
+   "names": "jam, jam jar, jelly, preserves",
+   "note": "Jam needs fruit, sugar and pectin to set"
+  },
+  {
+   "id": "alpaca",
+   "band": 3,
+   "desc": "fluffy white alpaca standing, front three-quarter view",
+   "names": "alpaca, ?llama",
+   "note": "Alpacas hum to each other"
+  },
+  {
+   "id": "inkwell",
+   "band": 3,
+   "desc": "glass inkwell with a dip pen resting in it",
+   "names": "inkwell, ink pot, ink well, ink",
+   "note": "Inkwells had wide bases so they wouldn't tip",
+   "bg": "grey"
+  },
+  {
+   "id": "ramen",
+   "band": 3,
+   "desc": "bowl of ramen with noodles, egg, pork slices and chopsticks",
+   "names": "ramen, noodles, noodle soup",
+   "note": "Instant ramen was invented in 1958"
+  },
+  {
+   "id": "glockenspiel",
+   "band": 3,
+   "desc": "glockenspiel with metal bars and two mallets",
+   "names": "glockenspiel, bells",
+   "note": "Glockenspiel means bell play in German"
+  },
+  {
+   "id": "snorkelmask",
+   "band": 3,
+   "desc": "blue diving mask with a snorkel tube",
+   "names": "snorkel, snorkel mask, diving mask, mask",
+   "note": "Snorkels were used with hollow reeds in ancient times"
+  },
+  {
+   "id": "potatomasher",
+   "band": 3,
+   "desc": "stainless steel potato masher with a zigzag head",
+   "names": "potato masher, masher",
+   "note": "Mashers press potatoes through a grid or wire"
+  },
+  {
+   "id": "kingfisher",
+   "band": 3,
+   "desc": "common kingfisher, bright blue and orange, perched",
+   "names": "kingfisher",
+   "note": "Japan's bullet train nose was shaped like a kingfisher's beak"
+  },
+  {
+   "id": "ocelot",
+   "band": 4,
+   "desc": "ocelot, a small wild cat with chain-like spots",
+   "names": "ocelot",
+   "note": "Salvador Dalí had a pet ocelot"
+  },
+  {
+   "id": "mokapot",
+   "band": 4,
+   "desc": "stovetop moka pot, an eight-sided aluminium coffee maker",
+   "names": "moka pot, stovetop espresso maker, ?coffee maker",
+   "note": "The moka pot was invented in Italy in 1933"
+  },
+  {
+   "id": "cacaopod",
+   "band": 4,
+   "desc": "cacao pod cut open showing white pulp and beans",
+   "names": "cacao pod, cacao, cocoa pod, cocoa",
+   "note": "Chocolate is made from these beans"
+  },
+  {
+   "id": "hygrometer",
+   "band": 4,
+   "desc": "dial hygrometer with a needle showing humidity",
+   "names": "hygrometer",
+   "note": "Some hygrometers use a human hair that stretches when damp"
+  },
+  {
+   "id": "frogmouth",
+   "band": 4,
+   "desc": "tawny frogmouth, a grey bird with a wide flat beak, perched",
+   "names": "frogmouth, tawny frogmouth",
+   "note": "Frogmouths pose as broken branches"
+  },
+  {
+   "id": "spokeshave",
+   "band": 4,
+   "desc": "spokeshave, a woodworking blade with two handles",
+   "names": "spokeshave",
+   "note": "Wheelwrights used it to shape wheel spokes"
+  },
+  {
+   "id": "tamarillo",
+   "band": 4,
+   "desc": "tamarillo, red egg-shaped tree tomato, one cut showing seeds",
+   "names": "tamarillo, tree tomato",
+   "note": "Tamarillos are related to tomatoes and potatoes"
+  },
+  {
+   "id": "crumhorn",
+   "band": 5,
+   "desc": "crumhorn, a wooden wind instrument shaped like a J with a curved end",
+   "names": "crumhorn",
+   "note": "Crumhorn means curved horn in German"
+  },
+  {
+   "id": "dumbooctopus",
+   "band": 5,
+   "desc": "dumbo octopus, a pale pink octopus with ear-like fins",
+   "names": "dumbo octopus, dumbo",
+   "note": "It lives deeper than any other octopus"
+  },
+  {
+   "id": "tellurion",
+   "band": 5,
+   "desc": "tellurion, a brass model of the sun, earth and moon on gears",
+   "names": "tellurion, tellurian",
+   "note": "It shows why we have seasons and day and night"
+  },
+  {
+   "id": "shaduf",
+   "band": 5,
+   "desc": "shaduf, a long pole on a post with a bucket on one end and a counterweight on the other",
+   "names": "shaduf, shadoof",
+   "note": "Ancient Egyptians lifted water from the Nile with it"
+  },
+  {
+   "id": "napiersbones",
+   "band": 6,
+   "desc": "Napier's bones, a wooden box of numbered rods for multiplying",
+   "names": "napier's bones, napiers bones, napier's rods",
+   "note": "John Napier invented them in 1617"
+  }
+ ]
+}

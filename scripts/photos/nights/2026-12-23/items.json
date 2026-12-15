@@ -1,0 +1,208 @@
+{
+ "date": "2026-12-23",
+ "items": [
+  {
+   "id": "mouse",
+   "band": 1,
+   "desc": "grey mouse sitting with round ears",
+   "names": "mouse",
+   "note": "Mice can squeeze through a hole the size of a pen"
+  },
+  {
+   "id": "egg",
+   "band": 1,
+   "desc": "brown egg",
+   "names": "egg",
+   "note": "An ostrich egg is the biggest bird egg"
+  },
+  {
+   "id": "soccerball",
+   "band": 1,
+   "desc": "black and white football",
+   "names": "football, soccer ball, ball",
+   "note": "The classic football has 32 panels"
+  },
+  {
+   "id": "orangutan",
+   "band": 2,
+   "desc": "orangutan with long orange hair",
+   "names": "orangutan, ape",
+   "note": "Orangutan means person of the forest"
+  },
+  {
+   "id": "muffin",
+   "band": 2,
+   "desc": "blueberry muffin",
+   "names": "muffin, blueberry muffin",
+   "note": "English muffins are not like American muffins"
+  },
+  {
+   "id": "vacuumcleaner",
+   "band": 2,
+   "desc": "upright vacuum cleaner",
+   "names": "vacuum cleaner, vacuum, hoover",
+   "note": "Early vacuums were pulled by horses"
+  },
+  {
+   "id": "speedboat",
+   "band": 2,
+   "desc": "red speedboat cutting through water",
+   "names": "speedboat, motorboat, boat",
+   "note": "Speedboats skim on top of the water"
+  },
+  {
+   "id": "pigeon",
+   "band": 2,
+   "desc": "grey pigeon",
+   "names": "pigeon, dove",
+   "note": "Pigeons can find their way home from far away"
+  },
+  {
+   "id": "playingcards",
+   "band": 2,
+   "desc": "fanned playing cards, ace of spades in front",
+   "names": "playing cards, cards, deck of cards",
+   "note": "A deck has 52 cards"
+  },
+  {
+   "id": "chocolatebar",
+   "band": 2,
+   "desc": "chocolate bar partly unwrapped",
+   "names": "chocolate bar, chocolate",
+   "note": "Swiss people eat about 10 kg of chocolate a year"
+  },
+  {
+   "id": "lynx",
+   "band": 3,
+   "desc": "Eurasian lynx with ear tufts",
+   "names": "lynx",
+   "note": "A lynx can spot a mouse 75 m away"
+  },
+  {
+   "id": "filmreel",
+   "band": 3,
+   "desc": "metal film reel with a strip of film",
+   "names": "film reel, reel, movie reel",
+   "note": "Old film was very flammable"
+  },
+  {
+   "id": "empanada",
+   "band": 3,
+   "desc": "golden baked empanadas",
+   "names": "empanada, empanadas",
+   "note": "Empanada comes from the Spanish to wrap in bread"
+  },
+  {
+   "id": "recorder",
+   "band": 3,
+   "desc": "plastic recorder",
+   "names": "recorder",
+   "note": "Many children learn to play the recorder at school"
+  },
+  {
+   "id": "pithhelmet",
+   "band": 3,
+   "desc": "beige pith helmet",
+   "names": "pith helmet, safari helmet",
+   "note": "They were made of pith from a plant"
+  },
+  {
+   "id": "garlicpress",
+   "band": 3,
+   "desc": "steel garlic press",
+   "names": "garlic press",
+   "note": "Some chefs say crushing garlic makes it stronger"
+  },
+  {
+   "id": "pheasant",
+   "band": 3,
+   "desc": "male pheasant with a red face",
+   "names": "pheasant",
+   "note": "Pheasants come from Asia"
+  },
+  {
+   "id": "margay",
+   "band": 4,
+   "desc": "margay, a small spotted cat climbing down a tree headfirst",
+   "names": "margay",
+   "note": "Margays can rotate their back ankles 180 degrees"
+  },
+  {
+   "id": "molcajete",
+   "band": 4,
+   "desc": "black stone molcajete bowl on three legs with a pestle",
+   "names": "molcajete",
+   "note": "Used in Mexico to grind salsa"
+  },
+  {
+   "id": "saffron",
+   "band": 4,
+   "desc": "purple crocus flowers with red saffron threads",
+   "names": "saffron",
+   "note": "Saffron is the most expensive spice"
+  },
+  {
+   "id": "windsock",
+   "band": 4,
+   "desc": "orange and white striped windsock on a pole",
+   "names": "windsock, wind sock",
+   "note": "Airports use windsocks to show wind direction"
+  },
+  {
+   "id": "ibis",
+   "band": 4,
+   "desc": "scarlet ibis standing in water",
+   "names": "ibis, scarlet ibis",
+   "note": "Scarlet ibis get their colour from eating red shellfish"
+  },
+  {
+   "id": "auger",
+   "band": 4,
+   "desc": "hand auger drill with a T-handle",
+   "names": "auger, hand auger",
+   "note": "Augers bore holes in wood or ice"
+  },
+  {
+   "id": "jicama",
+   "band": 4,
+   "desc": "jicama, a round brown root, one slice showing white flesh",
+   "names": "jicama, yam bean",
+   "note": "Jicama is a root that tastes like apple"
+  },
+  {
+   "id": "rebec",
+   "band": 5,
+   "desc": "rebec, a pear-shaped medieval fiddle with three strings",
+   "names": "rebec",
+   "note": "It was played in Europe in the Middle Ages"
+  },
+  {
+   "id": "seapig",
+   "band": 5,
+   "desc": "sea pig, a pink deep-sea cucumber with legs",
+   "names": "sea pig, scotoplanes",
+   "note": "Sea pigs walk on tube feet"
+  },
+  {
+   "id": "planimeter",
+   "band": 5,
+   "desc": "planimeter, a measuring tool with a tracer arm and wheel",
+   "names": "planimeter",
+   "note": "It measures the area of any shape by tracing its outline"
+  },
+  {
+   "id": "candleclock",
+   "band": 5,
+   "desc": "candle clock, a tall candle marked with hour lines",
+   "names": "candle clock",
+   "note": "King Alfred is said to have used candle clocks"
+  },
+  {
+   "id": "niddynoddy",
+   "band": 6,
+   "desc": "niddy noddy, a wooden H-shaped tool for winding yarn",
+   "names": "niddy noddy, niddy-noddy",
+   "note": "Spinners wind yarn into skeins with it"
+  }
+ ]
+}

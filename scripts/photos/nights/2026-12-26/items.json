@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-26",
+ "items": [
+  {
+   "id": "brownbear",
+   "band": 1,
+   "desc": "brown grizzly bear standing on four legs",
+   "names": "bear, brown bear, grizzly",
+   "note": "Brown bears can run 50 km/h"
+  },
+  {
+   "id": "milkcarton",
+   "band": 1,
+   "desc": "white milk carton with a blue cow label",
+   "names": "milk, milk carton",
+   "note": "Milk cartons were invented in 1915"
+  },
+  {
+   "id": "eyeglasses",
+   "band": 1,
+   "desc": "pair of black-rimmed eyeglasses",
+   "names": "glasses, eyeglasses, spectacles",
+   "note": "Glasses were invented in Italy around 1290"
+  },
+  {
+   "id": "starfish",
+   "band": 2,
+   "desc": "orange starfish",
+   "names": "starfish, sea star",
+   "note": "A starfish can regrow lost arms"
+  },
+  {
+   "id": "cauliflower",
+   "band": 2,
+   "desc": "white cauliflower with green leaves",
+   "names": "cauliflower",
+   "note": "Cauliflower comes in purple, orange and green",
+   "bg": "grey"
+  },
+  {
+   "id": "washingmachine",
+   "band": 2,
+   "desc": "white front-loading washing machine",
+   "names": "washing machine, washer",
+   "note": "The first washing machines were hand-cranked"
+  },
+  {
+   "id": "taxi",
+   "band": 2,
+   "desc": "yellow taxi cab",
+   "names": "taxi, cab, taxicab",
+   "note": "Taxi comes from taximeter"
+  },
+  {
+   "id": "raven",
+   "band": 2,
+   "desc": "black raven",
+   "names": "raven, crow, ?bird",
+   "note": "Ravens can mimic human speech"
+  },
+  {
+   "id": "medal",
+   "band": 2,
+   "desc": "gold medal with a red ribbon",
+   "names": "medal, gold medal",
+   "note": "Olympic gold medals are mostly silver"
+  },
+  {
+   "id": "bellpepper",
+   "band": 2,
+   "desc": "red bell pepper",
+   "names": "bell pepper, pepper, capsicum",
+   "note": "Red peppers have more vitamin C than oranges"
+  },
+  {
+   "id": "mongoose",
+   "band": 3,
+   "desc": "mongoose standing on its back legs",
+   "names": "mongoose",
+   "note": "Mongooses can fight cobras"
+  },
+  {
+   "id": "floppydisk",
+   "band": 3,
+   "desc": "blue 3.5-inch floppy disk",
+   "names": "floppy disk, floppy, diskette",
+   "note": "The save icon is a floppy disk"
+  },
+  {
+   "id": "pierogi",
+   "band": 3,
+   "desc": "plate of pierogi dumplings with onions",
+   "names": "pierogi, pierogies, pierogy, dumplings",
+   "note": "Pierogi are Poland's national dish"
+  },
+  {
+   "id": "euphonium",
+   "band": 3,
+   "desc": "silver euphonium",
+   "names": "euphonium, baritone horn, ?tuba",
+   "note": "Euphonium means sweet-voiced in Greek"
+  },
+  {
+   "id": "knighthelmet",
+   "band": 3,
+   "desc": "steel knight's helmet with a visor",
+   "names": "knight helmet, helmet, armour helmet",
+   "note": "Knights couldn't see much through the visor"
+  },
+  {
+   "id": "bottleopener",
+   "band": 3,
+   "desc": "metal bottle opener",
+   "names": "bottle opener, opener",
+   "note": "Bottle caps with crimped edges came in 1892"
+  },
+  {
+   "id": "albatross",
+   "band": 3,
+   "desc": "wandering albatross with long wings",
+   "names": "albatross",
+   "note": "Albatrosses can glide for hours without flapping"
+  },
+  {
+   "id": "coati",
+   "band": 4,
+   "desc": "ring-tailed coati with a long nose",
+   "names": "coati, coatimundi",
+   "note": "Coatis hold their tails straight up"
+  },
+  {
+   "id": "pastamachine",
+   "band": 4,
+   "desc": "steel pasta machine with a crank and a sheet of pasta",
+   "names": "pasta machine, pasta maker",
+   "note": "Pasta machines roll dough thinner and thinner"
+  },
+  {
+   "id": "hazelnut",
+   "band": 4,
+   "desc": "hazelnuts in their leafy husks",
+   "names": "hazelnuts, hazelnut, filbert",
+   "note": "Hazelnuts are used in praline",
+   "bg": "grey"
+  },
+  {
+   "id": "octant",
+   "band": 4,
+   "desc": "antique wooden octant with a mirror and arc",
+   "names": "octant",
+   "note": "The octant came before the sextant"
+  },
+  {
+   "id": "jacana",
+   "band": 4,
+   "desc": "jacana walking on lily pads with very long toes",
+   "names": "jacana, lily trotter",
+   "note": "Jacanas walk on floating plants",
+   "bg": "grey"
+  },
+  {
+   "id": "awl",
+   "band": 4,
+   "desc": "cobbler's awl with a wooden handle",
+   "names": "awl",
+   "note": "An awl punches holes in leather"
+  },
+  {
+   "id": "horseradish",
+   "band": 4,
+   "desc": "horseradish root with a grated pile",
+   "names": "horseradish",
+   "note": "Wasabi is often made from horseradish"
+  },
+  {
+   "id": "morinkhuur",
+   "band": 5,
+   "desc": "morin khuur, a Mongolian two-string fiddle with a horse head carved on top",
+   "names": "morin khuur, horsehead fiddle",
+   "note": "Its strings are made of horse hair"
+  },
+  {
+   "id": "indri",
+   "band": 5,
+   "desc": "indri, a black and white lemur clinging to a tree",
+   "names": "indri, babakoto",
+   "note": "Indris sing to each other"
+  },
+  {
+   "id": "letterscale",
+   "band": 5,
+   "desc": "brass letter scale with a pan and a dial",
+   "names": "letter scale, postal scale",
+   "note": "It weighed letters for postage"
+  },
+  {
+   "id": "archimedesscrew",
+   "band": 5,
+   "desc": "Archimedes' screw, a wooden tube with a spiral inside lifting water",
+   "names": "archimedes screw, archimedean screw, screw pump",
+   "note": "It is still used to pump water"
+  },
+  {
+   "id": "rushlight",
+   "band": 6,
+   "desc": "rushlight holder, an iron clamp on a stand holding a burning rush",
+   "names": "rushlight holder, rushlight",
+   "note": "Rushes dipped in fat were a cheap light"
+  }
+ ]
+}
