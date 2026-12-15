@@ -1,0 +1,213 @@
+{
+ "date": "2026-12-20",
+ "items": [
+  {
+   "id": "pig",
+   "band": 1,
+   "desc": "pink pig standing side view with a curly tail",
+   "names": "pig, piglet, hog",
+   "note": "Pigs are smarter than dogs"
+  },
+  {
+   "id": "snake",
+   "band": 1,
+   "desc": "green and yellow snake coiled up",
+   "names": "snake",
+   "note": "Snakes smell with their tongues",
+   "bg": "grey"
+  },
+  {
+   "id": "book",
+   "band": 1,
+   "desc": "thick red hardback book",
+   "names": "book",
+   "note": "The oldest printed book with a date is from 868"
+  },
+  {
+   "id": "gumballmachine",
+   "band": 2,
+   "desc": "red gumball machine with a glass globe of gumballs",
+   "names": "gumball machine, gum machine",
+   "note": "Gumball machines first came out in 1907"
+  },
+  {
+   "id": "hockeystick",
+   "band": 2,
+   "desc": "ice hockey stick with a black puck",
+   "names": "hockey stick, hockey, puck",
+   "note": "The first hockey pucks were frozen cow dung"
+  },
+  {
+   "id": "snowboard",
+   "band": 2,
+   "desc": "snowboard with colourful graphics and bindings",
+   "names": "snowboard",
+   "note": "Snowboarding joined the Olympics in 1998"
+  },
+  {
+   "id": "ant",
+   "band": 2,
+   "desc": "black ant side view",
+   "names": "ant",
+   "note": "Ants can lift 50 times their weight"
+  },
+  {
+   "id": "potato",
+   "band": 2,
+   "desc": "brown potato",
+   "names": "potato, spud",
+   "note": "Potatoes were the first vegetable grown in space"
+  },
+  {
+   "id": "garbagetruck",
+   "band": 2,
+   "desc": "green garbage truck with a lift arm",
+   "names": "garbage truck, bin lorry, rubbish truck, dump truck",
+   "note": "Garbage trucks crush rubbish to fit more in",
+   "bg": "grey"
+  },
+  {
+   "id": "sofa",
+   "band": 2,
+   "desc": "red three-seater sofa",
+   "names": "sofa, couch, settee",
+   "note": "Couch comes from the French word to lie down"
+  },
+  {
+   "id": "sleighbell",
+   "band": 3,
+   "desc": "string of golden sleigh bells on a leather strap",
+   "names": "sleigh bells, jingle bells, bells",
+   "note": "Jingle Bells was written for Thanksgiving"
+  },
+  {
+   "id": "warthog",
+   "band": 3,
+   "desc": "warthog with curved tusks",
+   "names": "warthog",
+   "note": "Warthogs kneel to eat grass"
+  },
+  {
+   "id": "kitchenscale",
+   "band": 3,
+   "desc": "white kitchen scale with a dial and a bowl",
+   "names": "kitchen scale, scale, scales",
+   "note": "Pounds come from Roman weight libra"
+  },
+  {
+   "id": "cowbell",
+   "band": 3,
+   "desc": "metal cowbell with a leather strap",
+   "names": "cowbell",
+   "note": "Swiss cows wear bells so farmers can find them"
+  },
+  {
+   "id": "samosa",
+   "band": 3,
+   "desc": "golden fried samosa triangles",
+   "names": "samosa, samosas",
+   "note": "Samosas came to India from the Middle East"
+  },
+  {
+   "id": "arcade",
+   "band": 3,
+   "desc": "vintage arcade cabinet with joystick and buttons",
+   "names": "arcade machine, arcade cabinet, arcade game",
+   "note": "Pong started the arcade craze in 1972"
+  },
+  {
+   "id": "lifejacket",
+   "band": 3,
+   "desc": "orange life jacket",
+   "names": "life jacket, life vest, lifejacket",
+   "note": "Life jackets were once made of cork"
+  },
+  {
+   "id": "flail",
+   "band": 4,
+   "desc": "threshing flail, two wooden sticks joined by a short chain",
+   "names": "flail, threshing flail",
+   "note": "Flails beat grain from straw"
+  },
+  {
+   "id": "ibex",
+   "band": 4,
+   "desc": "alpine ibex with long curved ridged horns",
+   "names": "ibex, alpine ibex",
+   "note": "Ibex climb near-vertical dam walls"
+  },
+  {
+   "id": "cranberry",
+   "band": 4,
+   "desc": "pile of red cranberries",
+   "names": "cranberries, cranberry",
+   "note": "Cranberries bounce when ripe"
+  },
+  {
+   "id": "testtube",
+   "band": 4,
+   "desc": "wooden rack of glass test tubes with coloured liquids",
+   "names": "test tubes, test tube, test tube rack",
+   "note": "Test tubes are rounded at the bottom so they're easy to clean",
+   "bg": "grey"
+  },
+  {
+   "id": "feijoa",
+   "band": 4,
+   "desc": "feijoa, small green oval fruits, one cut showing jelly",
+   "names": "feijoa, pineapple guava",
+   "note": "Feijoa tastes like pineapple and mint",
+   "bg": "grey"
+  },
+  {
+   "id": "sextant",
+   "band": 4,
+   "desc": "brass sextant with a mirror, eyepiece and curved arc scale",
+   "names": "sextant",
+   "note": "Sailors measured the sun's angle with a sextant"
+  },
+  {
+   "id": "mantisshrimp",
+   "band": 4,
+   "desc": "colourful peacock mantis shrimp",
+   "names": "mantis shrimp, peacock mantis shrimp",
+   "note": "Mantis shrimp punch as fast as a bullet"
+  },
+  {
+   "id": "pipa",
+   "band": 5,
+   "desc": "Chinese pipa, a pear-shaped lute with frets",
+   "names": "pipa, chinese lute",
+   "note": "The pipa has been played for 2,000 years"
+  },
+  {
+   "id": "kagu",
+   "band": 5,
+   "desc": "kagu, a pale grey bird with a crest and red legs",
+   "names": "kagu",
+   "note": "The kagu lives only on New Caledonia"
+  },
+  {
+   "id": "seismograph",
+   "band": 5,
+   "desc": "old drum seismograph with a pen tracing a zigzag line",
+   "names": "seismograph, seismometer",
+   "note": "Seismographs record earthquakes worldwide"
+  },
+  {
+   "id": "drinkingbird",
+   "band": 5,
+   "desc": "drinking bird toy dipping its beak into a glass of water",
+   "names": "drinking bird, dippy bird",
+   "note": "It's a tiny heat engine",
+   "bg": "grey"
+  },
+  {
+   "id": "velocipede",
+   "band": 6,
+   "desc": "draisine, a wooden two-wheel running machine with no pedals",
+   "names": "draisine, dandy horse, running machine, laufmaschine",
+   "note": "Karl Drais invented it in 1817"
+  }
+ ]
+}

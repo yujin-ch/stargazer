@@ -1,0 +1,210 @@
+{
+ "date": "2026-12-18",
+ "items": [
+  {
+   "id": "bread",
+   "band": 1,
+   "desc": "loaf of crusty brown bread",
+   "names": "bread, loaf, bread loaf",
+   "note": "Bread is one of the oldest made foods"
+  },
+  {
+   "id": "gorilla",
+   "band": 1,
+   "desc": "silverback gorilla sitting",
+   "names": "gorilla, silverback, ape",
+   "note": "Gorillas can learn sign language"
+  },
+  {
+   "id": "spider",
+   "band": 1,
+   "desc": "black spider with eight long legs",
+   "names": "spider",
+   "note": "Most spiders have eight eyes"
+  },
+  {
+   "id": "wreath",
+   "band": 2,
+   "desc": "green Christmas wreath with pine cones and a red bow",
+   "names": "wreath, christmas wreath",
+   "note": "Wreaths come from ancient Roman victory crowns",
+   "bg": "grey"
+  },
+  {
+   "id": "bat",
+   "band": 2,
+   "desc": "brown bat with wings spread wide",
+   "names": "bat, fruit bat",
+   "note": "Bats are the only mammals that can truly fly"
+  },
+  {
+   "id": "burrito",
+   "band": 2,
+   "desc": "burrito wrapped in foil, cut in half showing filling",
+   "names": "burrito, wrap",
+   "note": "Burrito means little donkey in Spanish"
+  },
+  {
+   "id": "forklift",
+   "band": 2,
+   "desc": "yellow forklift truck with forks raised",
+   "names": "forklift, fork lift, forklift truck",
+   "note": "Forklifts steer with their back wheels"
+  },
+  {
+   "id": "easel",
+   "band": 2,
+   "desc": "wooden painter's easel holding a blank canvas",
+   "names": "easel",
+   "note": "Easel comes from the Dutch word for donkey"
+  },
+  {
+   "id": "skunk",
+   "band": 2,
+   "desc": "black and white skunk with a fluffy tail",
+   "names": "skunk",
+   "note": "A skunk can spray 3 metres"
+  },
+  {
+   "id": "peach",
+   "band": 2,
+   "desc": "ripe peach with a leaf",
+   "names": "peach",
+   "note": "Peaches originally came from China"
+  },
+  {
+   "id": "earmuffs",
+   "band": 3,
+   "desc": "pink fluffy earmuffs on a headband",
+   "names": "earmuffs, ear muffs",
+   "note": "Earmuffs were invented by a 15-year-old in 1873"
+  },
+  {
+   "id": "orca",
+   "band": 3,
+   "desc": "orca killer whale, black and white, jumping",
+   "names": "orca, killer whale",
+   "note": "Orcas are actually the largest dolphins"
+  },
+  {
+   "id": "tapedispenser",
+   "band": 3,
+   "desc": "tape dispenser with a roll of clear tape",
+   "names": "tape dispenser, tape, sticky tape",
+   "note": "Scotch tape was invented in 1930"
+  },
+  {
+   "id": "djembe",
+   "band": 3,
+   "desc": "djembe, a goblet-shaped African drum with ropes",
+   "names": "djembe, drum",
+   "note": "The djembe comes from West Africa"
+  },
+  {
+   "id": "chopsticks",
+   "band": 3,
+   "desc": "pair of wooden chopsticks on a rest",
+   "names": "chopsticks",
+   "note": "Chopsticks were first used for cooking"
+  },
+  {
+   "id": "boombox",
+   "band": 3,
+   "desc": "silver 1980s boombox with two speakers",
+   "names": "boombox, boom box, ghetto blaster, radio",
+   "note": "Boomboxes were big in 1980s hip hop"
+  },
+  {
+   "id": "tandem",
+   "band": 3,
+   "desc": "tandem bicycle with two seats",
+   "names": "tandem, tandem bicycle, bicycle built for two",
+   "note": "The back rider on a tandem is called the stoker"
+  },
+  {
+   "id": "hoe",
+   "band": 4,
+   "desc": "garden hoe with a flat blade",
+   "names": "hoe",
+   "note": "Hoes are used to weed and loosen soil"
+  },
+  {
+   "id": "oryx",
+   "band": 4,
+   "desc": "Arabian oryx, white with long straight horns",
+   "names": "oryx, gemsbok",
+   "note": "The oryx may have inspired unicorn myths"
+  },
+  {
+   "id": "turmeric",
+   "band": 4,
+   "desc": "turmeric root, knobbly orange inside, beside a bowl of yellow powder",
+   "names": "turmeric",
+   "note": "Turmeric turns curry yellow"
+  },
+  {
+   "id": "graduatedcylinder",
+   "band": 4,
+   "desc": "glass graduated cylinder with measuring marks and blue liquid",
+   "names": "graduated cylinder, measuring cylinder",
+   "note": "You read it at the bottom of the curved surface",
+   "bg": "grey"
+  },
+  {
+   "id": "kiwano",
+   "band": 4,
+   "desc": "kiwano horned melon, orange and spiky, cut showing green jelly",
+   "names": "kiwano, horned melon",
+   "note": "Kiwano is a melon from Africa"
+  },
+  {
+   "id": "harpoon",
+   "band": 4,
+   "desc": "old whaling harpoon with a barbed iron head and rope",
+   "names": "harpoon",
+   "note": "Harpoons have barbs so they stay put"
+  },
+  {
+   "id": "reflexhammer",
+   "band": 4,
+   "desc": "doctor's reflex hammer with a red triangular rubber head",
+   "names": "reflex hammer, tendon hammer",
+   "note": "Doctors tap your knee to test reflexes"
+  },
+  {
+   "id": "bouzouki",
+   "band": 5,
+   "desc": "Greek bouzouki with a round back and long neck",
+   "names": "bouzouki",
+   "note": "The bouzouki is at the heart of Greek rebetiko music"
+  },
+  {
+   "id": "aardwolf",
+   "band": 5,
+   "desc": "aardwolf, a striped hyena-like animal with a mane",
+   "names": "aardwolf",
+   "note": "The aardwolf eats up to 300,000 termites a night"
+  },
+  {
+   "id": "barograph",
+   "band": 5,
+   "desc": "barograph, a pen drawing a line on a rotating drum in a glass case",
+   "names": "barograph",
+   "note": "It records air pressure over a week"
+  },
+  {
+   "id": "vandegraaff",
+   "band": 5,
+   "desc": "Van de Graaff generator, a big metal ball on a column",
+   "names": "van de graaff generator, van de graaff",
+   "note": "It builds static electricity that makes hair stand up"
+  },
+  {
+   "id": "phonautograph",
+   "band": 6,
+   "desc": "phonautograph, a big barrel horn with a stylus tracing a soot-covered cylinder",
+   "names": "phonautograph",
+   "note": "It recorded sound in 1857, but could not play it back"
+  }
+ ]
+}

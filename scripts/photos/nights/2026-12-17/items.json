@@ -1,0 +1,212 @@
+{
+ "date": "2026-12-17",
+ "items": [
+  {
+   "id": "whale",
+   "band": 1,
+   "desc": "blue whale swimming side view",
+   "names": "whale, blue whale",
+   "note": "The blue whale is the largest animal ever"
+  },
+  {
+   "id": "candycane",
+   "band": 1,
+   "desc": "red and white striped candy cane",
+   "names": "candy cane, candy stick",
+   "note": "Candy canes are said to come from Cologne in 1670"
+  },
+  {
+   "id": "rabbit",
+   "band": 1,
+   "desc": "brown rabbit sitting with long ears",
+   "names": "rabbit, bunny, hare",
+   "note": "A rabbit's teeth never stop growing"
+  },
+  {
+   "id": "stocking",
+   "band": 2,
+   "desc": "red Christmas stocking with white fluffy trim",
+   "names": "stocking, christmas stocking",
+   "note": "Stockings were hung by the fire to dry"
+  },
+  {
+   "id": "hummingbird",
+   "band": 2,
+   "desc": "ruby-throated hummingbird hovering with blurred wings",
+   "names": "hummingbird, humming bird",
+   "note": "Hummingbirds can fly backwards"
+  },
+  {
+   "id": "cookie",
+   "band": 2,
+   "desc": "chocolate chip cookie",
+   "names": "cookie, chocolate chip cookie, biscuit",
+   "note": "The chocolate chip cookie was invented in 1938"
+  },
+  {
+   "id": "excavator",
+   "band": 2,
+   "desc": "yellow excavator with a long arm and digging bucket",
+   "names": "excavator, digger",
+   "note": "An excavator's cab can spin all the way round"
+  },
+  {
+   "id": "envelope",
+   "band": 2,
+   "desc": "white paper envelope with a red wax seal",
+   "names": "envelope, letter",
+   "note": "Pre-gummed envelopes came out in the 1800s"
+  },
+  {
+   "id": "wolf",
+   "band": 2,
+   "desc": "grey wolf standing side view",
+   "names": "wolf, grey wolf, gray wolf",
+   "note": "Wolves can hear other wolves 10 km away"
+  },
+  {
+   "id": "onion",
+   "band": 2,
+   "desc": "brown onion with a few dry papery skins",
+   "names": "onion",
+   "note": "Cutting onions releases a gas that makes you cry"
+  },
+  {
+   "id": "iceskate",
+   "band": 3,
+   "desc": "white figure ice skate with a silver blade",
+   "names": "ice skate, skate, figure skate",
+   "note": "Early skates were made of animal bone"
+  },
+  {
+   "id": "seal",
+   "band": 3,
+   "desc": "grey harbour seal lying on its belly",
+   "names": "seal, harbour seal, harbor seal",
+   "note": "Seals can sleep underwater"
+  },
+  {
+   "id": "holepunch",
+   "band": 3,
+   "desc": "silver two-hole paper punch",
+   "names": "hole punch, hole puncher, paper punch",
+   "note": "The hole punch was patented in 1886"
+  },
+  {
+   "id": "drumkit",
+   "band": 3,
+   "desc": "drum kit with bass drum, snare, toms and cymbals",
+   "names": "drum kit, drums, drum set",
+   "note": "Early drum kits were called trap sets"
+  },
+  {
+   "id": "dumpling",
+   "band": 3,
+   "desc": "bamboo basket with steamed dumplings",
+   "names": "dumplings, dim sum, dumpling, xiaolongbao",
+   "note": "Soup dumplings hold hot broth inside"
+  },
+  {
+   "id": "rubikscube",
+   "band": 3,
+   "desc": "solved Rubik's cube with coloured faces",
+   "names": "rubik's cube, rubiks cube, cube, puzzle cube",
+   "note": "A Rubik's cube has 43 quintillion arrangements"
+  },
+  {
+   "id": "blimp",
+   "band": 3,
+   "desc": "silver blimp airship with a gondola underneath",
+   "names": "blimp, airship, zeppelin",
+   "note": "Blimps keep their shape from gas pressure alone"
+  },
+  {
+   "id": "sickle",
+   "band": 4,
+   "desc": "steel sickle with a curved blade and a wooden handle",
+   "names": "sickle",
+   "note": "Sickles harvested grain for thousands of years"
+  },
+  {
+   "id": "kudu",
+   "band": 4,
+   "desc": "greater kudu with long spiral horns",
+   "names": "kudu, greater kudu",
+   "note": "A kudu's horns can grow 1.8 m along the spiral"
+  },
+  {
+   "id": "cardamom",
+   "band": 4,
+   "desc": "green cardamom pods and some black seeds",
+   "names": "cardamom, cardamom pods",
+   "note": "Cardamom is one of the world's most expensive spices",
+   "bg": "grey"
+  },
+  {
+   "id": "vacuumtube",
+   "band": 4,
+   "desc": "glowing glass vacuum tube with metal pins at the base",
+   "names": "vacuum tube, valve, electron tube",
+   "note": "Early computers used thousands of vacuum tubes",
+   "bg": "grey"
+  },
+  {
+   "id": "soursop",
+   "band": 4,
+   "desc": "soursop, a spiky green fruit cut open showing white flesh",
+   "names": "soursop, guanabana, graviola",
+   "note": "Soursop tastes like strawberry and pineapple",
+   "bg": "grey"
+  },
+  {
+   "id": "porthole",
+   "band": 4,
+   "desc": "brass ship porthole with a round glass window and bolts",
+   "names": "porthole, ship window",
+   "note": "Portholes are round because corners crack under stress"
+  },
+  {
+   "id": "petridish",
+   "band": 4,
+   "desc": "glass petri dish with colonies of bacteria growing",
+   "names": "petri dish, culture dish",
+   "note": "Julius Petri's assistant invented it in 1887",
+   "bg": "grey"
+  },
+  {
+   "id": "sarangi",
+   "band": 5,
+   "desc": "sarangi, a short boxy bowed Indian string instrument with many strings",
+   "names": "sarangi",
+   "note": "Sarangi means a hundred colours"
+  },
+  {
+   "id": "desman",
+   "band": 5,
+   "desc": "Pyrenean desman, a small mole-like animal with a long flexible snout",
+   "names": "desman, pyrenean desman",
+   "note": "Desmans hunt underwater with their trunk snout"
+  },
+  {
+   "id": "cameralucida",
+   "band": 5,
+   "desc": "camera lucida, a prism on an adjustable arm clamped to a drawing table",
+   "names": "camera lucida",
+   "note": "Artists used it to trace a scene onto paper"
+  },
+  {
+   "id": "mutoscope",
+   "band": 5,
+   "desc": "mutoscope, a tall cast-iron peep show machine with a crank",
+   "names": "mutoscope",
+   "note": "It showed flip-book films with a hand crank"
+  },
+  {
+   "id": "nocturnal",
+   "band": 6,
+   "desc": "nocturnal, a medieval brass disc with a long pointer arm for telling time by the stars",
+   "names": "nocturnal, nocturlabe",
+   "note": "Sailors told time at night by lining it up with the Pole Star"
+  }
+ ]
+}

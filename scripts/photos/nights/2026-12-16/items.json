@@ -1,0 +1,209 @@
+{
+ "date": "2026-12-16",
+ "items": [
+  {
+   "id": "grapes",
+   "band": 1,
+   "desc": "bunch of purple grapes with a leaf",
+   "names": "grapes, grape",
+   "note": "Raisins are dried grapes"
+  },
+  {
+   "id": "giftbox",
+   "band": 1,
+   "desc": "wrapped Christmas present with red paper and a gold ribbon bow",
+   "names": "present, gift, gift box, christmas present",
+   "note": "Wrapping paper became popular in the early 1900s"
+  },
+  {
+   "id": "tiger",
+   "band": 1,
+   "desc": "Bengal tiger walking side view",
+   "names": "tiger, bengal tiger",
+   "note": "No two tigers have the same stripes"
+  },
+  {
+   "id": "sleigh",
+   "band": 2,
+   "desc": "red wooden sleigh with curled runners",
+   "names": "sleigh, sled, sledge",
+   "note": "Horse-drawn sleighs wore bells so people heard them coming"
+  },
+  {
+   "id": "ostrich",
+   "band": 2,
+   "desc": "ostrich standing side view, long neck and legs",
+   "names": "ostrich",
+   "note": "An ostrich's eye is bigger than its brain"
+  },
+  {
+   "id": "lollipop",
+   "band": 2,
+   "desc": "big rainbow swirl lollipop on a stick",
+   "names": "lollipop, lolly, sucker",
+   "note": "Lollipop was a horse racing slang word"
+  },
+  {
+   "id": "doubledeckerbus",
+   "band": 2,
+   "desc": "red double-decker bus side view",
+   "names": "double decker bus, double-decker, bus, london bus",
+   "note": "London's Routemaster ran from 1956"
+  },
+  {
+   "id": "raccoon",
+   "band": 2,
+   "desc": "raccoon with a black mask and ringed tail",
+   "names": "raccoon, racoon",
+   "note": "Raccoons wash their food in water"
+  },
+  {
+   "id": "desklamp",
+   "band": 2,
+   "desc": "black adjustable desk lamp with a spring arm",
+   "names": "desk lamp, lamp, anglepoise",
+   "note": "The Anglepoise lamp was designed in 1932"
+  },
+  {
+   "id": "suitcase",
+   "band": 2,
+   "desc": "brown leather suitcase with straps and a handle",
+   "names": "suitcase, luggage, case",
+   "note": "Wheeled suitcases only became common in the 1970s"
+  },
+  {
+   "id": "sloth",
+   "band": 3,
+   "desc": "three-toed sloth hanging from a branch",
+   "names": "sloth",
+   "note": "Sloths move so slowly that algae grows on their fur"
+  },
+  {
+   "id": "corkscrew",
+   "band": 3,
+   "desc": "wing corkscrew with two lever arms",
+   "names": "corkscrew, wine opener",
+   "note": "The corkscrew was inspired by a tool for pulling bullets"
+  },
+  {
+   "id": "cymbals",
+   "band": 3,
+   "desc": "pair of brass crash cymbals with leather straps",
+   "names": "cymbals, crash cymbals",
+   "note": "Zildjian has made cymbals since 1623"
+  },
+  {
+   "id": "discoball",
+   "band": 3,
+   "desc": "mirrored disco ball",
+   "names": "disco ball, mirror ball",
+   "note": "Mirror balls were used in dance halls in the 1920s"
+  },
+  {
+   "id": "biplane",
+   "band": 3,
+   "desc": "red biplane with two stacked wings and a propeller",
+   "names": "biplane, plane, airplane",
+   "note": "The Wright Flyer was a biplane"
+  },
+  {
+   "id": "baguette",
+   "band": 3,
+   "desc": "long French baguette loaf",
+   "names": "baguette, french bread, bread",
+   "note": "France makes about 6 billion baguettes a year"
+  },
+  {
+   "id": "passionfruit",
+   "band": 3,
+   "desc": "purple passion fruit, whole and cut showing seeds",
+   "names": "passion fruit, passionfruit, maracuya",
+   "note": "Passion fruit is named after its flower"
+  },
+  {
+   "id": "pitchfork",
+   "band": 4,
+   "desc": "wooden pitchfork with three long prongs",
+   "names": "pitchfork, hay fork, fork",
+   "note": "Pitchforks are used to toss hay"
+  },
+  {
+   "id": "serval",
+   "band": 4,
+   "desc": "serval, a tall spotted wild cat with huge ears",
+   "names": "serval",
+   "note": "Servals can hear rodents moving underground"
+  },
+  {
+   "id": "cinnamon",
+   "band": 4,
+   "desc": "bundle of cinnamon sticks tied with string",
+   "names": "cinnamon, cinnamon sticks",
+   "note": "Cinnamon is the inner bark of a tree"
+  },
+  {
+   "id": "beaker",
+   "band": 4,
+   "desc": "glass laboratory beaker with blue liquid and measuring marks",
+   "names": "beaker, glass beaker",
+   "note": "Beakers have a spout for pouring",
+   "bg": "grey"
+  },
+  {
+   "id": "loquat",
+   "band": 4,
+   "desc": "loquat fruit, small orange fruits on a branch with leaves",
+   "names": "loquat, japanese plum",
+   "note": "Loquats taste like a mix of peach and citrus"
+  },
+  {
+   "id": "capstan",
+   "band": 4,
+   "desc": "ship's capstan, a wooden drum with bars sticking out to push",
+   "names": "capstan",
+   "note": "Sailors walked around a capstan to raise the anchor"
+  },
+  {
+   "id": "otoscope",
+   "band": 4,
+   "desc": "otoscope, a doctor's ear-checking tool with a light and cone tip",
+   "names": "otoscope, auriscope",
+   "note": "Doctors use it to look inside your ear"
+  },
+  {
+   "id": "balalaika",
+   "band": 5,
+   "desc": "Russian balalaika with a triangular body and three strings",
+   "names": "balalaika",
+   "note": "The balalaika's triangle body makes it easy to spot"
+  },
+  {
+   "id": "solenodon",
+   "band": 5,
+   "desc": "solenodon, a big shrew-like animal with a long snout",
+   "names": "solenodon",
+   "note": "The solenodon is one of few mammals with a venomous bite"
+  },
+  {
+   "id": "clepsydra",
+   "band": 5,
+   "desc": "clepsydra, an ancient water clock, a clay pot with a hole and marked lines",
+   "names": "clepsydra, water clock",
+   "note": "Ancient Athenian courts timed speeches with water clocks"
+  },
+  {
+   "id": "pantograph",
+   "band": 5,
+   "desc": "wooden pantograph, a jointed parallelogram drawing tool with a pen",
+   "names": "pantograph",
+   "note": "It copies a drawing bigger or smaller"
+  },
+  {
+   "id": "serpent",
+   "band": 6,
+   "desc": "serpent, an S-shaped wooden wind instrument covered in black leather with finger holes",
+   "names": "serpent",
+   "note": "The serpent was a bass horn used in church bands"
+  }
+ ]
+}

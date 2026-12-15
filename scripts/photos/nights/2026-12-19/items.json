@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-19",
+ "items": [
+  {
+   "id": "sheep",
+   "band": 1,
+   "desc": "fluffy white sheep standing side view",
+   "names": "sheep, lamb",
+   "note": "A sheep's fleece keeps growing all its life"
+  },
+  {
+   "id": "orange",
+   "band": 1,
+   "desc": "whole orange next to a cut slice",
+   "names": "orange",
+   "note": "Oranges are a cross of pomelo and mandarin"
+  },
+  {
+   "id": "mitten",
+   "band": 1,
+   "desc": "pair of red knitted mittens",
+   "names": "mittens, mitten, gloves",
+   "note": "Mittens keep hands warmer than gloves"
+  },
+  {
+   "id": "ornament",
+   "band": 2,
+   "desc": "shiny red Christmas bauble ornament with a gold cap",
+   "names": "bauble, ornament, christmas ornament",
+   "note": "Glass baubles were first blown in Germany"
+  },
+  {
+   "id": "eagle",
+   "band": 2,
+   "desc": "bald eagle with wings spread",
+   "names": "eagle, bald eagle",
+   "note": "The bald eagle is the national bird of the USA"
+  },
+  {
+   "id": "crane",
+   "band": 2,
+   "desc": "tall yellow construction tower crane with a long jib",
+   "names": "crane, tower crane",
+   "note": "Tower cranes build themselves taller as the building grows"
+  },
+  {
+   "id": "glue",
+   "band": 2,
+   "desc": "white bottle of school glue with an orange cap",
+   "names": "glue, glue bottle, pva",
+   "note": "White glue is called PVA"
+  },
+  {
+   "id": "fox",
+   "band": 2,
+   "desc": "red fox standing side view with a bushy tail",
+   "names": "fox, red fox",
+   "note": "Foxes use the Earth's magnetic field to pounce"
+  },
+  {
+   "id": "mango",
+   "band": 2,
+   "desc": "ripe red and yellow mango with a cut half",
+   "names": "mango",
+   "note": "Mango is the national fruit of India"
+  },
+  {
+   "id": "television",
+   "band": 2,
+   "desc": "old CRT television set with rabbit-ear antennas",
+   "names": "television, tv, telly",
+   "note": "Colour TV broadcasts began in the 1950s"
+  },
+  {
+   "id": "scarf",
+   "band": 3,
+   "desc": "red and white striped knitted scarf",
+   "names": "scarf",
+   "note": "Roman soldiers wore scarves called focale"
+  },
+  {
+   "id": "sealion",
+   "band": 3,
+   "desc": "sea lion balancing a ball on its nose",
+   "names": "sea lion, sealion, ?seal",
+   "note": "Sea lions can walk on all four flippers"
+  },
+  {
+   "id": "pencilsharpener",
+   "band": 3,
+   "desc": "crank pencil sharpener clamped to a desk",
+   "names": "pencil sharpener, sharpener",
+   "note": "Before sharpeners, people used knives"
+  },
+  {
+   "id": "triangle",
+   "band": 3,
+   "desc": "steel triangle musical instrument with a beater",
+   "names": "triangle",
+   "note": "The triangle is open at one corner so it rings"
+  },
+  {
+   "id": "whisk",
+   "band": 3,
+   "desc": "stainless steel balloon whisk",
+   "names": "whisk, balloon whisk",
+   "note": "Whisks add air to cream and eggs"
+  },
+  {
+   "id": "flipphone",
+   "band": 3,
+   "desc": "silver flip phone opened",
+   "names": "flip phone, phone, mobile phone, clamshell phone",
+   "note": "Flip phones were the coolest phones of the early 2000s"
+  },
+  {
+   "id": "parachute",
+   "band": 3,
+   "desc": "colourful parachute canopy with lines",
+   "names": "parachute",
+   "note": "Leonardo da Vinci sketched a parachute in 1485"
+  },
+  {
+   "id": "yoke",
+   "band": 4,
+   "desc": "wooden ox yoke with two curved bows",
+   "names": "yoke, ox yoke",
+   "note": "A yoke lets two oxen pull together"
+  },
+  {
+   "id": "springbok",
+   "band": 4,
+   "desc": "springbok leaping with back arched",
+   "names": "springbok",
+   "note": "Springboks jump straight up in the air, called pronking"
+  },
+  {
+   "id": "cloves",
+   "band": 4,
+   "desc": "pile of dried brown cloves",
+   "names": "cloves, clove",
+   "note": "Cloves are dried flower buds"
+  },
+  {
+   "id": "pipette",
+   "band": 4,
+   "desc": "glass pipette with a rubber bulb",
+   "names": "pipette, dropper",
+   "note": "Pipettes move tiny amounts of liquid",
+   "bg": "grey"
+  },
+  {
+   "id": "chayote",
+   "band": 4,
+   "desc": "chayote, a wrinkled light green squash",
+   "names": "chayote, choko, mirliton",
+   "note": "The whole chayote plant can be eaten",
+   "bg": "grey"
+  },
+  {
+   "id": "chronometer",
+   "band": 4,
+   "desc": "marine chronometer in a wooden box with a brass gimbal",
+   "names": "chronometer, marine chronometer",
+   "note": "John Harrison's chronometer solved finding longitude at sea"
+  },
+  {
+   "id": "slowloris",
+   "band": 4,
+   "desc": "slow loris with huge round eyes on a branch",
+   "names": "slow loris, loris",
+   "note": "The slow loris is the only venomous primate"
+  },
+  {
+   "id": "charango",
+   "band": 5,
+   "desc": "charango, a small Andean guitar with a round back",
+   "names": "charango",
+   "note": "Early charangos were made with armadillo shells"
+  },
+  {
+   "id": "mara",
+   "band": 5,
+   "desc": "Patagonian mara, a long-legged rodent that looks like a small deer",
+   "names": "mara, patagonian mara, patagonian hare",
+   "note": "Maras pair up for life"
+  },
+  {
+   "id": "fresnellens",
+   "band": 5,
+   "desc": "lighthouse Fresnel lens, a big beehive of glass rings",
+   "names": "fresnel lens, lighthouse lens",
+   "note": "Its rings bend light into a beam seen 30 km away",
+   "bg": "grey"
+  },
+  {
+   "id": "galvanometer",
+   "band": 5,
+   "desc": "galvanometer, a brass instrument with a needle on a dial and coil",
+   "names": "galvanometer",
+   "note": "Named after Luigi Galvani"
+  },
+  {
+   "id": "orchestrion",
+   "band": 6,
+   "desc": "orchestrion, a big wooden cabinet machine with pipes, drums and cymbals that play by themselves",
+   "names": "orchestrion",
+   "note": "An orchestrion plays like a whole band by itself"
+  }
+ ]
+}

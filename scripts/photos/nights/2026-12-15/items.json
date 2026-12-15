@@ -1,0 +1,209 @@
+{
+ "date": "2026-12-15",
+ "items": [
+  {
+   "id": "octopus",
+   "band": 1,
+   "desc": "orange octopus with eight curling arms",
+   "names": "octopus",
+   "note": "An octopus has three hearts"
+  },
+  {
+   "id": "pencil",
+   "band": 1,
+   "desc": "yellow wooden pencil with a pink eraser, sharpened",
+   "names": "pencil",
+   "note": "A pencil can draw a line about 55 km long"
+  },
+  {
+   "id": "polarbear",
+   "band": 1,
+   "desc": "white polar bear walking side view",
+   "names": "polar bear, bear, ice bear",
+   "note": "A polar bear's skin is black under its fur"
+  },
+  {
+   "id": "nutcracker",
+   "band": 2,
+   "desc": "wooden nutcracker soldier with a red coat and tall black hat",
+   "names": "nutcracker, nutcracker soldier, nutcracker doll",
+   "note": "Tchaikovsky's ballet made the nutcracker a Christmas icon"
+  },
+  {
+   "id": "mailbox",
+   "band": 2,
+   "desc": "blue US mailbox on legs with a curved top",
+   "names": "mailbox, postbox, mail box, letterbox",
+   "note": "Some mailboxes are now protected as historic objects"
+  },
+  {
+   "id": "cheetah",
+   "band": 2,
+   "desc": "cheetah running side view, spotted coat",
+   "names": "cheetah",
+   "note": "A cheetah can reach 100 km/h in about three seconds"
+  },
+  {
+   "id": "bagel",
+   "band": 2,
+   "desc": "sesame bagel cut in half",
+   "names": "bagel",
+   "note": "Bagels are boiled before they are baked"
+  },
+  {
+   "id": "backpack",
+   "band": 2,
+   "desc": "red school backpack with straps and a front pocket",
+   "names": "backpack, rucksack, school bag, bag",
+   "note": "The first nylon backpacks appeared in the 1960s"
+  },
+  {
+   "id": "ferriswheel",
+   "band": 2,
+   "desc": "large Ferris wheel with colourful cabins",
+   "names": "ferris wheel, big wheel, observation wheel",
+   "note": "The first Ferris wheel was built for the 1893 Chicago fair"
+  },
+  {
+   "id": "swan",
+   "band": 2,
+   "desc": "white mute swan swimming, curved neck",
+   "names": "swan, mute swan",
+   "note": "Swans mate for life"
+  },
+  {
+   "id": "abacus",
+   "band": 3,
+   "desc": "wooden abacus with rows of coloured beads on rods",
+   "names": "abacus",
+   "note": "Skilled users can beat a calculator with an abacus"
+  },
+  {
+   "id": "chameleon",
+   "band": 3,
+   "desc": "green chameleon on a branch with a curled tail",
+   "names": "chameleon",
+   "note": "A chameleon's tongue can be longer than its body",
+   "bg": "grey"
+  },
+  {
+   "id": "pizzacutter",
+   "band": 3,
+   "desc": "pizza cutter with a round steel blade and a red handle",
+   "names": "pizza cutter, pizza wheel",
+   "note": "The rolling blade cuts without dragging the toppings"
+  },
+  {
+   "id": "xylophone",
+   "band": 3,
+   "desc": "wooden xylophone with bars of different lengths and two mallets",
+   "names": "xylophone",
+   "note": "Xylophone comes from Greek for wood sound"
+  },
+  {
+   "id": "clapperboard",
+   "band": 3,
+   "desc": "black and white film clapperboard with striped clapper",
+   "names": "clapperboard, clapper, slate, film slate",
+   "note": "The clap helps sync sound and picture in editing"
+  },
+  {
+   "id": "wombat",
+   "band": 3,
+   "desc": "brown wombat standing side view",
+   "names": "wombat",
+   "note": "Wombats produce cube-shaped droppings"
+  },
+  {
+   "id": "fortunecookie",
+   "band": 3,
+   "desc": "fortune cookie broken open with a paper slip sticking out",
+   "names": "fortune cookie",
+   "note": "Fortune cookies probably came from Japan, not China"
+  },
+  {
+   "id": "scythe",
+   "band": 4,
+   "desc": "long wooden scythe with a curved steel blade",
+   "names": "scythe",
+   "note": "A scythe lets one person mow a field by hand"
+  },
+  {
+   "id": "longan",
+   "band": 4,
+   "desc": "bunch of longan fruit, small tan balls, one peeled showing white flesh",
+   "names": "longan, dragon eye",
+   "note": "Longan means dragon eye in Chinese"
+  },
+  {
+   "id": "oscilloscope",
+   "band": 4,
+   "desc": "vintage oscilloscope with a round green screen showing a wave and knobs",
+   "names": "oscilloscope, scope",
+   "note": "It draws electrical signals as moving lines"
+  },
+  {
+   "id": "caracal",
+   "band": 4,
+   "desc": "caracal, a tan wild cat with long black ear tufts",
+   "names": "caracal, desert lynx",
+   "note": "A caracal can leap 3 metres to catch birds"
+  },
+  {
+   "id": "nutmeg",
+   "band": 4,
+   "desc": "whole nutmeg seed wrapped in red lacy mace, next to a cracked nutmeg",
+   "names": "nutmeg, mace",
+   "note": "Nutmeg and mace come from the same fruit"
+  },
+  {
+   "id": "weathervane",
+   "band": 4,
+   "desc": "copper weathervane with a rooster on top and N E S W arrows",
+   "names": "weathervane, weather vane, wind vane",
+   "note": "The rooster points into the wind"
+  },
+  {
+   "id": "anglerfish",
+   "band": 4,
+   "desc": "deep-sea anglerfish with a glowing lure on its head and sharp teeth",
+   "names": "anglerfish, angler fish, monkfish",
+   "note": "The anglerfish's lure glows with bacteria"
+  },
+  {
+   "id": "santoor",
+   "band": 5,
+   "desc": "santoor, a trapezoid hammered dulcimer with many strings and two curved mallets",
+   "names": "santoor, santur, ?dulcimer",
+   "note": "The santoor is played with light walnut mallets"
+  },
+  {
+   "id": "phenakistiscope",
+   "band": 5,
+   "desc": "phenakistiscope, a spinning cardboard disc with slits and pictures of a running horse around the edge on a handle",
+   "names": "phenakistiscope, phenakistoscope",
+   "note": "It was viewed in a mirror through its slits"
+  },
+  {
+   "id": "hellbender",
+   "band": 5,
+   "desc": "hellbender, a big flat brown wrinkly salamander",
+   "names": "hellbender, snot otter, giant salamander",
+   "note": "Hellbenders breathe through their wrinkly skin"
+  },
+  {
+   "id": "heliograph",
+   "band": 5,
+   "desc": "heliograph, a mirror on a tripod with a shutter for flashing signals",
+   "names": "heliograph",
+   "note": "Armies flashed sunlight messages over 50 km"
+  },
+  {
+   "id": "crwth",
+   "band": 6,
+   "desc": "crwth, a Welsh bowed lyre, a rectangular wooden frame with strings and a fingerboard",
+   "names": "crwth, crowd",
+   "note": "The crwth was played in Wales into the 1800s"
+  }
+ ]
+}
