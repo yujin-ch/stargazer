@@ -1,0 +1,211 @@
+{
+ "date": "2027-01-03",
+ "items": [
+  {
+   "id": "ruler",
+   "band": 1,
+   "desc": "30 cm wooden ruler with black markings",
+   "names": "ruler",
+   "note": "Ancient Egyptians measured in cubits, the length of a forearm"
+  },
+  {
+   "id": "door",
+   "band": 1,
+   "desc": "red wooden front door with a brass knocker",
+   "names": "door, front door",
+   "note": "Some doors in Pompeii are 2,000 years old"
+  },
+  {
+   "id": "necktie",
+   "band": 1,
+   "desc": "red silk necktie with diagonal stripes",
+   "names": "tie, necktie",
+   "note": "Neckties grew out of scarves worn by Croatian soldiers in the 1600s"
+  },
+  {
+   "id": "popsicle",
+   "band": 2,
+   "desc": "red ice lolly on a wooden stick",
+   "names": "popsicle, ice lolly, ice pop",
+   "note": "An 11-year-old invented the popsicle by accident in 1905"
+  },
+  {
+   "id": "macaw",
+   "band": 2,
+   "desc": "scarlet macaw with red, yellow and blue feathers",
+   "names": "macaw, scarlet macaw, ?parrot",
+   "note": "Macaws can live for 60 years or more"
+  },
+  {
+   "id": "thermos",
+   "band": 2,
+   "desc": "steel vacuum flask thermos with a cup lid",
+   "names": "thermos, vacuum flask, flask",
+   "note": "James Dewar invented the vacuum flask in 1892"
+  },
+  {
+   "id": "cottoncandy",
+   "band": 2,
+   "desc": "pink cotton candy on a paper cone",
+   "names": "cotton candy, candy floss, fairy floss",
+   "note": "Cotton candy was co-invented by a dentist"
+  },
+  {
+   "id": "scarecrow",
+   "band": 2,
+   "desc": "scarecrow in a straw hat and plaid shirt",
+   "names": "scarecrow",
+   "note": "Scarecrows have guarded fields for 3,000 years"
+  },
+  {
+   "id": "zucchini",
+   "band": 2,
+   "desc": "green zucchini courgette with one sliced",
+   "names": "zucchini, courgette",
+   "note": "A zucchini is technically a fruit",
+   "bg": "grey"
+  },
+  {
+   "id": "microphone",
+   "band": 2,
+   "desc": "silver vintage studio microphone on a stand",
+   "names": "microphone, mic",
+   "note": "The first microphones were for telephones"
+  },
+  {
+   "id": "egret",
+   "band": 3,
+   "desc": "great white egret standing in water",
+   "names": "egret, great egret, heron",
+   "note": "Egret plumes were once used on hats"
+  },
+  {
+   "id": "handplane",
+   "band": 3,
+   "desc": "woodworking hand plane",
+   "names": "plane, hand plane, wood plane",
+   "note": "Planes shave thin curls from wood"
+  },
+  {
+   "id": "plasmaball",
+   "band": 3,
+   "desc": "plasma ball with purple lightning",
+   "names": "plasma ball, plasma globe, plasma lamp",
+   "note": "Touching it pulls the lightning to your fingers"
+  },
+  {
+   "id": "baboon",
+   "band": 3,
+   "desc": "olive baboon sitting",
+   "names": "baboon",
+   "note": "Baboons live in troops of up to 300"
+  },
+  {
+   "id": "humpback",
+   "band": 3,
+   "desc": "humpback whale breaching with long white flippers",
+   "names": "humpback whale, humpback, whale",
+   "note": "Humpback males sing songs that last 20 minutes"
+  },
+  {
+   "id": "osprey",
+   "band": 3,
+   "desc": "osprey flying with a fish in its talons",
+   "names": "osprey, fish hawk",
+   "note": "Ospreys dive feet first to catch fish"
+  },
+  {
+   "id": "fishingrod",
+   "band": 3,
+   "desc": "fishing rod with a reel",
+   "names": "fishing rod, rod, fishing pole",
+   "note": "Fishing reels were used in China 800 years ago"
+  },
+  {
+   "id": "poppypod",
+   "band": 4,
+   "desc": "dried poppy seed pod",
+   "names": "poppy pod, poppy head, poppy",
+   "note": "Poppy seeds come from these pods"
+  },
+  {
+   "id": "ackee",
+   "band": 4,
+   "desc": "ackee fruit, red pods split open showing black seeds and yellow flesh",
+   "names": "ackee, akee",
+   "note": "Ackee and saltfish is Jamaica's national dish"
+  },
+  {
+   "id": "roundbottomflask",
+   "band": 4,
+   "desc": "glass round-bottom flask with orange liquid on a stand",
+   "names": "round-bottom flask, flask, boiling flask",
+   "note": "The round bottom heats evenly",
+   "bg": "grey"
+  },
+  {
+   "id": "bootjack",
+   "band": 4,
+   "desc": "wooden bootjack",
+   "names": "bootjack, boot jack",
+   "note": "It helps you pull off tight boots"
+  },
+  {
+   "id": "parrotfish",
+   "band": 4,
+   "desc": "blue-green parrotfish with a beak",
+   "names": "parrotfish, parrot fish",
+   "note": "Parrotfish poop makes white sand"
+  },
+  {
+   "id": "klipspringer",
+   "band": 4,
+   "desc": "klipspringer, a small antelope standing on rock tips on its hooves",
+   "names": "klipspringer",
+   "note": "Klipspringers walk on the tips of their hooves"
+  },
+  {
+   "id": "glassfloat",
+   "band": 4,
+   "desc": "green glass fishing float in rope netting",
+   "names": "glass float, fishing float, glass fishing float",
+   "note": "Glass floats held up fishing nets",
+   "bg": "grey"
+  },
+  {
+   "id": "dumpylevel",
+   "band": 5,
+   "desc": "surveyor's dumpy level, a telescope on a tripod",
+   "names": "dumpy level, surveyor's level, level",
+   "note": "Surveyors measure heights with it"
+  },
+  {
+   "id": "uakari",
+   "band": 5,
+   "desc": "bald uakari, a monkey with a bright red face",
+   "names": "uakari, red uakari, bald uakari",
+   "note": "A redder face means a healthier monkey"
+  },
+  {
+   "id": "composingstick",
+   "band": 5,
+   "desc": "composing stick with metal type",
+   "names": "composing stick, type stick",
+   "note": "Printers set type letter by letter in it"
+  },
+  {
+   "id": "yarnswift",
+   "band": 5,
+   "desc": "wooden umbrella yarn swift holding a skein",
+   "names": "yarn swift, swift",
+   "note": "It holds yarn while it's wound into balls"
+  },
+  {
+   "id": "tallystick",
+   "band": 6,
+   "desc": "notched wooden tally stick, split in two",
+   "names": "tally stick, tally",
+   "note": "England kept tax records on tally sticks until 1826"
+  }
+ ]
+}

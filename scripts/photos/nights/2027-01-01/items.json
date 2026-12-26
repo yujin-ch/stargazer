@@ -1,0 +1,210 @@
+{
+ "date": "2027-01-01",
+ "items": [
+  {
+   "id": "jeans",
+   "band": 1,
+   "desc": "pair of blue denim jeans folded neatly",
+   "names": "jeans, denim, trousers, pants",
+   "note": "Levi Strauss and Jacob Davis patented riveted jeans in 1873"
+  },
+  {
+   "id": "lime",
+   "band": 1,
+   "desc": "green lime, whole and a cut half",
+   "names": "lime",
+   "note": "British sailors ate limes to prevent scurvy, earning the name limeys",
+   "bg": "grey"
+  },
+  {
+   "id": "picnicbasket",
+   "band": 1,
+   "desc": "wicker picnic basket with a red checked cloth",
+   "names": "picnic basket, basket, hamper",
+   "note": "Picnic comes from the French pique-nique"
+  },
+  {
+   "id": "cabbage",
+   "band": 2,
+   "desc": "round green cabbage",
+   "names": "cabbage",
+   "note": "Sauerkraut is fermented cabbage",
+   "bg": "grey"
+  },
+  {
+   "id": "surfboard",
+   "band": 2,
+   "desc": "long white and blue surfboard",
+   "names": "surfboard, surf board",
+   "note": "Surfing comes from ancient Hawaii"
+  },
+  {
+   "id": "ovenmitt",
+   "band": 2,
+   "desc": "red quilted oven mitt",
+   "names": "oven mitt, oven glove, mitt",
+   "note": "Oven mitts protect your hands from hot pans"
+  },
+  {
+   "id": "notebook",
+   "band": 2,
+   "desc": "spiral notebook with a red cover and a pen",
+   "names": "notebook, spiral notebook, notepad",
+   "note": "Spiral binding was invented in the 1920s"
+  },
+  {
+   "id": "castle",
+   "band": 2,
+   "desc": "stone castle with towers and a drawbridge",
+   "names": "castle",
+   "note": "Some castles had walls 6 metres thick"
+  },
+  {
+   "id": "wishingwell",
+   "band": 2,
+   "desc": "stone wishing well with a little roof and bucket",
+   "names": "wishing well, well",
+   "note": "People toss coins in wells for luck"
+  },
+  {
+   "id": "toad",
+   "band": 2,
+   "desc": "brown warty common toad sitting",
+   "names": "toad",
+   "note": "Touching a toad does not give you warts"
+  },
+  {
+   "id": "goldfinch",
+   "band": 3,
+   "desc": "American goldfinch, bright yellow with black wings",
+   "names": "goldfinch",
+   "note": "Goldfinches eat mostly seeds"
+  },
+  {
+   "id": "piranha",
+   "band": 3,
+   "desc": "red-bellied piranha with sharp teeth",
+   "names": "piranha",
+   "note": "Piranhas are mostly scavengers"
+  },
+  {
+   "id": "opossum",
+   "band": 3,
+   "desc": "Virginia opossum, grey with a pink nose and bare tail",
+   "names": "opossum, possum",
+   "note": "Opossums play dead when threatened"
+  },
+  {
+   "id": "angelfish",
+   "band": 3,
+   "desc": "freshwater angelfish with tall striped fins",
+   "names": "angelfish, angel fish",
+   "note": "Angelfish come from the Amazon"
+  },
+  {
+   "id": "snowyowl",
+   "band": 3,
+   "desc": "white snowy owl with yellow eyes",
+   "names": "snowy owl, owl",
+   "note": "Snowy owls hunt in daylight"
+  },
+  {
+   "id": "eggslicer",
+   "band": 3,
+   "desc": "egg slicer with wires over a hard-boiled egg",
+   "names": "egg slicer",
+   "note": "It cuts a boiled egg into neat slices"
+  },
+  {
+   "id": "mountaingoat",
+   "band": 3,
+   "desc": "white mountain goat with short black horns on a rock",
+   "names": "mountain goat, goat",
+   "note": "Mountain goats climb almost vertical cliffs"
+  },
+  {
+   "id": "pygmyhippo",
+   "band": 4,
+   "desc": "pygmy hippopotamus, small and dark",
+   "names": "pygmy hippo, pygmy hippopotamus, ?hippo",
+   "note": "Pygmy hippos live in West African forests"
+  },
+  {
+   "id": "muntjac",
+   "band": 4,
+   "desc": "muntjac deer with small antlers and tusks",
+   "names": "muntjac, barking deer",
+   "note": "Muntjacs bark like dogs"
+  },
+  {
+   "id": "tanuki",
+   "band": 4,
+   "desc": "raccoon dog (tanuki) with a masked face",
+   "names": "tanuki, raccoon dog",
+   "note": "It's a dog that looks like a raccoon"
+  },
+  {
+   "id": "batearedfox",
+   "band": 4,
+   "desc": "bat-eared fox with huge ears",
+   "names": "bat-eared fox",
+   "note": "It uses its huge ears to hear insects underground"
+  },
+  {
+   "id": "peppercorns",
+   "band": 4,
+   "desc": "pile of black, white, green and pink peppercorns",
+   "names": "peppercorns, black pepper, pepper",
+   "note": "Pepper was once called black gold"
+  },
+  {
+   "id": "lionsmane",
+   "band": 4,
+   "desc": "lion's mane mushroom, white shaggy icicle spines",
+   "names": "lion's mane, lions mane mushroom, pom pom mushroom",
+   "note": "It looks like a white pom pom"
+  },
+  {
+   "id": "waterchestnut",
+   "band": 4,
+   "desc": "water chestnuts, peeled and unpeeled",
+   "names": "water chestnut, water chestnuts",
+   "note": "Water chestnuts grow in marshes"
+  },
+  {
+   "id": "christmastreeworm",
+   "band": 5,
+   "desc": "Christmas tree worms, colourful spiral plumes on coral",
+   "names": "christmas tree worm, tree worm",
+   "note": "They pull in their plumes when scared"
+  },
+  {
+   "id": "saola",
+   "band": 5,
+   "desc": "saola, an antelope-like animal with long straight horns and white face marks",
+   "names": "saola, asian unicorn",
+   "note": "Saola were only discovered in 1992"
+  },
+  {
+   "id": "rulingpen",
+   "band": 5,
+   "desc": "ruling pen, a drafting pen with two steel blades",
+   "names": "ruling pen",
+   "note": "Draftsmen drew ink lines with it"
+  },
+  {
+   "id": "backstaff",
+   "band": 5,
+   "desc": "backstaff, a wooden navigation instrument with arcs and vanes",
+   "names": "backstaff, davis quadrant",
+   "note": "Sailors used it with the sun behind them"
+  },
+  {
+   "id": "chiplog",
+   "band": 6,
+   "desc": "chip log, a wooden quarter-circle on a knotted line on a reel",
+   "names": "chip log, ship log, log line",
+   "note": "It's why ship speed is in knots"
+  }
+ ]
+}

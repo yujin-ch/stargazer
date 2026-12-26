@@ -1,0 +1,1443 @@
+{
+ "date": "week-01-01",
+ "items": [
+  {
+   "id": "jeans",
+   "band": 1,
+   "desc": "pair of blue denim jeans folded neatly",
+   "names": "jeans, denim, trousers, pants",
+   "note": "Levi Strauss and Jacob Davis patented riveted jeans in 1873"
+  },
+  {
+   "id": "lime",
+   "band": 1,
+   "desc": "green lime, whole and a cut half",
+   "names": "lime",
+   "note": "British sailors ate limes to prevent scurvy, earning the name limeys",
+   "bg": "grey"
+  },
+  {
+   "id": "picnicbasket",
+   "band": 1,
+   "desc": "wicker picnic basket with a red checked cloth",
+   "names": "picnic basket, basket, hamper",
+   "note": "Picnic comes from the French pique-nique"
+  },
+  {
+   "id": "cabbage",
+   "band": 2,
+   "desc": "round green cabbage",
+   "names": "cabbage",
+   "note": "Sauerkraut is fermented cabbage",
+   "bg": "grey"
+  },
+  {
+   "id": "surfboard",
+   "band": 2,
+   "desc": "long white and blue surfboard",
+   "names": "surfboard, surf board",
+   "note": "Surfing comes from ancient Hawaii"
+  },
+  {
+   "id": "ovenmitt",
+   "band": 2,
+   "desc": "red quilted oven mitt",
+   "names": "oven mitt, oven glove, mitt",
+   "note": "Oven mitts protect your hands from hot pans"
+  },
+  {
+   "id": "notebook",
+   "band": 2,
+   "desc": "spiral notebook with a red cover and a pen",
+   "names": "notebook, spiral notebook, notepad",
+   "note": "Spiral binding was invented in the 1920s"
+  },
+  {
+   "id": "castle",
+   "band": 2,
+   "desc": "stone castle with towers and a drawbridge",
+   "names": "castle",
+   "note": "Some castles had walls 6 metres thick"
+  },
+  {
+   "id": "wishingwell",
+   "band": 2,
+   "desc": "stone wishing well with a little roof and bucket",
+   "names": "wishing well, well",
+   "note": "People toss coins in wells for luck"
+  },
+  {
+   "id": "toad",
+   "band": 2,
+   "desc": "brown warty common toad sitting",
+   "names": "toad",
+   "note": "Touching a toad does not give you warts"
+  },
+  {
+   "id": "goldfinch",
+   "band": 3,
+   "desc": "American goldfinch, bright yellow with black wings",
+   "names": "goldfinch",
+   "note": "Goldfinches eat mostly seeds"
+  },
+  {
+   "id": "piranha",
+   "band": 3,
+   "desc": "red-bellied piranha with sharp teeth",
+   "names": "piranha",
+   "note": "Piranhas are mostly scavengers"
+  },
+  {
+   "id": "opossum",
+   "band": 3,
+   "desc": "Virginia opossum, grey with a pink nose and bare tail",
+   "names": "opossum, possum",
+   "note": "Opossums play dead when threatened"
+  },
+  {
+   "id": "angelfish",
+   "band": 3,
+   "desc": "freshwater angelfish with tall striped fins",
+   "names": "angelfish, angel fish",
+   "note": "Angelfish come from the Amazon"
+  },
+  {
+   "id": "snowyowl",
+   "band": 3,
+   "desc": "white snowy owl with yellow eyes",
+   "names": "snowy owl, owl",
+   "note": "Snowy owls hunt in daylight"
+  },
+  {
+   "id": "eggslicer",
+   "band": 3,
+   "desc": "egg slicer with wires over a hard-boiled egg",
+   "names": "egg slicer",
+   "note": "It cuts a boiled egg into neat slices"
+  },
+  {
+   "id": "mountaingoat",
+   "band": 3,
+   "desc": "white mountain goat with short black horns on a rock",
+   "names": "mountain goat, goat",
+   "note": "Mountain goats climb almost vertical cliffs"
+  },
+  {
+   "id": "pygmyhippo",
+   "band": 4,
+   "desc": "pygmy hippopotamus, small and dark",
+   "names": "pygmy hippo, pygmy hippopotamus, ?hippo",
+   "note": "Pygmy hippos live in West African forests"
+  },
+  {
+   "id": "muntjac",
+   "band": 4,
+   "desc": "muntjac deer with small antlers and tusks",
+   "names": "muntjac, barking deer",
+   "note": "Muntjacs bark like dogs"
+  },
+  {
+   "id": "tanuki",
+   "band": 4,
+   "desc": "raccoon dog (tanuki) with a masked face",
+   "names": "tanuki, raccoon dog",
+   "note": "It's a dog that looks like a raccoon"
+  },
+  {
+   "id": "batearedfox",
+   "band": 4,
+   "desc": "bat-eared fox with huge ears",
+   "names": "bat-eared fox",
+   "note": "It uses its huge ears to hear insects underground"
+  },
+  {
+   "id": "peppercorns",
+   "band": 4,
+   "desc": "pile of black, white, green and pink peppercorns",
+   "names": "peppercorns, black pepper, pepper",
+   "note": "Pepper was once called black gold"
+  },
+  {
+   "id": "lionsmane",
+   "band": 4,
+   "desc": "lion's mane mushroom, white shaggy icicle spines",
+   "names": "lion's mane, lions mane mushroom, pom pom mushroom",
+   "note": "It looks like a white pom pom"
+  },
+  {
+   "id": "waterchestnut",
+   "band": 4,
+   "desc": "water chestnuts, peeled and unpeeled",
+   "names": "water chestnut, water chestnuts",
+   "note": "Water chestnuts grow in marshes"
+  },
+  {
+   "id": "christmastreeworm",
+   "band": 5,
+   "desc": "Christmas tree worms, colourful spiral plumes on coral",
+   "names": "christmas tree worm, tree worm",
+   "note": "They pull in their plumes when scared"
+  },
+  {
+   "id": "saola",
+   "band": 5,
+   "desc": "saola, an antelope-like animal with long straight horns and white face marks",
+   "names": "saola, asian unicorn",
+   "note": "Saola were only discovered in 1992"
+  },
+  {
+   "id": "rulingpen",
+   "band": 5,
+   "desc": "ruling pen, a drafting pen with two steel blades",
+   "names": "ruling pen",
+   "note": "Draftsmen drew ink lines with it"
+  },
+  {
+   "id": "backstaff",
+   "band": 5,
+   "desc": "backstaff, a wooden navigation instrument with arcs and vanes",
+   "names": "backstaff, davis quadrant",
+   "note": "Sailors used it with the sun behind them"
+  },
+  {
+   "id": "chiplog",
+   "band": 6,
+   "desc": "chip log, a wooden quarter-circle on a knotted line on a reel",
+   "names": "chip log, ship log, log line",
+   "note": "It's why ship speed is in knots"
+  },
+  {
+   "id": "daisy",
+   "band": 1,
+   "desc": "white daisy flower with a yellow centre",
+   "names": "daisy, flower",
+   "note": "The name daisy comes from day's eye",
+   "bg": "grey"
+  },
+  {
+   "id": "policecar",
+   "band": 1,
+   "desc": "black and white police car with lights on the roof",
+   "names": "police car, cop car, patrol car",
+   "note": "Police cars got radios in the 1920s"
+  },
+  {
+   "id": "dress",
+   "band": 1,
+   "desc": "red summer dress on a hanger",
+   "names": "dress",
+   "note": "The little black dress was made popular by Coco Chanel in 1926"
+  },
+  {
+   "id": "capebuffalo",
+   "band": 2,
+   "desc": "African Cape buffalo with heavy curved horns",
+   "names": "buffalo, cape buffalo, african buffalo",
+   "note": "Cape buffalo herds will mob lions to protect a calf"
+  },
+  {
+   "id": "gamecontroller",
+   "band": 2,
+   "desc": "black video game controller with buttons and joysticks",
+   "names": "game controller, controller, gamepad",
+   "note": "Early game controllers had just one button"
+  },
+  {
+   "id": "sandcastle",
+   "band": 2,
+   "desc": "sandcastle with towers and a little flag",
+   "names": "sandcastle, sand castle",
+   "note": "The tallest sandcastle was over 20 metres high"
+  },
+  {
+   "id": "smores",
+   "band": 2,
+   "desc": "s'more with toasted marshmallow and chocolate between graham crackers",
+   "names": "s'more, smores, s'mores",
+   "note": "S'more is short for some more"
+  },
+  {
+   "id": "golfclub",
+   "band": 2,
+   "desc": "golf club driver with a golf ball on a tee",
+   "names": "golf club, golf, golf ball, club",
+   "note": "A golf ball has around 300 to 500 dimples"
+  },
+  {
+   "id": "gummybears",
+   "band": 2,
+   "desc": "pile of colourful gummy bears",
+   "names": "gummy bears, gummies, jelly babies",
+   "note": "Gummy bears were invented in Germany in 1922"
+  },
+  {
+   "id": "seagull",
+   "band": 2,
+   "desc": "white and grey seagull standing",
+   "names": "seagull, gull",
+   "note": "Gulls can drink salt water"
+  },
+  {
+   "id": "cicada",
+   "band": 3,
+   "desc": "cicada with clear veined wings",
+   "names": "cicada",
+   "note": "Some cicadas live underground for 17 years",
+   "bg": "grey"
+  },
+  {
+   "id": "cakestand",
+   "band": 3,
+   "desc": "glass cake stand with a domed cover",
+   "names": "cake stand, cake dome",
+   "note": "Cake stands show off cakes",
+   "bg": "grey"
+  },
+  {
+   "id": "synthesizer",
+   "band": 3,
+   "desc": "keyboard synthesizer with knobs and sliders",
+   "names": "synthesizer, synth, keyboard",
+   "note": "Early synthesizers filled whole rooms"
+  },
+  {
+   "id": "sledgehammer",
+   "band": 3,
+   "desc": "sledgehammer with a long handle",
+   "names": "sledgehammer, sledge",
+   "note": "Sledgehammers break concrete and stone"
+  },
+  {
+   "id": "pastrybrush",
+   "band": 3,
+   "desc": "pastry brush with natural bristles",
+   "names": "pastry brush, basting brush, brush",
+   "note": "Used to brush egg wash on pies"
+  },
+  {
+   "id": "cclamp",
+   "band": 3,
+   "desc": "metal C-clamp",
+   "names": "clamp, c-clamp, g-clamp",
+   "note": "Clamps hold pieces while glue dries"
+  },
+  {
+   "id": "vinylrecord",
+   "band": 3,
+   "desc": "black vinyl record with a red label",
+   "names": "vinyl record, record, lp, vinyl",
+   "note": "LPs play at 33 and a third revolutions a minute"
+  },
+  {
+   "id": "cockoftherock",
+   "band": 4,
+   "desc": "Andean cock-of-the-rock, bright orange with a disc crest",
+   "names": "cock-of-the-rock, cock of the rock",
+   "note": "It's Peru's national bird"
+  },
+  {
+   "id": "bowsaw",
+   "band": 4,
+   "desc": "bow saw with a curved metal frame",
+   "names": "bow saw, saw",
+   "note": "It cuts logs and branches"
+  },
+  {
+   "id": "binnacle",
+   "band": 4,
+   "desc": "brass ship's binnacle with a compass inside",
+   "names": "binnacle",
+   "note": "It holds a ship's compass"
+  },
+  {
+   "id": "whetstone",
+   "band": 4,
+   "desc": "rectangular whetstone with a knife",
+   "names": "whetstone, sharpening stone, oilstone",
+   "note": "Whet means to sharpen"
+  },
+  {
+   "id": "africanwilddog",
+   "band": 4,
+   "desc": "African wild dog with a patchy coat and round ears",
+   "names": "african wild dog, painted dog, wild dog",
+   "note": "Wild dogs vote to hunt by sneezing"
+  },
+  {
+   "id": "sugarcane",
+   "band": 4,
+   "desc": "stalks of sugarcane",
+   "names": "sugarcane, sugar cane",
+   "note": "About 80% of the world's sugar comes from cane",
+   "bg": "grey"
+  },
+  {
+   "id": "arapaima",
+   "band": 4,
+   "desc": "arapaima, a huge armoured Amazon fish with a red tail",
+   "names": "arapaima, pirarucu",
+   "note": "Arapaima breathe air at the surface"
+  },
+  {
+   "id": "potto",
+   "band": 5,
+   "desc": "potto, a slow-moving primate with big eyes",
+   "names": "potto",
+   "note": "Pottos have spines on their necks"
+  },
+  {
+   "id": "soundinglead",
+   "band": 5,
+   "desc": "sounding lead weight on a marked rope line",
+   "names": "sounding lead, lead line, sounding line",
+   "note": "Sailors measured water depth with it"
+  },
+  {
+   "id": "singingbirdbox",
+   "band": 5,
+   "desc": "singing bird box, a little gilded box with a tiny mechanical bird",
+   "names": "singing bird box, bird box, automaton",
+   "note": "The bird pops up and sings"
+  },
+  {
+   "id": "rudraveena",
+   "band": 5,
+   "desc": "rudra veena, a long stick zither with two big gourds",
+   "names": "rudra veena, veena, been",
+   "note": "It's one of India's oldest instruments"
+  },
+  {
+   "id": "traverseboard",
+   "band": 6,
+   "desc": "traverse board, a wooden board with pegs and a compass rose",
+   "names": "traverse board",
+   "note": "Sailors pegged the course steered each half hour"
+  },
+  {
+   "id": "ruler",
+   "band": 1,
+   "desc": "30 cm wooden ruler with black markings",
+   "names": "ruler",
+   "note": "Ancient Egyptians measured in cubits, the length of a forearm"
+  },
+  {
+   "id": "door",
+   "band": 1,
+   "desc": "red wooden front door with a brass knocker",
+   "names": "door, front door",
+   "note": "Some doors in Pompeii are 2,000 years old"
+  },
+  {
+   "id": "necktie",
+   "band": 1,
+   "desc": "red silk necktie with diagonal stripes",
+   "names": "tie, necktie",
+   "note": "Neckties grew out of scarves worn by Croatian soldiers in the 1600s"
+  },
+  {
+   "id": "popsicle",
+   "band": 2,
+   "desc": "red ice lolly on a wooden stick",
+   "names": "popsicle, ice lolly, ice pop",
+   "note": "An 11-year-old invented the popsicle by accident in 1905"
+  },
+  {
+   "id": "macaw",
+   "band": 2,
+   "desc": "scarlet macaw with red, yellow and blue feathers",
+   "names": "macaw, scarlet macaw, ?parrot",
+   "note": "Macaws can live for 60 years or more"
+  },
+  {
+   "id": "thermos",
+   "band": 2,
+   "desc": "steel vacuum flask thermos with a cup lid",
+   "names": "thermos, vacuum flask, flask",
+   "note": "James Dewar invented the vacuum flask in 1892"
+  },
+  {
+   "id": "cottoncandy",
+   "band": 2,
+   "desc": "pink cotton candy on a paper cone",
+   "names": "cotton candy, candy floss, fairy floss",
+   "note": "Cotton candy was co-invented by a dentist"
+  },
+  {
+   "id": "scarecrow",
+   "band": 2,
+   "desc": "scarecrow in a straw hat and plaid shirt",
+   "names": "scarecrow",
+   "note": "Scarecrows have guarded fields for 3,000 years"
+  },
+  {
+   "id": "zucchini",
+   "band": 2,
+   "desc": "green zucchini courgette with one sliced",
+   "names": "zucchini, courgette",
+   "note": "A zucchini is technically a fruit",
+   "bg": "grey"
+  },
+  {
+   "id": "microphone",
+   "band": 2,
+   "desc": "silver vintage studio microphone on a stand",
+   "names": "microphone, mic",
+   "note": "The first microphones were for telephones"
+  },
+  {
+   "id": "egret",
+   "band": 3,
+   "desc": "great white egret standing in water",
+   "names": "egret, great egret, heron",
+   "note": "Egret plumes were once used on hats"
+  },
+  {
+   "id": "handplane",
+   "band": 3,
+   "desc": "woodworking hand plane",
+   "names": "plane, hand plane, wood plane",
+   "note": "Planes shave thin curls from wood"
+  },
+  {
+   "id": "plasmaball",
+   "band": 3,
+   "desc": "plasma ball with purple lightning",
+   "names": "plasma ball, plasma globe, plasma lamp",
+   "note": "Touching it pulls the lightning to your fingers"
+  },
+  {
+   "id": "baboon",
+   "band": 3,
+   "desc": "olive baboon sitting",
+   "names": "baboon",
+   "note": "Baboons live in troops of up to 300"
+  },
+  {
+   "id": "humpback",
+   "band": 3,
+   "desc": "humpback whale breaching with long white flippers",
+   "names": "humpback whale, humpback, whale",
+   "note": "Humpback males sing songs that last 20 minutes"
+  },
+  {
+   "id": "osprey",
+   "band": 3,
+   "desc": "osprey flying with a fish in its talons",
+   "names": "osprey, fish hawk",
+   "note": "Ospreys dive feet first to catch fish"
+  },
+  {
+   "id": "fishingrod",
+   "band": 3,
+   "desc": "fishing rod with a reel",
+   "names": "fishing rod, rod, fishing pole",
+   "note": "Fishing reels were used in China 800 years ago"
+  },
+  {
+   "id": "poppypod",
+   "band": 4,
+   "desc": "dried poppy seed pod",
+   "names": "poppy pod, poppy head, poppy",
+   "note": "Poppy seeds come from these pods"
+  },
+  {
+   "id": "ackee",
+   "band": 4,
+   "desc": "ackee fruit, red pods split open showing black seeds and yellow flesh",
+   "names": "ackee, akee",
+   "note": "Ackee and saltfish is Jamaica's national dish"
+  },
+  {
+   "id": "roundbottomflask",
+   "band": 4,
+   "desc": "glass round-bottom flask with orange liquid on a stand",
+   "names": "round-bottom flask, flask, boiling flask",
+   "note": "The round bottom heats evenly",
+   "bg": "grey"
+  },
+  {
+   "id": "bootjack",
+   "band": 4,
+   "desc": "wooden bootjack",
+   "names": "bootjack, boot jack",
+   "note": "It helps you pull off tight boots"
+  },
+  {
+   "id": "parrotfish",
+   "band": 4,
+   "desc": "blue-green parrotfish with a beak",
+   "names": "parrotfish, parrot fish",
+   "note": "Parrotfish poop makes white sand"
+  },
+  {
+   "id": "klipspringer",
+   "band": 4,
+   "desc": "klipspringer, a small antelope standing on rock tips on its hooves",
+   "names": "klipspringer",
+   "note": "Klipspringers walk on the tips of their hooves"
+  },
+  {
+   "id": "glassfloat",
+   "band": 4,
+   "desc": "green glass fishing float in rope netting",
+   "names": "glass float, fishing float, glass fishing float",
+   "note": "Glass floats held up fishing nets",
+   "bg": "grey"
+  },
+  {
+   "id": "dumpylevel",
+   "band": 5,
+   "desc": "surveyor's dumpy level, a telescope on a tripod",
+   "names": "dumpy level, surveyor's level, level",
+   "note": "Surveyors measure heights with it"
+  },
+  {
+   "id": "uakari",
+   "band": 5,
+   "desc": "bald uakari, a monkey with a bright red face",
+   "names": "uakari, red uakari, bald uakari",
+   "note": "A redder face means a healthier monkey"
+  },
+  {
+   "id": "composingstick",
+   "band": 5,
+   "desc": "composing stick with metal type",
+   "names": "composing stick, type stick",
+   "note": "Printers set type letter by letter in it"
+  },
+  {
+   "id": "yarnswift",
+   "band": 5,
+   "desc": "wooden umbrella yarn swift holding a skein",
+   "names": "yarn swift, swift",
+   "note": "It holds yarn while it's wound into balls"
+  },
+  {
+   "id": "tallystick",
+   "band": 6,
+   "desc": "notched wooden tally stick, split in two",
+   "names": "tally stick, tally",
+   "note": "England kept tax records on tally sticks until 1826"
+  },
+  {
+   "id": "toytrain",
+   "band": 1,
+   "desc": "wooden toy train with a red engine and colourful carriages",
+   "names": "toy train, train",
+   "note": "Wooden toy trains have been popular for over 100 years"
+  },
+  {
+   "id": "drumstick",
+   "band": 1,
+   "desc": "golden fried chicken drumstick",
+   "names": "drumstick, chicken leg, fried chicken",
+   "note": "A chicken drumstick is the lower leg"
+  },
+  {
+   "id": "cowboyhat",
+   "band": 1,
+   "desc": "brown leather cowboy hat with a wide brim",
+   "names": "cowboy hat, stetson, hat",
+   "note": "John B. Stetson sold his first cowboy hat in 1865"
+  },
+  {
+   "id": "candyapple",
+   "band": 2,
+   "desc": "shiny red candy apple on a stick",
+   "names": "candy apple, toffee apple",
+   "note": "Candy apples are a fairground favourite"
+  },
+  {
+   "id": "fountainpen",
+   "band": 2,
+   "desc": "black and gold fountain pen with the cap off",
+   "names": "fountain pen, pen",
+   "note": "Fountain pens hold ink inside them"
+  },
+  {
+   "id": "kebab",
+   "band": 2,
+   "desc": "skewer of grilled meat and vegetables",
+   "names": "kebab, kabob, skewer, shish kebab",
+   "note": "Shish means skewer in Turkish"
+  },
+  {
+   "id": "lunchbox",
+   "band": 2,
+   "desc": "metal lunch box with a handle",
+   "names": "lunchbox, lunch box, lunch pail",
+   "note": "Lunchboxes with cartoon characters became popular in the 1950s"
+  },
+  {
+   "id": "spatula",
+   "band": 2,
+   "desc": "kitchen spatula flipper with a black handle",
+   "names": "spatula, turner, flipper",
+   "note": "Spatula comes from a Latin word for a flat piece of wood"
+  },
+  {
+   "id": "parkbench",
+   "band": 2,
+   "desc": "green wooden park bench with iron legs",
+   "names": "bench, park bench",
+   "note": "Many park benches carry a little memorial plaque"
+  },
+  {
+   "id": "dumbbell",
+   "band": 2,
+   "desc": "pair of black hexagonal dumbbells",
+   "names": "dumbbell, dumbbells, weights",
+   "note": "Dumbbells may be named after bell-ringing practice"
+  },
+  {
+   "id": "windchimes",
+   "band": 3,
+   "desc": "metal wind chimes hanging",
+   "names": "wind chimes, chimes",
+   "note": "Wind chimes are thousands of years old"
+  },
+  {
+   "id": "millipede",
+   "band": 3,
+   "desc": "long dark millipede curled slightly",
+   "names": "millipede",
+   "note": "Most millipedes have fewer than 400 legs"
+  },
+  {
+   "id": "pruningshears",
+   "band": 3,
+   "desc": "pruning shears with red handles",
+   "names": "pruning shears, secateurs, shears, pruners",
+   "note": "Used to trim plants"
+  },
+  {
+   "id": "chipmunk",
+   "band": 3,
+   "desc": "chipmunk with stripes and cheeks full of nuts",
+   "names": "chipmunk",
+   "note": "Chipmunks carry food in stretchy cheek pouches"
+  },
+  {
+   "id": "electricguitar",
+   "band": 3,
+   "desc": "red electric guitar",
+   "names": "electric guitar, guitar",
+   "note": "The solid-body electric guitar came in the 1950s"
+  },
+  {
+   "id": "alligator",
+   "band": 3,
+   "desc": "American alligator lying side view",
+   "names": "alligator, gator, ?crocodile",
+   "note": "Alligators have a wide U-shaped snout"
+  },
+  {
+   "id": "lorikeet",
+   "band": 3,
+   "desc": "rainbow lorikeet with a blue head and orange chest",
+   "names": "lorikeet, rainbow lorikeet",
+   "note": "Lorikeets have brush-tipped tongues for nectar"
+  },
+  {
+   "id": "blockandtackle",
+   "band": 4,
+   "desc": "wooden block and tackle with rope",
+   "names": "block and tackle, pulley",
+   "note": "Several pulleys make lifting easier"
+  },
+  {
+   "id": "darningmushroom",
+   "band": 4,
+   "desc": "wooden darning mushroom with a sock on it",
+   "names": "darning mushroom, darning egg",
+   "note": "It stretches socks for mending"
+  },
+  {
+   "id": "lobstertrap",
+   "band": 4,
+   "desc": "wooden lobster trap",
+   "names": "lobster trap, lobster pot, creel",
+   "note": "Lobsters can crawl in but not out"
+  },
+  {
+   "id": "genet",
+   "band": 4,
+   "desc": "common genet, a slender spotted cat-like animal with a ringed tail",
+   "names": "genet",
+   "note": "Genets are related to mongooses"
+  },
+  {
+   "id": "bambooshoot",
+   "band": 4,
+   "desc": "bamboo shoot, cone-shaped with brown sheaths, one cut",
+   "names": "bamboo shoot, bamboo shoots",
+   "note": "Some bamboo grows almost a metre a day"
+  },
+  {
+   "id": "braceandbit",
+   "band": 4,
+   "desc": "brace and bit hand drill with a cranked handle",
+   "names": "brace and bit, brace, hand brace",
+   "note": "It drills big holes by hand"
+  },
+  {
+   "id": "carpetbeater",
+   "band": 4,
+   "desc": "woven rattan carpet beater",
+   "names": "carpet beater, rug beater",
+   "note": "It beats dust out of hanging rugs"
+  },
+  {
+   "id": "balafon",
+   "band": 5,
+   "desc": "balafon, a West African wooden xylophone with gourds underneath",
+   "names": "balafon",
+   "note": "Gourds under the keys make it resonate"
+  },
+  {
+   "id": "kippsapparatus",
+   "band": 5,
+   "desc": "Kipp's apparatus, a glass apparatus of three stacked bulbs",
+   "names": "kipp's apparatus, kipp generator",
+   "note": "It makes small amounts of gas on demand",
+   "bg": "grey"
+  },
+  {
+   "id": "uilleannpipes",
+   "band": 5,
+   "desc": "uilleann pipes, Irish bagpipes pumped with a bellows under the arm",
+   "names": "uilleann pipes, irish pipes, ?bagpipes",
+   "note": "They're pumped with the elbow, not the mouth"
+  },
+  {
+   "id": "frilledshark",
+   "band": 5,
+   "desc": "frilled shark, an eel-like shark with frilly gills",
+   "names": "frilled shark",
+   "note": "It's called a living fossil"
+  },
+  {
+   "id": "lucet",
+   "band": 6,
+   "desc": "lucet, a small lyre-shaped wooden tool for braiding cord",
+   "names": "lucet",
+   "note": "Lucets were used by Vikings to make cords"
+  },
+  {
+   "id": "cantaloupe",
+   "band": 1,
+   "desc": "cantaloupe melon, whole with netted skin, plus a cut wedge showing orange flesh",
+   "names": "cantaloupe, melon, rockmelon",
+   "note": "Cantaloupes are named after a papal villa near Rome"
+  },
+  {
+   "id": "cruiseship",
+   "band": 1,
+   "desc": "big white cruise ship side view",
+   "names": "cruise ship, ship, ocean liner",
+   "note": "The biggest cruise ships carry over 6,000 passengers"
+  },
+  {
+   "id": "oaktree",
+   "band": 1,
+   "desc": "big green oak tree",
+   "names": "oak tree, tree, oak",
+   "note": "An oak can live for over 1,000 years",
+   "bg": "grey"
+  },
+  {
+   "id": "boxinggloves",
+   "band": 2,
+   "desc": "pair of red boxing gloves",
+   "names": "boxing gloves, gloves",
+   "note": "Boxing gloves were made compulsory in 1867"
+  },
+  {
+   "id": "remotecontrol",
+   "band": 2,
+   "desc": "black TV remote control",
+   "names": "remote control, remote, tv remote",
+   "note": "The first TV remote, in 1950, was connected by a wire"
+  },
+  {
+   "id": "moth",
+   "band": 2,
+   "desc": "brown and cream moth with wings spread",
+   "names": "moth",
+   "note": "There are about ten times more kinds of moth than butterfly"
+  },
+  {
+   "id": "springrolls",
+   "band": 2,
+   "desc": "plate of golden fried spring rolls",
+   "names": "spring rolls, egg rolls, spring roll",
+   "note": "Spring rolls are eaten for the spring festival in China"
+  },
+  {
+   "id": "barn",
+   "band": 2,
+   "desc": "red wooden barn with white trim",
+   "names": "barn",
+   "note": "Barns were painted red with a mix of rust and milk"
+  },
+  {
+   "id": "dollhouse",
+   "band": 2,
+   "desc": "wooden dollhouse with open front showing rooms",
+   "names": "dollhouse, doll's house",
+   "note": "Queen Mary's Dolls' House has working electric lights"
+  },
+  {
+   "id": "goose",
+   "band": 2,
+   "desc": "grey Canada goose standing, black neck and white chin strap",
+   "names": "goose, canada goose",
+   "note": "Geese fly in a V shape to save energy"
+  },
+  {
+   "id": "standmixer",
+   "band": 3,
+   "desc": "red stand mixer with a bowl",
+   "names": "stand mixer, mixer, food mixer",
+   "note": "Stand mixers were first sold for home kitchens in 1919"
+  },
+  {
+   "id": "wildboar",
+   "band": 3,
+   "desc": "wild boar with tusks and bristly coat",
+   "names": "wild boar, boar, wild pig",
+   "note": "Wild boar piglets have stripes"
+  },
+  {
+   "id": "roadrunner",
+   "band": 3,
+   "desc": "greater roadrunner running",
+   "names": "roadrunner",
+   "note": "Roadrunners can run at 30 km/h"
+  },
+  {
+   "id": "carabiner",
+   "band": 3,
+   "desc": "aluminium carabiner clip",
+   "names": "carabiner, karabiner",
+   "note": "Climbers clip ropes with carabiners"
+  },
+  {
+   "id": "wildebeest",
+   "band": 3,
+   "desc": "blue wildebeest with curved horns and a beard",
+   "names": "wildebeest, gnu",
+   "note": "Over a million wildebeest migrate each year"
+  },
+  {
+   "id": "treefrog",
+   "band": 3,
+   "desc": "red-eyed tree frog on a leaf",
+   "names": "tree frog, red-eyed tree frog, frog",
+   "note": "Its red eyes startle predators",
+   "bg": "grey"
+  },
+  {
+   "id": "teainfuser",
+   "band": 3,
+   "desc": "silver mesh tea infuser ball on a chain",
+   "names": "tea infuser, tea ball, tea strainer",
+   "note": "It holds loose tea leaves while they steep"
+  },
+  {
+   "id": "motmot",
+   "band": 4,
+   "desc": "motmot with a racket-shaped tail",
+   "names": "motmot",
+   "note": "Motmots swing their tails like a pendulum"
+  },
+  {
+   "id": "shavingbrush",
+   "band": 4,
+   "desc": "shaving brush with a bowl of lather",
+   "names": "shaving brush",
+   "note": "The best brushes are made of badger hair"
+  },
+  {
+   "id": "straightrazor",
+   "band": 4,
+   "desc": "open straight razor with a bone handle",
+   "names": "straight razor, cut-throat razor, razor",
+   "note": "Barbers used straight razors for centuries"
+  },
+  {
+   "id": "turaco",
+   "band": 4,
+   "desc": "green turaco with a red crest",
+   "names": "turaco",
+   "note": "Turacos have a unique green pigment called turacoverdin",
+   "bg": "grey"
+  },
+  {
+   "id": "sturgeon",
+   "band": 4,
+   "desc": "sturgeon with rows of bony plates and a long snout",
+   "names": "sturgeon",
+   "note": "Caviar comes from sturgeon eggs"
+  },
+  {
+   "id": "shoehorn",
+   "band": 4,
+   "desc": "brass shoehorn",
+   "names": "shoehorn, shoe horn",
+   "note": "Early shoehorns were made of animal horn"
+  },
+  {
+   "id": "napacabbage",
+   "band": 4,
+   "desc": "napa cabbage, long pale green leafy head",
+   "names": "napa cabbage, chinese cabbage, wombok",
+   "note": "Kimchi is often made from napa cabbage",
+   "bg": "grey"
+  },
+  {
+   "id": "hulusi",
+   "band": 5,
+   "desc": "hulusi, a Chinese gourd flute with bamboo pipes",
+   "names": "hulusi, cucurbit flute, gourd flute",
+   "note": "The hulusi comes from Yunnan in China"
+  },
+  {
+   "id": "kinora",
+   "band": 5,
+   "desc": "kinora viewer, a hand-cranked flip-book movie viewer",
+   "names": "kinora, mutoscope",
+   "note": "It showed short movies as flip books"
+  },
+  {
+   "id": "ellipsograph",
+   "band": 5,
+   "desc": "brass ellipsograph, a drawing tool for ovals",
+   "names": "ellipsograph, trammel of archimedes",
+   "note": "It draws perfect ellipses"
+  },
+  {
+   "id": "kamancheh",
+   "band": 5,
+   "desc": "kamancheh, a Persian spike fiddle with a round body",
+   "names": "kamancheh, kamanche",
+   "note": "It's played upright on a spike"
+  },
+  {
+   "id": "gofferingiron",
+   "band": 6,
+   "desc": "goffering iron, a cylinder iron on a stand for pleating ruffs",
+   "names": "goffering iron, goffering tongs",
+   "note": "It pressed frills into collars"
+  },
+  {
+   "id": "baseballglove",
+   "band": 1,
+   "desc": "brown leather baseball glove with a white baseball",
+   "names": "baseball glove, baseball mitt, mitt, glove",
+   "note": "Early baseball players caught with bare hands"
+  },
+  {
+   "id": "pillow",
+   "band": 1,
+   "desc": "white fluffy pillow",
+   "names": "pillow, cushion",
+   "note": "Ancient Egyptians used stone pillows"
+  },
+  {
+   "id": "rooster",
+   "band": 1,
+   "desc": "rooster with a red comb and colourful tail feathers, standing side view",
+   "names": "rooster, cockerel, cock, ?chicken",
+   "note": "A rooster's crow can be as loud as a chainsaw"
+  },
+  {
+   "id": "brownie",
+   "band": 2,
+   "desc": "chocolate brownies cut in squares",
+   "names": "brownie, brownies",
+   "note": "Brownies first appeared in a cookbook in 1896"
+  },
+  {
+   "id": "grapefruit",
+   "band": 2,
+   "desc": "pink grapefruit, whole and a cut half",
+   "names": "grapefruit",
+   "note": "Grapefruit grows in clusters like grapes"
+  },
+  {
+   "id": "baseballbat",
+   "band": 2,
+   "desc": "wooden baseball bat",
+   "names": "baseball bat, bat",
+   "note": "Baseball bats are usually made of ash or maple"
+  },
+  {
+   "id": "jaguar",
+   "band": 2,
+   "desc": "jaguar walking, golden coat with rosette spots",
+   "names": "jaguar",
+   "note": "Jaguars have the strongest bite of any big cat for their size"
+  },
+  {
+   "id": "treehouse",
+   "band": 2,
+   "desc": "wooden treehouse in a tree with a ladder",
+   "names": "treehouse, tree house",
+   "note": "Some treehouses have plumbing and electricity",
+   "bg": "grey"
+  },
+  {
+   "id": "nachos",
+   "band": 2,
+   "desc": "plate of nachos with melted cheese, jalapeños and salsa",
+   "names": "nachos",
+   "note": "Nachos were invented in Mexico in 1943 by Ignacio 'Nacho' Anaya"
+  },
+  {
+   "id": "hulahoop",
+   "band": 2,
+   "desc": "colourful plastic hula hoop",
+   "names": "hula hoop, hoop",
+   "note": "Hula hoops sold 25 million in four months in 1958"
+  },
+  {
+   "id": "vibraphone",
+   "band": 3,
+   "desc": "vibraphone with metal bars and spinning tubes underneath",
+   "names": "vibraphone, vibes",
+   "note": "Its motorised discs give the shimmering vibrato"
+  },
+  {
+   "id": "prairiedog",
+   "band": 3,
+   "desc": "prairie dog standing up on its hind legs",
+   "names": "prairie dog",
+   "note": "Prairie dogs greet each other with a kiss"
+  },
+  {
+   "id": "tasmaniandevil",
+   "band": 3,
+   "desc": "Tasmanian devil, black with a white chest stripe, mouth open",
+   "names": "tasmanian devil, devil",
+   "note": "Its scream earned it the name devil"
+  },
+  {
+   "id": "pipingbag",
+   "band": 3,
+   "desc": "piping bag with star nozzle squeezing icing",
+   "names": "piping bag, icing bag",
+   "note": "Bakers decorate cakes with piping bags"
+  },
+  {
+   "id": "koi",
+   "band": 3,
+   "desc": "orange and white koi carp",
+   "names": "koi, koi carp, carp",
+   "note": "Some koi live over 200 years"
+  },
+  {
+   "id": "cajon",
+   "band": 3,
+   "desc": "wooden box drum cajon",
+   "names": "cajon, cajón, box drum",
+   "note": "You play a cajon by sitting on it"
+  },
+  {
+   "id": "arcticfox",
+   "band": 3,
+   "desc": "white arctic fox in winter coat",
+   "names": "arctic fox, snow fox, white fox",
+   "note": "Arctic foxes turn brown in summer"
+  },
+  {
+   "id": "markinggauge",
+   "band": 4,
+   "desc": "wooden marking gauge with a sliding fence",
+   "names": "marking gauge, scribing gauge",
+   "note": "Woodworkers scribe lines with it"
+  },
+  {
+   "id": "frogfish",
+   "band": 4,
+   "desc": "warty orange frogfish",
+   "names": "frogfish, anglerfish",
+   "note": "Frogfish walk on their fins"
+  },
+  {
+   "id": "chanterelle",
+   "band": 4,
+   "desc": "golden chanterelle mushrooms",
+   "names": "chanterelle, chanterelles, girolle",
+   "note": "Chanterelles smell like apricots"
+  },
+  {
+   "id": "archerfish",
+   "band": 4,
+   "desc": "archerfish spitting a jet of water",
+   "names": "archerfish, archer fish",
+   "note": "It shoots insects down with water"
+  },
+  {
+   "id": "manul",
+   "band": 4,
+   "desc": "Pallas's cat (manul), a fluffy grey wild cat with round pupils",
+   "names": "manul, pallas's cat, pallas cat",
+   "note": "Manuls have round pupils, unlike house cats"
+  },
+  {
+   "id": "spectroscope",
+   "band": 4,
+   "desc": "brass spectroscope with a prism and eyepieces",
+   "names": "spectroscope",
+   "note": "It splits light into colours to find elements"
+  },
+  {
+   "id": "morel",
+   "band": 4,
+   "desc": "morel mushrooms with honeycomb caps",
+   "names": "morel, morels, morel mushroom",
+   "note": "Morels are prized by mushroom hunters"
+  },
+  {
+   "id": "swageblock",
+   "band": 5,
+   "desc": "swage block, a heavy iron block with holes and grooves",
+   "names": "swage block",
+   "note": "Blacksmiths shape hot metal on it"
+  },
+  {
+   "id": "cittern",
+   "band": 5,
+   "desc": "cittern, a Renaissance flat-backed string instrument",
+   "names": "cittern",
+   "note": "It was the guitar of the Renaissance"
+  },
+  {
+   "id": "waywiser",
+   "band": 5,
+   "desc": "waywiser, an antique measuring wheel with a dial",
+   "names": "waywiser, measuring wheel, trundle wheel, odometer",
+   "note": "It counts distance as you push it"
+  },
+  {
+   "id": "yeticrab",
+   "band": 5,
+   "desc": "yeti crab, a white crab with furry claws",
+   "names": "yeti crab, kiwa",
+   "note": "It farms bacteria on its hairy claws"
+  },
+  {
+   "id": "pouncepot",
+   "band": 6,
+   "desc": "pounce pot, a little pot with a pierced top for dusting paper",
+   "names": "pounce pot, pounce shaker",
+   "note": "Powder dried ink before blotting paper"
+  },
+  {
+   "id": "soupbowl",
+   "band": 1,
+   "desc": "bowl of tomato soup with a spoon",
+   "names": "soup, bowl of soup, tomato soup",
+   "note": "Soup is one of the oldest cooked foods"
+  },
+  {
+   "id": "waterbottle",
+   "band": 1,
+   "desc": "blue reusable metal water bottle with a cap",
+   "names": "water bottle, bottle, flask",
+   "note": "Staying hydrated helps your brain work better"
+  },
+  {
+   "id": "peapod",
+   "band": 1,
+   "desc": "open green pea pod showing peas",
+   "names": "peas, pea pod, pea",
+   "note": "Gregor Mendel discovered genetics with pea plants",
+   "bg": "grey"
+  },
+  {
+   "id": "canopener",
+   "band": 2,
+   "desc": "silver manual can opener with red handles",
+   "names": "can opener, tin opener",
+   "note": "Cans were invented about 50 years before the can opener"
+  },
+  {
+   "id": "lasagna",
+   "band": 2,
+   "desc": "slice of lasagne showing layers of pasta, sauce and cheese",
+   "names": "lasagna, lasagne",
+   "note": "Lasagne is one of the oldest kinds of pasta"
+  },
+  {
+   "id": "thumbtack",
+   "band": 2,
+   "desc": "handful of colourful push pins",
+   "names": "thumbtack, push pin, drawing pin",
+   "note": "Drawing pins were invented in Germany around 1900"
+  },
+  {
+   "id": "oyster",
+   "band": 2,
+   "desc": "open oyster shell with a pearl inside",
+   "names": "oyster, pearl",
+   "note": "Oysters make pearls around bits of grit"
+  },
+  {
+   "id": "beachball",
+   "band": 2,
+   "desc": "inflatable striped beach ball",
+   "names": "beach ball, ball",
+   "note": "Beach balls became popular in the 1960s"
+  },
+  {
+   "id": "apricot",
+   "band": 2,
+   "desc": "ripe orange apricots, one cut in half showing the stone",
+   "names": "apricot",
+   "note": "Apricots were first grown in China and Central Asia"
+  },
+  {
+   "id": "cardinal",
+   "band": 2,
+   "desc": "bright red northern cardinal on a twig",
+   "names": "cardinal, red cardinal, redbird",
+   "note": "Seven US states have the cardinal as their state bird"
+  },
+  {
+   "id": "mallet",
+   "band": 3,
+   "desc": "wooden mallet",
+   "names": "mallet",
+   "note": "Woodworkers use mallets to strike chisels"
+  },
+  {
+   "id": "slowcooker",
+   "band": 3,
+   "desc": "slow cooker crock pot with a glass lid",
+   "names": "slow cooker, crock pot, crockpot",
+   "note": "Slow cookers were first made for cooking beans"
+  },
+  {
+   "id": "cormorant",
+   "band": 3,
+   "desc": "black cormorant drying its wings",
+   "names": "cormorant",
+   "note": "Cormorants dry their wings after diving"
+  },
+  {
+   "id": "braincoral",
+   "band": 3,
+   "desc": "round brain coral with winding grooves",
+   "names": "brain coral, coral",
+   "note": "Brain coral can live 900 years"
+  },
+  {
+   "id": "stagbeetle",
+   "band": 3,
+   "desc": "stag beetle with big antler-like jaws",
+   "names": "stag beetle, beetle",
+   "note": "Males fight with their huge jaws"
+  },
+  {
+   "id": "bugle",
+   "band": 3,
+   "desc": "brass bugle with no valves",
+   "names": "bugle",
+   "note": "The bugle plays only a few notes, used for military calls"
+  },
+  {
+   "id": "handbells",
+   "band": 3,
+   "desc": "set of brass handbells",
+   "names": "handbells, bells, hand bells",
+   "note": "Handbell choirs ring one note per bell"
+  },
+  {
+   "id": "shipsbell",
+   "band": 4,
+   "desc": "polished brass ship's bell",
+   "names": "ship's bell, ships bell, bell",
+   "note": "Ship's bells mark half-hours of a watch"
+  },
+  {
+   "id": "nakedmolerat",
+   "band": 4,
+   "desc": "naked mole rat, wrinkled pink and hairless with big teeth",
+   "names": "naked mole rat, mole rat",
+   "note": "They hardly feel pain and rarely get cancer"
+  },
+  {
+   "id": "waxwing",
+   "band": 4,
+   "desc": "cedar waxwing with a crest and black mask",
+   "names": "waxwing, cedar waxwing",
+   "note": "Waxwings can get drunk on fermented berries"
+  },
+  {
+   "id": "dewarflask",
+   "band": 4,
+   "desc": "silver lab Dewar flask with steam",
+   "names": "dewar flask, dewar, liquid nitrogen flask",
+   "note": "It keeps liquid nitrogen cold"
+  },
+  {
+   "id": "radiometer",
+   "band": 4,
+   "desc": "Crookes radiometer, a glass bulb with spinning black and white vanes",
+   "names": "radiometer, crookes radiometer, light mill",
+   "note": "Light makes its vanes spin",
+   "bg": "grey"
+  },
+  {
+   "id": "dressform",
+   "band": 4,
+   "desc": "tailor's dress form mannequin on a stand",
+   "names": "dress form, mannequin, tailor's dummy",
+   "note": "Tailors fit clothes on it"
+  },
+  {
+   "id": "copingsaw",
+   "band": 4,
+   "desc": "coping saw with a thin blade in a U frame",
+   "names": "coping saw, saw",
+   "note": "It cuts curves in wood"
+  },
+  {
+   "id": "daguerreotypecamera",
+   "band": 5,
+   "desc": "daguerreotype camera, a wooden box camera with a brass lens",
+   "names": "daguerreotype camera, camera",
+   "note": "The first photos took minutes to expose"
+  },
+  {
+   "id": "writingslope",
+   "band": 5,
+   "desc": "wooden writing slope, a portable writing box opened",
+   "names": "writing slope, writing box, lap desk",
+   "note": "Travellers used it as a desk"
+  },
+  {
+   "id": "barreleye",
+   "band": 5,
+   "desc": "barreleye fish with a clear head and green eyes",
+   "names": "barreleye, spookfish",
+   "note": "Its eyes look up through a see-through head"
+  },
+  {
+   "id": "damaru",
+   "band": 5,
+   "desc": "damaru, a small hourglass-shaped drum with beads on strings",
+   "names": "damaru",
+   "note": "The god Shiva plays the damaru"
+  },
+  {
+   "id": "kamal",
+   "band": 6,
+   "desc": "kamal, a wooden card on a knotted string for star navigation",
+   "names": "kamal",
+   "note": "Arab sailors measured the Pole Star's height with it"
+  }
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "date": "2027-01-06",
+ "items": [
+  {
+   "id": "baseballglove",
+   "band": 1,
+   "desc": "brown leather baseball glove with a white baseball",
+   "names": "baseball glove, baseball mitt, mitt, glove",
+   "note": "Early baseball players caught with bare hands"
+  },
+  {
+   "id": "pillow",
+   "band": 1,
+   "desc": "white fluffy pillow",
+   "names": "pillow, cushion",
+   "note": "Ancient Egyptians used stone pillows"
+  },
+  {
+   "id": "rooster",
+   "band": 1,
+   "desc": "rooster with a red comb and colourful tail feathers, standing side view",
+   "names": "rooster, cockerel, cock, ?chicken",
+   "note": "A rooster's crow can be as loud as a chainsaw"
+  },
+  {
+   "id": "brownie",
+   "band": 2,
+   "desc": "chocolate brownies cut in squares",
+   "names": "brownie, brownies",
+   "note": "Brownies first appeared in a cookbook in 1896"
+  },
+  {
+   "id": "grapefruit",
+   "band": 2,
+   "desc": "pink grapefruit, whole and a cut half",
+   "names": "grapefruit",
+   "note": "Grapefruit grows in clusters like grapes"
+  },
+  {
+   "id": "baseballbat",
+   "band": 2,
+   "desc": "wooden baseball bat",
+   "names": "baseball bat, bat",
+   "note": "Baseball bats are usually made of ash or maple"
+  },
+  {
+   "id": "jaguar",
+   "band": 2,
+   "desc": "jaguar walking, golden coat with rosette spots",
+   "names": "jaguar",
+   "note": "Jaguars have the strongest bite of any big cat for their size"
+  },
+  {
+   "id": "treehouse",
+   "band": 2,
+   "desc": "wooden treehouse in a tree with a ladder",
+   "names": "treehouse, tree house",
+   "note": "Some treehouses have plumbing and electricity",
+   "bg": "grey"
+  },
+  {
+   "id": "nachos",
+   "band": 2,
+   "desc": "plate of nachos with melted cheese, jalapeños and salsa",
+   "names": "nachos",
+   "note": "Nachos were invented in Mexico in 1943 by Ignacio 'Nacho' Anaya"
+  },
+  {
+   "id": "hulahoop",
+   "band": 2,
+   "desc": "colourful plastic hula hoop",
+   "names": "hula hoop, hoop",
+   "note": "Hula hoops sold 25 million in four months in 1958"
+  },
+  {
+   "id": "vibraphone",
+   "band": 3,
+   "desc": "vibraphone with metal bars and spinning tubes underneath",
+   "names": "vibraphone, vibes",
+   "note": "Its motorised discs give the shimmering vibrato"
+  },
+  {
+   "id": "prairiedog",
+   "band": 3,
+   "desc": "prairie dog standing up on its hind legs",
+   "names": "prairie dog",
+   "note": "Prairie dogs greet each other with a kiss"
+  },
+  {
+   "id": "tasmaniandevil",
+   "band": 3,
+   "desc": "Tasmanian devil, black with a white chest stripe, mouth open",
+   "names": "tasmanian devil, devil",
+   "note": "Its scream earned it the name devil"
+  },
+  {
+   "id": "pipingbag",
+   "band": 3,
+   "desc": "piping bag with star nozzle squeezing icing",
+   "names": "piping bag, icing bag",
+   "note": "Bakers decorate cakes with piping bags"
+  },
+  {
+   "id": "koi",
+   "band": 3,
+   "desc": "orange and white koi carp",
+   "names": "koi, koi carp, carp",
+   "note": "Some koi live over 200 years"
+  },
+  {
+   "id": "cajon",
+   "band": 3,
+   "desc": "wooden box drum cajon",
+   "names": "cajon, cajón, box drum",
+   "note": "You play a cajon by sitting on it"
+  },
+  {
+   "id": "arcticfox",
+   "band": 3,
+   "desc": "white arctic fox in winter coat",
+   "names": "arctic fox, snow fox, white fox",
+   "note": "Arctic foxes turn brown in summer"
+  },
+  {
+   "id": "markinggauge",
+   "band": 4,
+   "desc": "wooden marking gauge with a sliding fence",
+   "names": "marking gauge, scribing gauge",
+   "note": "Woodworkers scribe lines with it"
+  },
+  {
+   "id": "frogfish",
+   "band": 4,
+   "desc": "warty orange frogfish",
+   "names": "frogfish, anglerfish",
+   "note": "Frogfish walk on their fins"
+  },
+  {
+   "id": "chanterelle",
+   "band": 4,
+   "desc": "golden chanterelle mushrooms",
+   "names": "chanterelle, chanterelles, girolle",
+   "note": "Chanterelles smell like apricots"
+  },
+  {
+   "id": "archerfish",
+   "band": 4,
+   "desc": "archerfish spitting a jet of water",
+   "names": "archerfish, archer fish",
+   "note": "It shoots insects down with water"
+  },
+  {
+   "id": "manul",
+   "band": 4,
+   "desc": "Pallas's cat (manul), a fluffy grey wild cat with round pupils",
+   "names": "manul, pallas's cat, pallas cat",
+   "note": "Manuls have round pupils, unlike house cats"
+  },
+  {
+   "id": "spectroscope",
+   "band": 4,
+   "desc": "brass spectroscope with a prism and eyepieces",
+   "names": "spectroscope",
+   "note": "It splits light into colours to find elements"
+  },
+  {
+   "id": "morel",
+   "band": 4,
+   "desc": "morel mushrooms with honeycomb caps",
+   "names": "morel, morels, morel mushroom",
+   "note": "Morels are prized by mushroom hunters"
+  },
+  {
+   "id": "swageblock",
+   "band": 5,
+   "desc": "swage block, a heavy iron block with holes and grooves",
+   "names": "swage block",
+   "note": "Blacksmiths shape hot metal on it"
+  },
+  {
+   "id": "cittern",
+   "band": 5,
+   "desc": "cittern, a Renaissance flat-backed string instrument",
+   "names": "cittern",
+   "note": "It was the guitar of the Renaissance"
+  },
+  {
+   "id": "waywiser",
+   "band": 5,
+   "desc": "waywiser, an antique measuring wheel with a dial",
+   "names": "waywiser, measuring wheel, trundle wheel, odometer",
+   "note": "It counts distance as you push it"
+  },
+  {
+   "id": "yeticrab",
+   "band": 5,
+   "desc": "yeti crab, a white crab with furry claws",
+   "names": "yeti crab, kiwa",
+   "note": "It farms bacteria on its hairy claws"
+  },
+  {
+   "id": "pouncepot",
+   "band": 6,
+   "desc": "pounce pot, a little pot with a pierced top for dusting paper",
+   "names": "pounce pot, pounce shaker",
+   "note": "Powder dried ink before blotting paper"
+  }
+ ]
+}

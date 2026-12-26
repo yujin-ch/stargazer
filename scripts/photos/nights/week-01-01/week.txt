@@ -1,0 +1,204 @@
+# date | band (1 Moon 2 Planet 3 Comet 4 Nebula 5 Black Hole 6 Singularity) | id | what to draw | names | note | bg
+2027-01-01|1|jeans|pair of blue denim jeans folded neatly|jeans, denim, trousers, pants|Levi Strauss and Jacob Davis patented riveted jeans in 1873|
+2027-01-01|1|lime|green lime, whole and a cut half|lime|British sailors ate limes to prevent scurvy, earning the name limeys|grey
+2027-01-01|1|picnicbasket|wicker picnic basket with a red checked cloth|picnic basket, basket, hamper|Picnic comes from the French pique-nique|
+2027-01-01|2|cabbage|round green cabbage|cabbage|Sauerkraut is fermented cabbage|grey
+2027-01-01|2|surfboard|long white and blue surfboard|surfboard, surf board|Surfing comes from ancient Hawaii|
+2027-01-01|2|ovenmitt|red quilted oven mitt|oven mitt, oven glove, mitt|Oven mitts protect your hands from hot pans|
+2027-01-01|2|notebook|spiral notebook with a red cover and a pen|notebook, spiral notebook, notepad|Spiral binding was invented in the 1920s|
+2027-01-01|2|castle|stone castle with towers and a drawbridge|castle|Some castles had walls 6 metres thick|
+2027-01-01|2|wishingwell|stone wishing well with a little roof and bucket|wishing well, well|People toss coins in wells for luck|
+2027-01-01|2|toad|brown warty common toad sitting|toad|Touching a toad does not give you warts|
+2027-01-01|3|goldfinch|American goldfinch, bright yellow with black wings|goldfinch|Goldfinches eat mostly seeds|
+2027-01-01|3|piranha|red-bellied piranha with sharp teeth|piranha|Piranhas are mostly scavengers|
+2027-01-01|3|opossum|Virginia opossum, grey with a pink nose and bare tail|opossum, possum|Opossums play dead when threatened|
+2027-01-01|3|angelfish|freshwater angelfish with tall striped fins|angelfish, angel fish|Angelfish come from the Amazon|
+2027-01-01|3|snowyowl|white snowy owl with yellow eyes|snowy owl, owl|Snowy owls hunt in daylight|
+2027-01-01|3|eggslicer|egg slicer with wires over a hard-boiled egg|egg slicer|It cuts a boiled egg into neat slices|
+2027-01-01|3|mountaingoat|white mountain goat with short black horns on a rock|mountain goat, goat|Mountain goats climb almost vertical cliffs|
+2027-01-01|4|pygmyhippo|pygmy hippopotamus, small and dark|pygmy hippo, pygmy hippopotamus, ?hippo|Pygmy hippos live in West African forests|
+2027-01-01|4|muntjac|muntjac deer with small antlers and tusks|muntjac, barking deer|Muntjacs bark like dogs|
+2027-01-01|4|tanuki|raccoon dog (tanuki) with a masked face|tanuki, raccoon dog|It's a dog that looks like a raccoon|
+2027-01-01|4|batearedfox|bat-eared fox with huge ears|bat-eared fox|It uses its huge ears to hear insects underground|
+2027-01-01|4|peppercorns|pile of black, white, green and pink peppercorns|peppercorns, black pepper, pepper|Pepper was once called black gold|
+2027-01-01|4|lionsmane|lion's mane mushroom, white shaggy icicle spines|lion's mane, lions mane mushroom, pom pom mushroom|It looks like a white pom pom|
+2027-01-01|4|waterchestnut|water chestnuts, peeled and unpeeled|water chestnut, water chestnuts|Water chestnuts grow in marshes|
+2027-01-01|5|christmastreeworm|Christmas tree worms, colourful spiral plumes on coral|christmas tree worm, tree worm|They pull in their plumes when scared|
+2027-01-01|5|saola|saola, an antelope-like animal with long straight horns and white face marks|saola, asian unicorn|Saola were only discovered in 1992|
+2027-01-01|5|rulingpen|ruling pen, a drafting pen with two steel blades|ruling pen|Draftsmen drew ink lines with it|
+2027-01-01|5|backstaff|backstaff, a wooden navigation instrument with arcs and vanes|backstaff, davis quadrant|Sailors used it with the sun behind them|
+2027-01-01|6|chiplog|chip log, a wooden quarter-circle on a knotted line on a reel|chip log, ship log, log line|It's why ship speed is in knots|
+2027-01-02|1|daisy|white daisy flower with a yellow centre|daisy, flower|The name daisy comes from day's eye|grey
+2027-01-02|1|policecar|black and white police car with lights on the roof|police car, cop car, patrol car|Police cars got radios in the 1920s|
+2027-01-02|1|dress|red summer dress on a hanger|dress|The little black dress was made popular by Coco Chanel in 1926|
+2027-01-02|2|capebuffalo|African Cape buffalo with heavy curved horns|buffalo, cape buffalo, african buffalo|Cape buffalo herds will mob lions to protect a calf|
+2027-01-02|2|gamecontroller|black video game controller with buttons and joysticks|game controller, controller, gamepad|Early game controllers had just one button|
+2027-01-02|2|sandcastle|sandcastle with towers and a little flag|sandcastle, sand castle|The tallest sandcastle was over 20 metres high|
+2027-01-02|2|smores|s'more with toasted marshmallow and chocolate between graham crackers|s'more, smores, s'mores|S'more is short for some more|
+2027-01-02|2|golfclub|golf club driver with a golf ball on a tee|golf club, golf, golf ball, club|A golf ball has around 300 to 500 dimples|
+2027-01-02|2|gummybears|pile of colourful gummy bears|gummy bears, gummies, jelly babies|Gummy bears were invented in Germany in 1922|
+2027-01-02|2|seagull|white and grey seagull standing|seagull, gull|Gulls can drink salt water|
+2027-01-02|3|cicada|cicada with clear veined wings|cicada|Some cicadas live underground for 17 years|grey
+2027-01-02|3|cakestand|glass cake stand with a domed cover|cake stand, cake dome|Cake stands show off cakes|grey
+2027-01-02|3|synthesizer|keyboard synthesizer with knobs and sliders|synthesizer, synth, keyboard|Early synthesizers filled whole rooms|
+2027-01-02|3|sledgehammer|sledgehammer with a long handle|sledgehammer, sledge|Sledgehammers break concrete and stone|
+2027-01-02|3|pastrybrush|pastry brush with natural bristles|pastry brush, basting brush, brush|Used to brush egg wash on pies|
+2027-01-02|3|cclamp|metal C-clamp|clamp, c-clamp, g-clamp|Clamps hold pieces while glue dries|
+2027-01-02|3|vinylrecord|black vinyl record with a red label|vinyl record, record, lp, vinyl|LPs play at 33 and a third revolutions a minute|
+2027-01-02|4|cockoftherock|Andean cock-of-the-rock, bright orange with a disc crest|cock-of-the-rock, cock of the rock|It's Peru's national bird|
+2027-01-02|4|bowsaw|bow saw with a curved metal frame|bow saw, saw|It cuts logs and branches|
+2027-01-02|4|binnacle|brass ship's binnacle with a compass inside|binnacle|It holds a ship's compass|
+2027-01-02|4|whetstone|rectangular whetstone with a knife|whetstone, sharpening stone, oilstone|Whet means to sharpen|
+2027-01-02|4|africanwilddog|African wild dog with a patchy coat and round ears|african wild dog, painted dog, wild dog|Wild dogs vote to hunt by sneezing|
+2027-01-02|4|sugarcane|stalks of sugarcane|sugarcane, sugar cane|About 80% of the world's sugar comes from cane|grey
+2027-01-02|4|arapaima|arapaima, a huge armoured Amazon fish with a red tail|arapaima, pirarucu|Arapaima breathe air at the surface|
+2027-01-02|5|potto|potto, a slow-moving primate with big eyes|potto|Pottos have spines on their necks|
+2027-01-02|5|soundinglead|sounding lead weight on a marked rope line|sounding lead, lead line, sounding line|Sailors measured water depth with it|
+2027-01-02|5|singingbirdbox|singing bird box, a little gilded box with a tiny mechanical bird|singing bird box, bird box, automaton|The bird pops up and sings|
+2027-01-02|5|rudraveena|rudra veena, a long stick zither with two big gourds|rudra veena, veena, been|It's one of India's oldest instruments|
+2027-01-02|6|traverseboard|traverse board, a wooden board with pegs and a compass rose|traverse board|Sailors pegged the course steered each half hour|
+2027-01-03|1|ruler|30 cm wooden ruler with black markings|ruler|Ancient Egyptians measured in cubits, the length of a forearm|
+2027-01-03|1|door|red wooden front door with a brass knocker|door, front door|Some doors in Pompeii are 2,000 years old|
+2027-01-03|1|necktie|red silk necktie with diagonal stripes|tie, necktie|Neckties grew out of scarves worn by Croatian soldiers in the 1600s|
+2027-01-03|2|popsicle|red ice lolly on a wooden stick|popsicle, ice lolly, ice pop|An 11-year-old invented the popsicle by accident in 1905|
+2027-01-03|2|macaw|scarlet macaw with red, yellow and blue feathers|macaw, scarlet macaw, ?parrot|Macaws can live for 60 years or more|
+2027-01-03|2|thermos|steel vacuum flask thermos with a cup lid|thermos, vacuum flask, flask|James Dewar invented the vacuum flask in 1892|
+2027-01-03|2|cottoncandy|pink cotton candy on a paper cone|cotton candy, candy floss, fairy floss|Cotton candy was co-invented by a dentist|
+2027-01-03|2|scarecrow|scarecrow in a straw hat and plaid shirt|scarecrow|Scarecrows have guarded fields for 3,000 years|
+2027-01-03|2|zucchini|green zucchini courgette with one sliced|zucchini, courgette|A zucchini is technically a fruit|grey
+2027-01-03|2|microphone|silver vintage studio microphone on a stand|microphone, mic|The first microphones were for telephones|
+2027-01-03|3|egret|great white egret standing in water|egret, great egret, heron|Egret plumes were once used on hats|
+2027-01-03|3|handplane|woodworking hand plane|plane, hand plane, wood plane|Planes shave thin curls from wood|
+2027-01-03|3|plasmaball|plasma ball with purple lightning|plasma ball, plasma globe, plasma lamp|Touching it pulls the lightning to your fingers|
+2027-01-03|3|baboon|olive baboon sitting|baboon|Baboons live in troops of up to 300|
+2027-01-03|3|humpback|humpback whale breaching with long white flippers|humpback whale, humpback, whale|Humpback males sing songs that last 20 minutes|
+2027-01-03|3|osprey|osprey flying with a fish in its talons|osprey, fish hawk|Ospreys dive feet first to catch fish|
+2027-01-03|3|fishingrod|fishing rod with a reel|fishing rod, rod, fishing pole|Fishing reels were used in China 800 years ago|
+2027-01-03|4|poppypod|dried poppy seed pod|poppy pod, poppy head, poppy|Poppy seeds come from these pods|
+2027-01-03|4|ackee|ackee fruit, red pods split open showing black seeds and yellow flesh|ackee, akee|Ackee and saltfish is Jamaica's national dish|
+2027-01-03|4|roundbottomflask|glass round-bottom flask with orange liquid on a stand|round-bottom flask, flask, boiling flask|The round bottom heats evenly|grey
+2027-01-03|4|bootjack|wooden bootjack|bootjack, boot jack|It helps you pull off tight boots|
+2027-01-03|4|parrotfish|blue-green parrotfish with a beak|parrotfish, parrot fish|Parrotfish poop makes white sand|
+2027-01-03|4|klipspringer|klipspringer, a small antelope standing on rock tips on its hooves|klipspringer|Klipspringers walk on the tips of their hooves|
+2027-01-03|4|glassfloat|green glass fishing float in rope netting|glass float, fishing float, glass fishing float|Glass floats held up fishing nets|grey
+2027-01-03|5|dumpylevel|surveyor's dumpy level, a telescope on a tripod|dumpy level, surveyor's level, level|Surveyors measure heights with it|
+2027-01-03|5|uakari|bald uakari, a monkey with a bright red face|uakari, red uakari, bald uakari|A redder face means a healthier monkey|
+2027-01-03|5|composingstick|composing stick with metal type|composing stick, type stick|Printers set type letter by letter in it|
+2027-01-03|5|yarnswift|wooden umbrella yarn swift holding a skein|yarn swift, swift|It holds yarn while it's wound into balls|
+2027-01-03|6|tallystick|notched wooden tally stick, split in two|tally stick, tally|England kept tax records on tally sticks until 1826|
+2027-01-04|1|toytrain|wooden toy train with a red engine and colourful carriages|toy train, train|Wooden toy trains have been popular for over 100 years|
+2027-01-04|1|drumstick|golden fried chicken drumstick|drumstick, chicken leg, fried chicken|A chicken drumstick is the lower leg|
+2027-01-04|1|cowboyhat|brown leather cowboy hat with a wide brim|cowboy hat, stetson, hat|John B. Stetson sold his first cowboy hat in 1865|
+2027-01-04|2|candyapple|shiny red candy apple on a stick|candy apple, toffee apple|Candy apples are a fairground favourite|
+2027-01-04|2|fountainpen|black and gold fountain pen with the cap off|fountain pen, pen|Fountain pens hold ink inside them|
+2027-01-04|2|kebab|skewer of grilled meat and vegetables|kebab, kabob, skewer, shish kebab|Shish means skewer in Turkish|
+2027-01-04|2|lunchbox|metal lunch box with a handle|lunchbox, lunch box, lunch pail|Lunchboxes with cartoon characters became popular in the 1950s|
+2027-01-04|2|spatula|kitchen spatula flipper with a black handle|spatula, turner, flipper|Spatula comes from a Latin word for a flat piece of wood|
+2027-01-04|2|parkbench|green wooden park bench with iron legs|bench, park bench|Many park benches carry a little memorial plaque|
+2027-01-04|2|dumbbell|pair of black hexagonal dumbbells|dumbbell, dumbbells, weights|Dumbbells may be named after bell-ringing practice|
+2027-01-04|3|windchimes|metal wind chimes hanging|wind chimes, chimes|Wind chimes are thousands of years old|
+2027-01-04|3|millipede|long dark millipede curled slightly|millipede|Most millipedes have fewer than 400 legs|
+2027-01-04|3|pruningshears|pruning shears with red handles|pruning shears, secateurs, shears, pruners|Used to trim plants|
+2027-01-04|3|chipmunk|chipmunk with stripes and cheeks full of nuts|chipmunk|Chipmunks carry food in stretchy cheek pouches|
+2027-01-04|3|electricguitar|red electric guitar|electric guitar, guitar|The solid-body electric guitar came in the 1950s|
+2027-01-04|3|alligator|American alligator lying side view|alligator, gator, ?crocodile|Alligators have a wide U-shaped snout|
+2027-01-04|3|lorikeet|rainbow lorikeet with a blue head and orange chest|lorikeet, rainbow lorikeet|Lorikeets have brush-tipped tongues for nectar|
+2027-01-04|4|blockandtackle|wooden block and tackle with rope|block and tackle, pulley|Several pulleys make lifting easier|
+2027-01-04|4|darningmushroom|wooden darning mushroom with a sock on it|darning mushroom, darning egg|It stretches socks for mending|
+2027-01-04|4|lobstertrap|wooden lobster trap|lobster trap, lobster pot, creel|Lobsters can crawl in but not out|
+2027-01-04|4|genet|common genet, a slender spotted cat-like animal with a ringed tail|genet|Genets are related to mongooses|
+2027-01-04|4|bambooshoot|bamboo shoot, cone-shaped with brown sheaths, one cut|bamboo shoot, bamboo shoots|Some bamboo grows almost a metre a day|
+2027-01-04|4|braceandbit|brace and bit hand drill with a cranked handle|brace and bit, brace, hand brace|It drills big holes by hand|
+2027-01-04|4|carpetbeater|woven rattan carpet beater|carpet beater, rug beater|It beats dust out of hanging rugs|
+2027-01-04|5|balafon|balafon, a West African wooden xylophone with gourds underneath|balafon|Gourds under the keys make it resonate|
+2027-01-04|5|kippsapparatus|Kipp's apparatus, a glass apparatus of three stacked bulbs|kipp's apparatus, kipp generator|It makes small amounts of gas on demand|grey
+2027-01-04|5|uilleannpipes|uilleann pipes, Irish bagpipes pumped with a bellows under the arm|uilleann pipes, irish pipes, ?bagpipes|They're pumped with the elbow, not the mouth|
+2027-01-04|5|frilledshark|frilled shark, an eel-like shark with frilly gills|frilled shark|It's called a living fossil|
+2027-01-04|6|lucet|lucet, a small lyre-shaped wooden tool for braiding cord|lucet|Lucets were used by Vikings to make cords|
+2027-01-05|1|cantaloupe|cantaloupe melon, whole with netted skin, plus a cut wedge showing orange flesh|cantaloupe, melon, rockmelon|Cantaloupes are named after a papal villa near Rome|
+2027-01-05|1|cruiseship|big white cruise ship side view|cruise ship, ship, ocean liner|The biggest cruise ships carry over 6,000 passengers|
+2027-01-05|1|oaktree|big green oak tree|oak tree, tree, oak|An oak can live for over 1,000 years|grey
+2027-01-05|2|boxinggloves|pair of red boxing gloves|boxing gloves, gloves|Boxing gloves were made compulsory in 1867|
+2027-01-05|2|remotecontrol|black TV remote control|remote control, remote, tv remote|The first TV remote, in 1950, was connected by a wire|
+2027-01-05|2|moth|brown and cream moth with wings spread|moth|There are about ten times more kinds of moth than butterfly|
+2027-01-05|2|springrolls|plate of golden fried spring rolls|spring rolls, egg rolls, spring roll|Spring rolls are eaten for the spring festival in China|
+2027-01-05|2|barn|red wooden barn with white trim|barn|Barns were painted red with a mix of rust and milk|
+2027-01-05|2|dollhouse|wooden dollhouse with open front showing rooms|dollhouse, doll's house|Queen Mary's Dolls' House has working electric lights|
+2027-01-05|2|goose|grey Canada goose standing, black neck and white chin strap|goose, canada goose|Geese fly in a V shape to save energy|
+2027-01-05|3|standmixer|red stand mixer with a bowl|stand mixer, mixer, food mixer|Stand mixers were first sold for home kitchens in 1919|
+2027-01-05|3|wildboar|wild boar with tusks and bristly coat|wild boar, boar, wild pig|Wild boar piglets have stripes|
+2027-01-05|3|roadrunner|greater roadrunner running|roadrunner|Roadrunners can run at 30 km/h|
+2027-01-05|3|carabiner|aluminium carabiner clip|carabiner, karabiner|Climbers clip ropes with carabiners|
+2027-01-05|3|wildebeest|blue wildebeest with curved horns and a beard|wildebeest, gnu|Over a million wildebeest migrate each year|
+2027-01-05|3|treefrog|red-eyed tree frog on a leaf|tree frog, red-eyed tree frog, frog|Its red eyes startle predators|grey
+2027-01-05|3|teainfuser|silver mesh tea infuser ball on a chain|tea infuser, tea ball, tea strainer|It holds loose tea leaves while they steep|
+2027-01-05|4|motmot|motmot with a racket-shaped tail|motmot|Motmots swing their tails like a pendulum|
+2027-01-05|4|shavingbrush|shaving brush with a bowl of lather|shaving brush|The best brushes are made of badger hair|
+2027-01-05|4|straightrazor|open straight razor with a bone handle|straight razor, cut-throat razor, razor|Barbers used straight razors for centuries|
+2027-01-05|4|turaco|green turaco with a red crest|turaco|Turacos have a unique green pigment called turacoverdin|grey
+2027-01-05|4|sturgeon|sturgeon with rows of bony plates and a long snout|sturgeon|Caviar comes from sturgeon eggs|
+2027-01-05|4|shoehorn|brass shoehorn|shoehorn, shoe horn|Early shoehorns were made of animal horn|
+2027-01-05|4|napacabbage|napa cabbage, long pale green leafy head|napa cabbage, chinese cabbage, wombok|Kimchi is often made from napa cabbage|grey
+2027-01-05|5|hulusi|hulusi, a Chinese gourd flute with bamboo pipes|hulusi, cucurbit flute, gourd flute|The hulusi comes from Yunnan in China|
+2027-01-05|5|kinora|kinora viewer, a hand-cranked flip-book movie viewer|kinora, mutoscope|It showed short movies as flip books|
+2027-01-05|5|ellipsograph|brass ellipsograph, a drawing tool for ovals|ellipsograph, trammel of archimedes|It draws perfect ellipses|
+2027-01-05|5|kamancheh|kamancheh, a Persian spike fiddle with a round body|kamancheh, kamanche|It's played upright on a spike|
+2027-01-05|6|gofferingiron|goffering iron, a cylinder iron on a stand for pleating ruffs|goffering iron, goffering tongs|It pressed frills into collars|
+2027-01-06|1|baseballglove|brown leather baseball glove with a white baseball|baseball glove, baseball mitt, mitt, glove|Early baseball players caught with bare hands|
+2027-01-06|1|pillow|white fluffy pillow|pillow, cushion|Ancient Egyptians used stone pillows|
+2027-01-06|1|rooster|rooster with a red comb and colourful tail feathers, standing side view|rooster, cockerel, cock, ?chicken|A rooster's crow can be as loud as a chainsaw|
+2027-01-06|2|brownie|chocolate brownies cut in squares|brownie, brownies|Brownies first appeared in a cookbook in 1896|
+2027-01-06|2|grapefruit|pink grapefruit, whole and a cut half|grapefruit|Grapefruit grows in clusters like grapes|
+2027-01-06|2|baseballbat|wooden baseball bat|baseball bat, bat|Baseball bats are usually made of ash or maple|
+2027-01-06|2|jaguar|jaguar walking, golden coat with rosette spots|jaguar|Jaguars have the strongest bite of any big cat for their size|
+2027-01-06|2|treehouse|wooden treehouse in a tree with a ladder|treehouse, tree house|Some treehouses have plumbing and electricity|grey
+2027-01-06|2|nachos|plate of nachos with melted cheese, jalapeños and salsa|nachos|Nachos were invented in Mexico in 1943 by Ignacio 'Nacho' Anaya|
+2027-01-06|2|hulahoop|colourful plastic hula hoop|hula hoop, hoop|Hula hoops sold 25 million in four months in 1958|
+2027-01-06|3|vibraphone|vibraphone with metal bars and spinning tubes underneath|vibraphone, vibes|Its motorised discs give the shimmering vibrato|
+2027-01-06|3|prairiedog|prairie dog standing up on its hind legs|prairie dog|Prairie dogs greet each other with a kiss|
+2027-01-06|3|tasmaniandevil|Tasmanian devil, black with a white chest stripe, mouth open|tasmanian devil, devil|Its scream earned it the name devil|
+2027-01-06|3|pipingbag|piping bag with star nozzle squeezing icing|piping bag, icing bag|Bakers decorate cakes with piping bags|
+2027-01-06|3|koi|orange and white koi carp|koi, koi carp, carp|Some koi live over 200 years|
+2027-01-06|3|cajon|wooden box drum cajon|cajon, cajón, box drum|You play a cajon by sitting on it|
+2027-01-06|3|arcticfox|white arctic fox in winter coat|arctic fox, snow fox, white fox|Arctic foxes turn brown in summer|
+2027-01-06|4|markinggauge|wooden marking gauge with a sliding fence|marking gauge, scribing gauge|Woodworkers scribe lines with it|
+2027-01-06|4|frogfish|warty orange frogfish|frogfish, anglerfish|Frogfish walk on their fins|
+2027-01-06|4|chanterelle|golden chanterelle mushrooms|chanterelle, chanterelles, girolle|Chanterelles smell like apricots|
+2027-01-06|4|archerfish|archerfish spitting a jet of water|archerfish, archer fish|It shoots insects down with water|
+2027-01-06|4|manul|Pallas's cat (manul), a fluffy grey wild cat with round pupils|manul, pallas's cat, pallas cat|Manuls have round pupils, unlike house cats|
+2027-01-06|4|spectroscope|brass spectroscope with a prism and eyepieces|spectroscope|It splits light into colours to find elements|
+2027-01-06|4|morel|morel mushrooms with honeycomb caps|morel, morels, morel mushroom|Morels are prized by mushroom hunters|
+2027-01-06|5|swageblock|swage block, a heavy iron block with holes and grooves|swage block|Blacksmiths shape hot metal on it|
+2027-01-06|5|cittern|cittern, a Renaissance flat-backed string instrument|cittern|It was the guitar of the Renaissance|
+2027-01-06|5|waywiser|waywiser, an antique measuring wheel with a dial|waywiser, measuring wheel, trundle wheel, odometer|It counts distance as you push it|
+2027-01-06|5|yeticrab|yeti crab, a white crab with furry claws|yeti crab, kiwa|It farms bacteria on its hairy claws|
+2027-01-06|6|pouncepot|pounce pot, a little pot with a pierced top for dusting paper|pounce pot, pounce shaker|Powder dried ink before blotting paper|
+2027-01-07|1|soupbowl|bowl of tomato soup with a spoon|soup, bowl of soup, tomato soup|Soup is one of the oldest cooked foods|
+2027-01-07|1|waterbottle|blue reusable metal water bottle with a cap|water bottle, bottle, flask|Staying hydrated helps your brain work better|
+2027-01-07|1|peapod|open green pea pod showing peas|peas, pea pod, pea|Gregor Mendel discovered genetics with pea plants|grey
+2027-01-07|2|canopener|silver manual can opener with red handles|can opener, tin opener|Cans were invented about 50 years before the can opener|
+2027-01-07|2|lasagna|slice of lasagne showing layers of pasta, sauce and cheese|lasagna, lasagne|Lasagne is one of the oldest kinds of pasta|
+2027-01-07|2|thumbtack|handful of colourful push pins|thumbtack, push pin, drawing pin|Drawing pins were invented in Germany around 1900|
+2027-01-07|2|oyster|open oyster shell with a pearl inside|oyster, pearl|Oysters make pearls around bits of grit|
+2027-01-07|2|beachball|inflatable striped beach ball|beach ball, ball|Beach balls became popular in the 1960s|
+2027-01-07|2|apricot|ripe orange apricots, one cut in half showing the stone|apricot|Apricots were first grown in China and Central Asia|
+2027-01-07|2|cardinal|bright red northern cardinal on a twig|cardinal, red cardinal, redbird|Seven US states have the cardinal as their state bird|
+2027-01-07|3|mallet|wooden mallet|mallet|Woodworkers use mallets to strike chisels|
+2027-01-07|3|slowcooker|slow cooker crock pot with a glass lid|slow cooker, crock pot, crockpot|Slow cookers were first made for cooking beans|
+2027-01-07|3|cormorant|black cormorant drying its wings|cormorant|Cormorants dry their wings after diving|
+2027-01-07|3|braincoral|round brain coral with winding grooves|brain coral, coral|Brain coral can live 900 years|
+2027-01-07|3|stagbeetle|stag beetle with big antler-like jaws|stag beetle, beetle|Males fight with their huge jaws|
+2027-01-07|3|bugle|brass bugle with no valves|bugle|The bugle plays only a few notes, used for military calls|
+2027-01-07|3|handbells|set of brass handbells|handbells, bells, hand bells|Handbell choirs ring one note per bell|
+2027-01-07|4|shipsbell|polished brass ship's bell|ship's bell, ships bell, bell|Ship's bells mark half-hours of a watch|
+2027-01-07|4|nakedmolerat|naked mole rat, wrinkled pink and hairless with big teeth|naked mole rat, mole rat|They hardly feel pain and rarely get cancer|
+2027-01-07|4|waxwing|cedar waxwing with a crest and black mask|waxwing, cedar waxwing|Waxwings can get drunk on fermented berries|
+2027-01-07|4|dewarflask|silver lab Dewar flask with steam|dewar flask, dewar, liquid nitrogen flask|It keeps liquid nitrogen cold|
+2027-01-07|4|radiometer|Crookes radiometer, a glass bulb with spinning black and white vanes|radiometer, crookes radiometer, light mill|Light makes its vanes spin|grey
+2027-01-07|4|dressform|tailor's dress form mannequin on a stand|dress form, mannequin, tailor's dummy|Tailors fit clothes on it|
+2027-01-07|4|copingsaw|coping saw with a thin blade in a U frame|coping saw, saw|It cuts curves in wood|
+2027-01-07|5|daguerreotypecamera|daguerreotype camera, a wooden box camera with a brass lens|daguerreotype camera, camera|The first photos took minutes to expose|
+2027-01-07|5|writingslope|wooden writing slope, a portable writing box opened|writing slope, writing box, lap desk|Travellers used it as a desk|
+2027-01-07|5|barreleye|barreleye fish with a clear head and green eyes|barreleye, spookfish|Its eyes look up through a see-through head|
+2027-01-07|5|damaru|damaru, a small hourglass-shaped drum with beads on strings|damaru|The god Shiva plays the damaru|
+2027-01-07|6|kamal|kamal, a wooden card on a knotted string for star navigation|kamal|Arab sailors measured the Pole Star's height with it|

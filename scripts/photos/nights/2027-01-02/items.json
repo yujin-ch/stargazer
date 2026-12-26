@@ -1,0 +1,212 @@
+{
+ "date": "2027-01-02",
+ "items": [
+  {
+   "id": "daisy",
+   "band": 1,
+   "desc": "white daisy flower with a yellow centre",
+   "names": "daisy, flower",
+   "note": "The name daisy comes from day's eye",
+   "bg": "grey"
+  },
+  {
+   "id": "policecar",
+   "band": 1,
+   "desc": "black and white police car with lights on the roof",
+   "names": "police car, cop car, patrol car",
+   "note": "Police cars got radios in the 1920s"
+  },
+  {
+   "id": "dress",
+   "band": 1,
+   "desc": "red summer dress on a hanger",
+   "names": "dress",
+   "note": "The little black dress was made popular by Coco Chanel in 1926"
+  },
+  {
+   "id": "capebuffalo",
+   "band": 2,
+   "desc": "African Cape buffalo with heavy curved horns",
+   "names": "buffalo, cape buffalo, african buffalo",
+   "note": "Cape buffalo herds will mob lions to protect a calf"
+  },
+  {
+   "id": "gamecontroller",
+   "band": 2,
+   "desc": "black video game controller with buttons and joysticks",
+   "names": "game controller, controller, gamepad",
+   "note": "Early game controllers had just one button"
+  },
+  {
+   "id": "sandcastle",
+   "band": 2,
+   "desc": "sandcastle with towers and a little flag",
+   "names": "sandcastle, sand castle",
+   "note": "The tallest sandcastle was over 20 metres high"
+  },
+  {
+   "id": "smores",
+   "band": 2,
+   "desc": "s'more with toasted marshmallow and chocolate between graham crackers",
+   "names": "s'more, smores, s'mores",
+   "note": "S'more is short for some more"
+  },
+  {
+   "id": "golfclub",
+   "band": 2,
+   "desc": "golf club driver with a golf ball on a tee",
+   "names": "golf club, golf, golf ball, club",
+   "note": "A golf ball has around 300 to 500 dimples"
+  },
+  {
+   "id": "gummybears",
+   "band": 2,
+   "desc": "pile of colourful gummy bears",
+   "names": "gummy bears, gummies, jelly babies",
+   "note": "Gummy bears were invented in Germany in 1922"
+  },
+  {
+   "id": "seagull",
+   "band": 2,
+   "desc": "white and grey seagull standing",
+   "names": "seagull, gull",
+   "note": "Gulls can drink salt water"
+  },
+  {
+   "id": "cicada",
+   "band": 3,
+   "desc": "cicada with clear veined wings",
+   "names": "cicada",
+   "note": "Some cicadas live underground for 17 years",
+   "bg": "grey"
+  },
+  {
+   "id": "cakestand",
+   "band": 3,
+   "desc": "glass cake stand with a domed cover",
+   "names": "cake stand, cake dome",
+   "note": "Cake stands show off cakes",
+   "bg": "grey"
+  },
+  {
+   "id": "synthesizer",
+   "band": 3,
+   "desc": "keyboard synthesizer with knobs and sliders",
+   "names": "synthesizer, synth, keyboard",
+   "note": "Early synthesizers filled whole rooms"
+  },
+  {
+   "id": "sledgehammer",
+   "band": 3,
+   "desc": "sledgehammer with a long handle",
+   "names": "sledgehammer, sledge",
+   "note": "Sledgehammers break concrete and stone"
+  },
+  {
+   "id": "pastrybrush",
+   "band": 3,
+   "desc": "pastry brush with natural bristles",
+   "names": "pastry brush, basting brush, brush",
+   "note": "Used to brush egg wash on pies"
+  },
+  {
+   "id": "cclamp",
+   "band": 3,
+   "desc": "metal C-clamp",
+   "names": "clamp, c-clamp, g-clamp",
+   "note": "Clamps hold pieces while glue dries"
+  },
+  {
+   "id": "vinylrecord",
+   "band": 3,
+   "desc": "black vinyl record with a red label",
+   "names": "vinyl record, record, lp, vinyl",
+   "note": "LPs play at 33 and a third revolutions a minute"
+  },
+  {
+   "id": "cockoftherock",
+   "band": 4,
+   "desc": "Andean cock-of-the-rock, bright orange with a disc crest",
+   "names": "cock-of-the-rock, cock of the rock",
+   "note": "It's Peru's national bird"
+  },
+  {
+   "id": "bowsaw",
+   "band": 4,
+   "desc": "bow saw with a curved metal frame",
+   "names": "bow saw, saw",
+   "note": "It cuts logs and branches"
+  },
+  {
+   "id": "binnacle",
+   "band": 4,
+   "desc": "brass ship's binnacle with a compass inside",
+   "names": "binnacle",
+   "note": "It holds a ship's compass"
+  },
+  {
+   "id": "whetstone",
+   "band": 4,
+   "desc": "rectangular whetstone with a knife",
+   "names": "whetstone, sharpening stone, oilstone",
+   "note": "Whet means to sharpen"
+  },
+  {
+   "id": "africanwilddog",
+   "band": 4,
+   "desc": "African wild dog with a patchy coat and round ears",
+   "names": "african wild dog, painted dog, wild dog",
+   "note": "Wild dogs vote to hunt by sneezing"
+  },
+  {
+   "id": "sugarcane",
+   "band": 4,
+   "desc": "stalks of sugarcane",
+   "names": "sugarcane, sugar cane",
+   "note": "About 80% of the world's sugar comes from cane",
+   "bg": "grey"
+  },
+  {
+   "id": "arapaima",
+   "band": 4,
+   "desc": "arapaima, a huge armoured Amazon fish with a red tail",
+   "names": "arapaima, pirarucu",
+   "note": "Arapaima breathe air at the surface"
+  },
+  {
+   "id": "potto",
+   "band": 5,
+   "desc": "potto, a slow-moving primate with big eyes",
+   "names": "potto",
+   "note": "Pottos have spines on their necks"
+  },
+  {
+   "id": "soundinglead",
+   "band": 5,
+   "desc": "sounding lead weight on a marked rope line",
+   "names": "sounding lead, lead line, sounding line",
+   "note": "Sailors measured water depth with it"
+  },
+  {
+   "id": "singingbirdbox",
+   "band": 5,
+   "desc": "singing bird box, a little gilded box with a tiny mechanical bird",
+   "names": "singing bird box, bird box, automaton",
+   "note": "The bird pops up and sings"
+  },
+  {
+   "id": "rudraveena",
+   "band": 5,
+   "desc": "rudra veena, a long stick zither with two big gourds",
+   "names": "rudra veena, veena, been",
+   "note": "It's one of India's oldest instruments"
+  },
+  {
+   "id": "traverseboard",
+   "band": 6,
+   "desc": "traverse board, a wooden board with pegs and a compass rose",
+   "names": "traverse board",
+   "note": "Sailors pegged the course steered each half hour"
+  }
+ ]
+}

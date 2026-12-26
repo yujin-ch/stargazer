@@ -1,0 +1,210 @@
+{
+ "date": "2027-01-07",
+ "items": [
+  {
+   "id": "soupbowl",
+   "band": 1,
+   "desc": "bowl of tomato soup with a spoon",
+   "names": "soup, bowl of soup, tomato soup",
+   "note": "Soup is one of the oldest cooked foods"
+  },
+  {
+   "id": "waterbottle",
+   "band": 1,
+   "desc": "blue reusable metal water bottle with a cap",
+   "names": "water bottle, bottle, flask",
+   "note": "Staying hydrated helps your brain work better"
+  },
+  {
+   "id": "peapod",
+   "band": 1,
+   "desc": "open green pea pod showing peas",
+   "names": "peas, pea pod, pea",
+   "note": "Gregor Mendel discovered genetics with pea plants",
+   "bg": "grey"
+  },
+  {
+   "id": "canopener",
+   "band": 2,
+   "desc": "silver manual can opener with red handles",
+   "names": "can opener, tin opener",
+   "note": "Cans were invented about 50 years before the can opener"
+  },
+  {
+   "id": "lasagna",
+   "band": 2,
+   "desc": "slice of lasagne showing layers of pasta, sauce and cheese",
+   "names": "lasagna, lasagne",
+   "note": "Lasagne is one of the oldest kinds of pasta"
+  },
+  {
+   "id": "thumbtack",
+   "band": 2,
+   "desc": "handful of colourful push pins",
+   "names": "thumbtack, push pin, drawing pin",
+   "note": "Drawing pins were invented in Germany around 1900"
+  },
+  {
+   "id": "oyster",
+   "band": 2,
+   "desc": "open oyster shell with a pearl inside",
+   "names": "oyster, pearl",
+   "note": "Oysters make pearls around bits of grit"
+  },
+  {
+   "id": "beachball",
+   "band": 2,
+   "desc": "inflatable striped beach ball",
+   "names": "beach ball, ball",
+   "note": "Beach balls became popular in the 1960s"
+  },
+  {
+   "id": "apricot",
+   "band": 2,
+   "desc": "ripe orange apricots, one cut in half showing the stone",
+   "names": "apricot",
+   "note": "Apricots were first grown in China and Central Asia"
+  },
+  {
+   "id": "cardinal",
+   "band": 2,
+   "desc": "bright red northern cardinal on a twig",
+   "names": "cardinal, red cardinal, redbird",
+   "note": "Seven US states have the cardinal as their state bird"
+  },
+  {
+   "id": "mallet",
+   "band": 3,
+   "desc": "wooden mallet",
+   "names": "mallet",
+   "note": "Woodworkers use mallets to strike chisels"
+  },
+  {
+   "id": "slowcooker",
+   "band": 3,
+   "desc": "slow cooker crock pot with a glass lid",
+   "names": "slow cooker, crock pot, crockpot",
+   "note": "Slow cookers were first made for cooking beans"
+  },
+  {
+   "id": "cormorant",
+   "band": 3,
+   "desc": "black cormorant drying its wings",
+   "names": "cormorant",
+   "note": "Cormorants dry their wings after diving"
+  },
+  {
+   "id": "braincoral",
+   "band": 3,
+   "desc": "round brain coral with winding grooves",
+   "names": "brain coral, coral",
+   "note": "Brain coral can live 900 years"
+  },
+  {
+   "id": "stagbeetle",
+   "band": 3,
+   "desc": "stag beetle with big antler-like jaws",
+   "names": "stag beetle, beetle",
+   "note": "Males fight with their huge jaws"
+  },
+  {
+   "id": "bugle",
+   "band": 3,
+   "desc": "brass bugle with no valves",
+   "names": "bugle",
+   "note": "The bugle plays only a few notes, used for military calls"
+  },
+  {
+   "id": "handbells",
+   "band": 3,
+   "desc": "set of brass handbells",
+   "names": "handbells, bells, hand bells",
+   "note": "Handbell choirs ring one note per bell"
+  },
+  {
+   "id": "shipsbell",
+   "band": 4,
+   "desc": "polished brass ship's bell",
+   "names": "ship's bell, ships bell, bell",
+   "note": "Ship's bells mark half-hours of a watch"
+  },
+  {
+   "id": "nakedmolerat",
+   "band": 4,
+   "desc": "naked mole rat, wrinkled pink and hairless with big teeth",
+   "names": "naked mole rat, mole rat",
+   "note": "They hardly feel pain and rarely get cancer"
+  },
+  {
+   "id": "waxwing",
+   "band": 4,
+   "desc": "cedar waxwing with a crest and black mask",
+   "names": "waxwing, cedar waxwing",
+   "note": "Waxwings can get drunk on fermented berries"
+  },
+  {
+   "id": "dewarflask",
+   "band": 4,
+   "desc": "silver lab Dewar flask with steam",
+   "names": "dewar flask, dewar, liquid nitrogen flask",
+   "note": "It keeps liquid nitrogen cold"
+  },
+  {
+   "id": "radiometer",
+   "band": 4,
+   "desc": "Crookes radiometer, a glass bulb with spinning black and white vanes",
+   "names": "radiometer, crookes radiometer, light mill",
+   "note": "Light makes its vanes spin",
+   "bg": "grey"
+  },
+  {
+   "id": "dressform",
+   "band": 4,
+   "desc": "tailor's dress form mannequin on a stand",
+   "names": "dress form, mannequin, tailor's dummy",
+   "note": "Tailors fit clothes on it"
+  },
+  {
+   "id": "copingsaw",
+   "band": 4,
+   "desc": "coping saw with a thin blade in a U frame",
+   "names": "coping saw, saw",
+   "note": "It cuts curves in wood"
+  },
+  {
+   "id": "daguerreotypecamera",
+   "band": 5,
+   "desc": "daguerreotype camera, a wooden box camera with a brass lens",
+   "names": "daguerreotype camera, camera",
+   "note": "The first photos took minutes to expose"
+  },
+  {
+   "id": "writingslope",
+   "band": 5,
+   "desc": "wooden writing slope, a portable writing box opened",
+   "names": "writing slope, writing box, lap desk",
+   "note": "Travellers used it as a desk"
+  },
+  {
+   "id": "barreleye",
+   "band": 5,
+   "desc": "barreleye fish with a clear head and green eyes",
+   "names": "barreleye, spookfish",
+   "note": "Its eyes look up through a see-through head"
+  },
+  {
+   "id": "damaru",
+   "band": 5,
+   "desc": "damaru, a small hourglass-shaped drum with beads on strings",
+   "names": "damaru",
+   "note": "The god Shiva plays the damaru"
+  },
+  {
+   "id": "kamal",
+   "band": 6,
+   "desc": "kamal, a wooden card on a knotted string for star navigation",
+   "names": "kamal",
+   "note": "Arab sailors measured the Pole Star's height with it"
+  }
+ ]
+}
