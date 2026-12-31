@@ -1,0 +1,302 @@
+{
+ "date": "2027-01-06",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "baseballglove",
+   "img": "c4b73a66ed08a6f9",
+   "band": 1,
+   "names": [
+    "baseball glove",
+    "baseball mitt",
+    "mitt",
+    "glove"
+   ],
+   "note": "Early baseball players caught with bare hands"
+  },
+  {
+   "id": "pillow",
+   "img": "c34abd37afd8e18b",
+   "band": 1,
+   "names": [
+    "pillow",
+    "cushion"
+   ],
+   "note": "Ancient Egyptians used stone pillows"
+  },
+  {
+   "id": "rooster",
+   "img": "28fa836c31fa5b5c",
+   "band": 1,
+   "names": [
+    "rooster",
+    "cockerel",
+    "cock",
+    "?chicken"
+   ],
+   "note": "A rooster's crow can be as loud as a chainsaw"
+  },
+  {
+   "id": "brownie",
+   "img": "8b2fb61c26582f0e",
+   "band": 2,
+   "names": [
+    "brownie",
+    "brownies"
+   ],
+   "note": "Brownies first appeared in a cookbook in 1896"
+  },
+  {
+   "id": "grapefruit",
+   "img": "9e1429ded824c9f9",
+   "band": 2,
+   "names": [
+    "grapefruit"
+   ],
+   "note": "Grapefruit grows in clusters like grapes"
+  },
+  {
+   "id": "baseballbat",
+   "img": "98c7a67d1a84dd88",
+   "band": 2,
+   "names": [
+    "baseball bat",
+    "bat"
+   ],
+   "note": "Baseball bats are usually made of ash or maple"
+  },
+  {
+   "id": "jaguar",
+   "img": "7d8ecf63cea59186",
+   "band": 2,
+   "names": [
+    "jaguar"
+   ],
+   "note": "Jaguars have the strongest bite of any big cat for their size"
+  },
+  {
+   "id": "treehouse",
+   "img": "61f2f8e8db74d873",
+   "band": 2,
+   "names": [
+    "treehouse",
+    "tree house"
+   ],
+   "note": "Some treehouses have plumbing and electricity"
+  },
+  {
+   "id": "nachos",
+   "img": "68faf28df82a5b6c",
+   "band": 2,
+   "names": [
+    "nachos"
+   ],
+   "note": "Nachos were invented in Mexico in 1943 by Ignacio 'Nacho' Anaya"
+  },
+  {
+   "id": "hulahoop",
+   "img": "56a4fa6a1d4eb17f",
+   "band": 2,
+   "names": [
+    "hula hoop",
+    "hoop"
+   ],
+   "note": "Hula hoops sold 25 million in four months in 1958"
+  },
+  {
+   "id": "vibraphone",
+   "img": "94493902599a400e",
+   "band": 3,
+   "names": [
+    "vibraphone",
+    "vibes"
+   ],
+   "note": "Its motorised discs give the shimmering vibrato"
+  },
+  {
+   "id": "prairiedog",
+   "img": "27f8bd28ebeead19",
+   "band": 3,
+   "names": [
+    "prairie dog"
+   ],
+   "note": "Prairie dogs greet each other with a kiss"
+  },
+  {
+   "id": "tasmaniandevil",
+   "img": "994daf541b1def28",
+   "band": 3,
+   "names": [
+    "tasmanian devil",
+    "devil"
+   ],
+   "note": "Its scream earned it the name devil"
+  },
+  {
+   "id": "pipingbag",
+   "img": "cea8b511a26f06b0",
+   "band": 3,
+   "names": [
+    "piping bag",
+    "icing bag"
+   ],
+   "note": "Bakers decorate cakes with piping bags"
+  },
+  {
+   "id": "koi",
+   "img": "cb6ea6002919dfa1",
+   "band": 3,
+   "names": [
+    "koi",
+    "koi carp",
+    "carp"
+   ],
+   "note": "Some koi live over 200 years"
+  },
+  {
+   "id": "cajon",
+   "img": "f193a189415214a9",
+   "band": 3,
+   "names": [
+    "cajon",
+    "caj\u00f3n",
+    "box drum"
+   ],
+   "note": "You play a cajon by sitting on it"
+  },
+  {
+   "id": "arcticfox",
+   "img": "6a5a06396664b549",
+   "band": 3,
+   "names": [
+    "arctic fox",
+    "snow fox",
+    "white fox"
+   ],
+   "note": "Arctic foxes turn brown in summer"
+  },
+  {
+   "id": "markinggauge",
+   "img": "e9bef67aeefac90b",
+   "band": 4,
+   "names": [
+    "marking gauge",
+    "scribing gauge"
+   ],
+   "note": "Woodworkers scribe lines with it"
+  },
+  {
+   "id": "frogfish",
+   "img": "4f3dbc81efe0940d",
+   "band": 4,
+   "names": [
+    "frogfish",
+    "anglerfish"
+   ],
+   "note": "Frogfish walk on their fins"
+  },
+  {
+   "id": "chanterelle",
+   "img": "9166e4e8706fea6a",
+   "band": 4,
+   "names": [
+    "chanterelle",
+    "chanterelles",
+    "girolle"
+   ],
+   "note": "Chanterelles smell like apricots"
+  },
+  {
+   "id": "archerfish",
+   "img": "24fdc3c3de7b8cf7",
+   "band": 4,
+   "names": [
+    "archerfish",
+    "archer fish"
+   ],
+   "note": "It shoots insects down with water"
+  },
+  {
+   "id": "manul",
+   "img": "e462948f5ade5d83",
+   "band": 4,
+   "names": [
+    "manul",
+    "pallas's cat",
+    "pallas cat"
+   ],
+   "note": "Manuls have round pupils, unlike house cats"
+  },
+  {
+   "id": "spectroscope",
+   "img": "e1a2ae62a35400c5",
+   "band": 4,
+   "names": [
+    "spectroscope"
+   ],
+   "note": "It splits light into colours to find elements"
+  },
+  {
+   "id": "morel",
+   "img": "8565faca2144753f",
+   "band": 4,
+   "names": [
+    "morel",
+    "morels",
+    "morel mushroom"
+   ],
+   "note": "Morels are prized by mushroom hunters"
+  },
+  {
+   "id": "swageblock",
+   "img": "aace2876bdd0f986",
+   "band": 5,
+   "names": [
+    "swage block"
+   ],
+   "note": "Blacksmiths shape hot metal on it"
+  },
+  {
+   "id": "cittern",
+   "img": "140d943059bb315b",
+   "band": 5,
+   "names": [
+    "cittern"
+   ],
+   "note": "It was the guitar of the Renaissance"
+  },
+  {
+   "id": "waywiser",
+   "img": "13e496b198c64fc1",
+   "band": 5,
+   "names": [
+    "waywiser",
+    "measuring wheel",
+    "trundle wheel",
+    "odometer"
+   ],
+   "note": "It counts distance as you push it"
+  },
+  {
+   "id": "yeticrab",
+   "img": "a4599e4341dbcd0c",
+   "band": 5,
+   "names": [
+    "yeti crab",
+    "kiwa"
+   ],
+   "note": "It farms bacteria on its hairy claws"
+  },
+  {
+   "id": "pouncepot",
+   "img": "acdec7c9901123fb",
+   "band": 6,
+   "names": [
+    "pounce pot",
+    "pounce shaker"
+   ],
+   "note": "Powder dried ink before blotting paper"
+  }
+ ]
+}

@@ -1,0 +1,309 @@
+{
+ "date": "2027-01-02",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "daisy",
+   "img": "cd807f31ec210407",
+   "band": 1,
+   "names": [
+    "daisy",
+    "flower"
+   ],
+   "note": "The name daisy comes from day's eye"
+  },
+  {
+   "id": "policecar",
+   "img": "d89336d274b713c0",
+   "band": 1,
+   "names": [
+    "police car",
+    "cop car",
+    "patrol car"
+   ],
+   "note": "Police cars got radios in the 1920s"
+  },
+  {
+   "id": "dress",
+   "img": "92619fbe0ed76461",
+   "band": 1,
+   "names": [
+    "dress"
+   ],
+   "note": "The little black dress was made popular by Coco Chanel in 1926"
+  },
+  {
+   "id": "capebuffalo",
+   "img": "e59ccfdce85f3664",
+   "band": 2,
+   "names": [
+    "buffalo",
+    "cape buffalo",
+    "african buffalo"
+   ],
+   "note": "Cape buffalo herds will mob lions to protect a calf"
+  },
+  {
+   "id": "gamecontroller",
+   "img": "4297c6f015e41aa7",
+   "band": 2,
+   "names": [
+    "game controller",
+    "controller",
+    "gamepad"
+   ],
+   "note": "Early game controllers had just one button"
+  },
+  {
+   "id": "sandcastle",
+   "img": "4bb9bf1a4d9db093",
+   "band": 2,
+   "names": [
+    "sandcastle",
+    "sand castle"
+   ],
+   "note": "The tallest sandcastle was over 20 metres high"
+  },
+  {
+   "id": "smores",
+   "img": "4e793da669a99eb7",
+   "band": 2,
+   "names": [
+    "s'more",
+    "smores",
+    "s'mores"
+   ],
+   "note": "S'more is short for some more"
+  },
+  {
+   "id": "golfclub",
+   "img": "3572d5a9883e4e1a",
+   "band": 2,
+   "names": [
+    "golf club",
+    "golf",
+    "golf ball",
+    "club"
+   ],
+   "note": "A golf ball has around 300 to 500 dimples"
+  },
+  {
+   "id": "gummybears",
+   "img": "95e411c8370301af",
+   "band": 2,
+   "names": [
+    "gummy bears",
+    "gummies",
+    "jelly babies"
+   ],
+   "note": "Gummy bears were invented in Germany in 1922"
+  },
+  {
+   "id": "seagull",
+   "img": "9b7c490cffab5b92",
+   "band": 2,
+   "names": [
+    "seagull",
+    "gull"
+   ],
+   "note": "Gulls can drink salt water"
+  },
+  {
+   "id": "cicada",
+   "img": "851b0fb2104083fe",
+   "band": 3,
+   "names": [
+    "cicada"
+   ],
+   "note": "Some cicadas live underground for 17 years"
+  },
+  {
+   "id": "cakestand",
+   "img": "1ca537e498fffd01",
+   "band": 3,
+   "names": [
+    "cake stand",
+    "cake dome"
+   ],
+   "note": "Cake stands show off cakes"
+  },
+  {
+   "id": "synthesizer",
+   "img": "1a4c0b39eb339f2c",
+   "band": 3,
+   "names": [
+    "synthesizer",
+    "synth",
+    "keyboard"
+   ],
+   "note": "Early synthesizers filled whole rooms"
+  },
+  {
+   "id": "sledgehammer",
+   "img": "e4456e0a8397561e",
+   "band": 3,
+   "names": [
+    "sledgehammer",
+    "sledge"
+   ],
+   "note": "Sledgehammers break concrete and stone"
+  },
+  {
+   "id": "pastrybrush",
+   "img": "2cad9619cbb26b4a",
+   "band": 3,
+   "names": [
+    "pastry brush",
+    "basting brush",
+    "brush"
+   ],
+   "note": "Used to brush egg wash on pies"
+  },
+  {
+   "id": "cclamp",
+   "img": "685b0655b721599a",
+   "band": 3,
+   "names": [
+    "clamp",
+    "c-clamp",
+    "g-clamp"
+   ],
+   "note": "Clamps hold pieces while glue dries"
+  },
+  {
+   "id": "vinylrecord",
+   "img": "7c125b697825b5b5",
+   "band": 3,
+   "names": [
+    "vinyl record",
+    "record",
+    "lp",
+    "vinyl"
+   ],
+   "note": "LPs play at 33 and a third revolutions a minute"
+  },
+  {
+   "id": "cockoftherock",
+   "img": "6903358b47e9c48a",
+   "band": 4,
+   "names": [
+    "cock-of-the-rock",
+    "cock of the rock"
+   ],
+   "note": "It's Peru's national bird"
+  },
+  {
+   "id": "bowsaw",
+   "img": "e05238c7fb9b14df",
+   "band": 4,
+   "names": [
+    "bow saw",
+    "saw"
+   ],
+   "note": "It cuts logs and branches"
+  },
+  {
+   "id": "binnacle",
+   "img": "2d33ce028b179f18",
+   "band": 4,
+   "names": [
+    "binnacle"
+   ],
+   "note": "It holds a ship's compass"
+  },
+  {
+   "id": "whetstone",
+   "img": "11a30fa8e45ec70e",
+   "band": 4,
+   "names": [
+    "whetstone",
+    "sharpening stone",
+    "oilstone"
+   ],
+   "note": "Whet means to sharpen"
+  },
+  {
+   "id": "africanwilddog",
+   "img": "a5be731b843b818e",
+   "band": 4,
+   "names": [
+    "african wild dog",
+    "painted dog",
+    "wild dog"
+   ],
+   "note": "Wild dogs vote to hunt by sneezing"
+  },
+  {
+   "id": "sugarcane",
+   "img": "18475f7638a0c7ee",
+   "band": 4,
+   "names": [
+    "sugarcane",
+    "sugar cane"
+   ],
+   "note": "About 80% of the world's sugar comes from cane"
+  },
+  {
+   "id": "arapaima",
+   "img": "81db83160f9f8398",
+   "band": 4,
+   "names": [
+    "arapaima",
+    "pirarucu"
+   ],
+   "note": "Arapaima breathe air at the surface"
+  },
+  {
+   "id": "potto",
+   "img": "79f924684366b387",
+   "band": 5,
+   "names": [
+    "potto"
+   ],
+   "note": "Pottos have spines on their necks"
+  },
+  {
+   "id": "soundinglead",
+   "img": "10adaa86d42ed6b6",
+   "band": 5,
+   "names": [
+    "sounding lead",
+    "lead line",
+    "sounding line"
+   ],
+   "note": "Sailors measured water depth with it"
+  },
+  {
+   "id": "singingbirdbox",
+   "img": "953c1231d9143390",
+   "band": 5,
+   "names": [
+    "singing bird box",
+    "bird box",
+    "automaton"
+   ],
+   "note": "The bird pops up and sings"
+  },
+  {
+   "id": "rudraveena",
+   "img": "c194433204894a00",
+   "band": 5,
+   "names": [
+    "rudra veena",
+    "veena",
+    "been"
+   ],
+   "note": "It's one of India's oldest instruments"
+  },
+  {
+   "id": "traverseboard",
+   "img": "572f987895397af0",
+   "band": 6,
+   "names": [
+    "traverse board"
+   ],
+   "note": "Sailors pegged the course steered each half hour"
+  }
+ ]
+}

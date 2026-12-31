@@ -1,0 +1,307 @@
+{
+ "date": "2027-01-03",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "ruler",
+   "img": "ff165e9728150585",
+   "band": 1,
+   "names": [
+    "ruler"
+   ],
+   "note": "Ancient Egyptians measured in cubits, the length of a forearm"
+  },
+  {
+   "id": "door",
+   "img": "28314b5039cbffac",
+   "band": 1,
+   "names": [
+    "door",
+    "front door"
+   ],
+   "note": "Some doors in Pompeii are 2,000 years old"
+  },
+  {
+   "id": "necktie",
+   "img": "30388e2a2b5a336f",
+   "band": 1,
+   "names": [
+    "tie",
+    "necktie"
+   ],
+   "note": "Neckties grew out of scarves worn by Croatian soldiers in the 1600s"
+  },
+  {
+   "id": "popsicle",
+   "img": "234d41f97f5f0aa1",
+   "band": 2,
+   "names": [
+    "popsicle",
+    "ice lolly",
+    "ice pop"
+   ],
+   "note": "An 11-year-old invented the popsicle by accident in 1905"
+  },
+  {
+   "id": "macaw",
+   "img": "4c1983f3dde6aa28",
+   "band": 2,
+   "names": [
+    "macaw",
+    "scarlet macaw",
+    "?parrot"
+   ],
+   "note": "Macaws can live for 60 years or more"
+  },
+  {
+   "id": "thermos",
+   "img": "cca94baf7be87e8e",
+   "band": 2,
+   "names": [
+    "thermos",
+    "vacuum flask",
+    "flask"
+   ],
+   "note": "James Dewar invented the vacuum flask in 1892"
+  },
+  {
+   "id": "cottoncandy",
+   "img": "4d6af3ef4813cd67",
+   "band": 2,
+   "names": [
+    "cotton candy",
+    "candy floss",
+    "fairy floss"
+   ],
+   "note": "Cotton candy was co-invented by a dentist"
+  },
+  {
+   "id": "scarecrow",
+   "img": "930dde73c0d59a17",
+   "band": 2,
+   "names": [
+    "scarecrow"
+   ],
+   "note": "Scarecrows have guarded fields for 3,000 years"
+  },
+  {
+   "id": "zucchini",
+   "img": "e1ce84e3aa5dc46c",
+   "band": 2,
+   "names": [
+    "zucchini",
+    "courgette"
+   ],
+   "note": "A zucchini is technically a fruit"
+  },
+  {
+   "id": "microphone",
+   "img": "7ba19a3f71506309",
+   "band": 2,
+   "names": [
+    "microphone",
+    "mic"
+   ],
+   "note": "The first microphones were for telephones"
+  },
+  {
+   "id": "egret",
+   "img": "a20c3bfdd3e8e9e6",
+   "band": 3,
+   "names": [
+    "egret",
+    "great egret",
+    "heron"
+   ],
+   "note": "Egret plumes were once used on hats"
+  },
+  {
+   "id": "handplane",
+   "img": "89aacc3de1587d69",
+   "band": 3,
+   "names": [
+    "plane",
+    "hand plane",
+    "wood plane"
+   ],
+   "note": "Planes shave thin curls from wood"
+  },
+  {
+   "id": "plasmaball",
+   "img": "eb0ab65cf330a827",
+   "band": 3,
+   "names": [
+    "plasma ball",
+    "plasma globe",
+    "plasma lamp"
+   ],
+   "note": "Touching it pulls the lightning to your fingers"
+  },
+  {
+   "id": "baboon",
+   "img": "ae7cfa7d7ed81d89",
+   "band": 3,
+   "names": [
+    "baboon"
+   ],
+   "note": "Baboons live in troops of up to 300"
+  },
+  {
+   "id": "humpback",
+   "img": "b06b79997327ed17",
+   "band": 3,
+   "names": [
+    "humpback whale",
+    "humpback",
+    "whale"
+   ],
+   "note": "Humpback males sing songs that last 20 minutes"
+  },
+  {
+   "id": "osprey",
+   "img": "983b18e0d0300881",
+   "band": 3,
+   "names": [
+    "osprey",
+    "fish hawk"
+   ],
+   "note": "Ospreys dive feet first to catch fish"
+  },
+  {
+   "id": "fishingrod",
+   "img": "4c11d2e43e7c024c",
+   "band": 3,
+   "names": [
+    "fishing rod",
+    "rod",
+    "fishing pole"
+   ],
+   "note": "Fishing reels were used in China 800 years ago"
+  },
+  {
+   "id": "poppypod",
+   "img": "c061b64a60885f77",
+   "band": 4,
+   "names": [
+    "poppy pod",
+    "poppy head",
+    "poppy"
+   ],
+   "note": "Poppy seeds come from these pods"
+  },
+  {
+   "id": "ackee",
+   "img": "5df7d3a72438af62",
+   "band": 4,
+   "names": [
+    "ackee",
+    "akee"
+   ],
+   "note": "Ackee and saltfish is Jamaica's national dish"
+  },
+  {
+   "id": "roundbottomflask",
+   "img": "13e61f98211e716d",
+   "band": 4,
+   "names": [
+    "round-bottom flask",
+    "flask",
+    "boiling flask"
+   ],
+   "note": "The round bottom heats evenly"
+  },
+  {
+   "id": "bootjack",
+   "img": "00bf8b47a7dc53ae",
+   "band": 4,
+   "names": [
+    "bootjack",
+    "boot jack"
+   ],
+   "note": "It helps you pull off tight boots"
+  },
+  {
+   "id": "parrotfish",
+   "img": "1f794f901fdcb9e2",
+   "band": 4,
+   "names": [
+    "parrotfish",
+    "parrot fish"
+   ],
+   "note": "Parrotfish poop makes white sand"
+  },
+  {
+   "id": "klipspringer",
+   "img": "894ba0c2718a6ba4",
+   "band": 4,
+   "names": [
+    "klipspringer"
+   ],
+   "note": "Klipspringers walk on the tips of their hooves"
+  },
+  {
+   "id": "glassfloat",
+   "img": "8e4f9daf44e5d4ce",
+   "band": 4,
+   "names": [
+    "glass float",
+    "fishing float",
+    "glass fishing float"
+   ],
+   "note": "Glass floats held up fishing nets"
+  },
+  {
+   "id": "dumpylevel",
+   "img": "5d03a9d24d53c507",
+   "band": 5,
+   "names": [
+    "dumpy level",
+    "surveyor's level",
+    "level"
+   ],
+   "note": "Surveyors measure heights with it"
+  },
+  {
+   "id": "uakari",
+   "img": "fcfc409369f0fd96",
+   "band": 5,
+   "names": [
+    "uakari",
+    "red uakari",
+    "bald uakari"
+   ],
+   "note": "A redder face means a healthier monkey"
+  },
+  {
+   "id": "composingstick",
+   "img": "200b080c8088b0b7",
+   "band": 5,
+   "names": [
+    "composing stick",
+    "type stick"
+   ],
+   "note": "Printers set type letter by letter in it"
+  },
+  {
+   "id": "yarnswift",
+   "img": "b037b6843b67617e",
+   "band": 5,
+   "names": [
+    "yarn swift",
+    "swift"
+   ],
+   "note": "It holds yarn while it's wound into balls"
+  },
+  {
+   "id": "tallystick",
+   "img": "af2628320610626b",
+   "band": 6,
+   "names": [
+    "tally stick",
+    "tally"
+   ],
+   "note": "England kept tax records on tally sticks until 1826"
+  }
+ ]
+}

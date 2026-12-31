@@ -1,0 +1,303 @@
+{
+ "date": "2027-01-07",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "soupbowl",
+   "img": "b665187e32694e17",
+   "band": 1,
+   "names": [
+    "soup",
+    "bowl of soup",
+    "tomato soup"
+   ],
+   "note": "Soup is one of the oldest cooked foods"
+  },
+  {
+   "id": "waterbottle",
+   "img": "88e6bbf36509f7f0",
+   "band": 1,
+   "names": [
+    "water bottle",
+    "bottle",
+    "flask"
+   ],
+   "note": "Staying hydrated helps your brain work better"
+  },
+  {
+   "id": "peapod",
+   "img": "918c1e46baf78f87",
+   "band": 1,
+   "names": [
+    "peas",
+    "pea pod",
+    "pea"
+   ],
+   "note": "Gregor Mendel discovered genetics with pea plants"
+  },
+  {
+   "id": "canopener",
+   "img": "6d88b736f7333382",
+   "band": 2,
+   "names": [
+    "can opener",
+    "tin opener"
+   ],
+   "note": "Cans were invented about 50 years before the can opener"
+  },
+  {
+   "id": "lasagna",
+   "img": "c168953d0dda1db7",
+   "band": 2,
+   "names": [
+    "lasagna",
+    "lasagne"
+   ],
+   "note": "Lasagne is one of the oldest kinds of pasta"
+  },
+  {
+   "id": "thumbtack",
+   "img": "ff546957372c553e",
+   "band": 2,
+   "names": [
+    "thumbtack",
+    "push pin",
+    "drawing pin"
+   ],
+   "note": "Drawing pins were invented in Germany around 1900"
+  },
+  {
+   "id": "oyster",
+   "img": "0bd78cbf1bc97b44",
+   "band": 2,
+   "names": [
+    "oyster",
+    "pearl"
+   ],
+   "note": "Oysters make pearls around bits of grit"
+  },
+  {
+   "id": "beachball",
+   "img": "31cb177db856b17e",
+   "band": 2,
+   "names": [
+    "beach ball",
+    "ball"
+   ],
+   "note": "Beach balls became popular in the 1960s"
+  },
+  {
+   "id": "apricot",
+   "img": "d724cdc92a818826",
+   "band": 2,
+   "names": [
+    "apricot"
+   ],
+   "note": "Apricots were first grown in China and Central Asia"
+  },
+  {
+   "id": "cardinal",
+   "img": "5c76370f0539029d",
+   "band": 2,
+   "names": [
+    "cardinal",
+    "red cardinal",
+    "redbird"
+   ],
+   "note": "Seven US states have the cardinal as their state bird"
+  },
+  {
+   "id": "mallet",
+   "img": "97c41ea207cb294d",
+   "band": 3,
+   "names": [
+    "mallet"
+   ],
+   "note": "Woodworkers use mallets to strike chisels"
+  },
+  {
+   "id": "slowcooker",
+   "img": "69dee48b0d7c6cac",
+   "band": 3,
+   "names": [
+    "slow cooker",
+    "crock pot",
+    "crockpot"
+   ],
+   "note": "Slow cookers were first made for cooking beans"
+  },
+  {
+   "id": "cormorant",
+   "img": "7e477784002029cb",
+   "band": 3,
+   "names": [
+    "cormorant"
+   ],
+   "note": "Cormorants dry their wings after diving"
+  },
+  {
+   "id": "braincoral",
+   "img": "65ab9784748ce4fc",
+   "band": 3,
+   "names": [
+    "brain coral",
+    "coral"
+   ],
+   "note": "Brain coral can live 900 years"
+  },
+  {
+   "id": "stagbeetle",
+   "img": "04274c5460670bd2",
+   "band": 3,
+   "names": [
+    "stag beetle",
+    "beetle"
+   ],
+   "note": "Males fight with their huge jaws"
+  },
+  {
+   "id": "bugle",
+   "img": "23498b9766451c59",
+   "band": 3,
+   "names": [
+    "bugle"
+   ],
+   "note": "The bugle plays only a few notes, used for military calls"
+  },
+  {
+   "id": "handbells",
+   "img": "b3bae1268f82002a",
+   "band": 3,
+   "names": [
+    "handbells",
+    "bells",
+    "hand bells"
+   ],
+   "note": "Handbell choirs ring one note per bell"
+  },
+  {
+   "id": "shipsbell",
+   "img": "a239d38e04198fe1",
+   "band": 4,
+   "names": [
+    "ship's bell",
+    "ships bell",
+    "bell"
+   ],
+   "note": "Ship's bells mark half-hours of a watch"
+  },
+  {
+   "id": "nakedmolerat",
+   "img": "7e646a31bed5de2e",
+   "band": 4,
+   "names": [
+    "naked mole rat",
+    "mole rat"
+   ],
+   "note": "They hardly feel pain and rarely get cancer"
+  },
+  {
+   "id": "waxwing",
+   "img": "abbe471e6fd52884",
+   "band": 4,
+   "names": [
+    "waxwing",
+    "cedar waxwing"
+   ],
+   "note": "Waxwings can get drunk on fermented berries"
+  },
+  {
+   "id": "dewarflask",
+   "img": "9db210199c974384",
+   "band": 4,
+   "names": [
+    "dewar flask",
+    "dewar",
+    "liquid nitrogen flask"
+   ],
+   "note": "It keeps liquid nitrogen cold"
+  },
+  {
+   "id": "radiometer",
+   "img": "5a313937e93fb61f",
+   "band": 4,
+   "names": [
+    "radiometer",
+    "crookes radiometer",
+    "light mill"
+   ],
+   "note": "Light makes its vanes spin"
+  },
+  {
+   "id": "dressform",
+   "img": "74463000593d8d85",
+   "band": 4,
+   "names": [
+    "dress form",
+    "mannequin",
+    "tailor's dummy"
+   ],
+   "note": "Tailors fit clothes on it"
+  },
+  {
+   "id": "copingsaw",
+   "img": "84d3d59baf278797",
+   "band": 4,
+   "names": [
+    "coping saw",
+    "saw"
+   ],
+   "note": "It cuts curves in wood"
+  },
+  {
+   "id": "daguerreotypecamera",
+   "img": "e70f6516655ddb42",
+   "band": 5,
+   "names": [
+    "daguerreotype camera",
+    "camera"
+   ],
+   "note": "The first photos took minutes to expose"
+  },
+  {
+   "id": "writingslope",
+   "img": "5080c7d9382b51ad",
+   "band": 5,
+   "names": [
+    "writing slope",
+    "writing box",
+    "lap desk"
+   ],
+   "note": "Travellers used it as a desk"
+  },
+  {
+   "id": "barreleye",
+   "img": "f175cf6fa63375e9",
+   "band": 5,
+   "names": [
+    "barreleye",
+    "spookfish"
+   ],
+   "note": "Its eyes look up through a see-through head"
+  },
+  {
+   "id": "damaru",
+   "img": "05382b4e07ea6f21",
+   "band": 5,
+   "names": [
+    "damaru"
+   ],
+   "note": "The god Shiva plays the damaru"
+  },
+  {
+   "id": "kamal",
+   "img": "c9c12d46bdfcd4b8",
+   "band": 6,
+   "names": [
+    "kamal"
+   ],
+   "note": "Arab sailors measured the Pole Star's height with it"
+  }
+ ]
+}
