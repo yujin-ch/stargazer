@@ -1,0 +1,209 @@
+{
+ "date": "2027-01-25",
+ "items": [
+  {
+   "id": "beanie",
+   "band": 1,
+   "desc": "knitted wool beanie hat with a pompom",
+   "names": "beanie, bobble hat, woolly hat, toque",
+   "note": "A pompom hat is called a toque in Canada"
+  },
+  {
+   "id": "bacon",
+   "band": 1,
+   "desc": "strips of crispy bacon",
+   "names": "bacon",
+   "note": "Bacon was a common food in ancient Rome"
+  },
+  {
+   "id": "laundrybasket",
+   "band": 1,
+   "desc": "wicker laundry basket with clothes",
+   "names": "laundry basket, laundry, hamper",
+   "note": "Some people use a chute"
+  },
+  {
+   "id": "limousine",
+   "band": 2,
+   "desc": "black stretch limousine",
+   "names": "limousine, limo",
+   "note": "Limos stretch for parties"
+  },
+  {
+   "id": "guineapig",
+   "band": 2,
+   "desc": "brown and white guinea pig",
+   "names": "guinea pig, cavy",
+   "note": "Guinea pigs jump for joy, called popcorning"
+  },
+  {
+   "id": "pirateship",
+   "band": 2,
+   "desc": "pirate ship with black sails",
+   "names": "pirate ship, ship",
+   "note": "Pirates flew the Jolly Roger"
+  },
+  {
+   "id": "houseboat",
+   "band": 2,
+   "desc": "houseboat",
+   "names": "houseboat, boat",
+   "note": "People live on houseboats in Amsterdam"
+  },
+  {
+   "id": "popcornmachine",
+   "band": 2,
+   "desc": "red popcorn machine",
+   "names": "popcorn machine, popcorn maker",
+   "note": "Popcorn carts were sold at fairs from 1885"
+  },
+  {
+   "id": "ticket",
+   "band": 2,
+   "desc": "red cinema ticket",
+   "names": "ticket, admit one",
+   "note": "Admit one tickets come on rolls"
+  },
+  {
+   "id": "busstop",
+   "band": 2,
+   "desc": "bus stop shelter",
+   "names": "bus stop",
+   "note": "Bus stops have timetables"
+  },
+  {
+   "id": "schnitzel",
+   "band": 3,
+   "desc": "schnitzel with a lemon wedge",
+   "names": "schnitzel, wiener schnitzel",
+   "note": "Wiener schnitzel is made of veal"
+  },
+  {
+   "id": "turkishdelight",
+   "band": 3,
+   "desc": "cubes of Turkish delight dusted with sugar",
+   "names": "turkish delight, lokum",
+   "note": "Turkish delight is over 200 years old"
+  },
+  {
+   "id": "jacks",
+   "band": 3,
+   "desc": "metal jacks and a red ball",
+   "names": "jacks, knucklebones",
+   "note": "Jacks was once played with sheep bones"
+  },
+  {
+   "id": "honeycomb",
+   "band": 3,
+   "desc": "piece of golden honeycomb",
+   "names": "honeycomb, honey",
+   "note": "Bees build perfect hexagons"
+  },
+  {
+   "id": "waspnest",
+   "band": 3,
+   "desc": "papery wasp nest",
+   "names": "wasp nest, hornet nest, nest",
+   "note": "Wasps make paper from chewed wood"
+  },
+  {
+   "id": "skiboots",
+   "band": 3,
+   "desc": "ski boots",
+   "names": "ski boots, boots",
+   "note": "Ski boots clip into bindings"
+  },
+  {
+   "id": "tinwhistle",
+   "band": 3,
+   "desc": "tin whistle",
+   "names": "tin whistle, penny whistle, whistle",
+   "note": "Tin whistles are big in Irish music"
+  },
+  {
+   "id": "eyechart",
+   "band": 4,
+   "desc": "Snellen eye chart",
+   "names": "eye chart, snellen chart",
+   "note": "It tests how well you see"
+  },
+  {
+   "id": "hornedlizard",
+   "band": 4,
+   "desc": "horned lizard",
+   "names": "horned lizard, horned toad",
+   "note": "It can squirt blood from its eyes"
+  },
+  {
+   "id": "socketset",
+   "band": 4,
+   "desc": "socket wrench set",
+   "names": "socket set, socket wrench, ratchet",
+   "note": "Sockets fit different bolts"
+  },
+  {
+   "id": "lucuma",
+   "band": 4,
+   "desc": "lucuma fruit",
+   "names": "lucuma",
+   "note": "It's an ice cream flavour in Peru"
+  },
+  {
+   "id": "loppers",
+   "band": 4,
+   "desc": "loppers",
+   "names": "loppers, pruners",
+   "note": "They cut branches"
+  },
+  {
+   "id": "seagrapes",
+   "band": 4,
+   "desc": "sea grapes seaweed",
+   "names": "sea grapes, green caviar, umibudo",
+   "note": "They pop in your mouth",
+   "bg": "grey"
+  },
+  {
+   "id": "sidewinder",
+   "band": 4,
+   "desc": "sidewinder rattlesnake moving sideways",
+   "names": "sidewinder, rattlesnake",
+   "note": "It moves sideways over sand"
+  },
+  {
+   "id": "volvelle",
+   "band": 5,
+   "desc": "paper volvelle with rotating discs",
+   "names": "volvelle, wheel chart",
+   "note": "It's a paper calculator"
+  },
+  {
+   "id": "suona",
+   "band": 5,
+   "desc": "suona, a Chinese double-reed horn with a flared brass bell",
+   "names": "suona, chinese oboe",
+   "note": "The suona is played at weddings and festivals"
+  },
+  {
+   "id": "psaltery",
+   "band": 5,
+   "desc": "psaltery, a triangular zither plucked or bowed",
+   "names": "psaltery, bowed psaltery",
+   "note": "It appears in medieval paintings"
+  },
+  {
+   "id": "marabou",
+   "band": 5,
+   "desc": "marabou stork with a bald head and throat pouch",
+   "names": "marabou, marabou stork",
+   "note": "It is called the undertaker bird"
+  },
+  {
+   "id": "posyholder",
+   "band": 6,
+   "desc": "posy holder, a small silver cone for flowers",
+   "names": "posy holder, tussie-mussie holder",
+   "note": "Ladies carried flowers in them"
+  }
+ ]
+}

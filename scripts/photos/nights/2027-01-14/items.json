@@ -1,0 +1,209 @@
+{
+ "date": "2027-01-14",
+ "items": [
+  {
+   "id": "blackberry",
+   "band": 1,
+   "desc": "pile of blackberries",
+   "names": "blackberries, blackberry, bramble",
+   "note": "Blackberries are not true berries"
+  },
+  {
+   "id": "matchbox",
+   "band": 1,
+   "desc": "open matchbox with red-tipped matches",
+   "names": "matches, matchbox, match",
+   "note": "Friction matches were invented in 1826"
+  },
+  {
+   "id": "hotchocolate",
+   "band": 1,
+   "desc": "mug of hot chocolate with marshmallows",
+   "names": "hot chocolate, cocoa, hot cocoa",
+   "note": "The Aztecs drank chocolate with chili"
+  },
+  {
+   "id": "printer",
+   "band": 2,
+   "desc": "office printer printing a page",
+   "names": "printer",
+   "note": "The first laser printer was made in 1969"
+  },
+  {
+   "id": "satellite",
+   "band": 2,
+   "desc": "satellite with solar panels",
+   "names": "satellite",
+   "note": "Sputnik was the first satellite in 1957"
+  },
+  {
+   "id": "origamicrane",
+   "band": 2,
+   "desc": "red origami paper crane",
+   "names": "origami crane, crane, origami",
+   "note": "Legend says folding 1,000 cranes grants a wish"
+  },
+  {
+   "id": "pedalboat",
+   "band": 2,
+   "desc": "swan pedal boat",
+   "names": "pedal boat, swan boat, paddle boat",
+   "note": "You pedal to make it go"
+  },
+  {
+   "id": "picnictable",
+   "band": 2,
+   "desc": "wooden picnic table",
+   "names": "picnic table, table",
+   "note": "Picnic tables have benches built in"
+  },
+  {
+   "id": "greenhouse",
+   "band": 2,
+   "desc": "glass greenhouse with plants",
+   "names": "greenhouse, glasshouse",
+   "note": "Greenhouses trap heat",
+   "bg": "grey"
+  },
+  {
+   "id": "usbstick",
+   "band": 2,
+   "desc": "USB flash drive",
+   "names": "usb stick, flash drive, usb, memory stick",
+   "note": "USB sticks replaced floppy disks"
+  },
+  {
+   "id": "labelmaker",
+   "band": 3,
+   "desc": "label maker with tape",
+   "names": "label maker, labeller",
+   "note": "Label makers print sticky labels"
+  },
+  {
+   "id": "gulabjamun",
+   "band": 3,
+   "desc": "bowl of gulab jamun in syrup",
+   "names": "gulab jamun",
+   "note": "Gulab means rose"
+  },
+  {
+   "id": "harpyeagle",
+   "band": 3,
+   "desc": "harpy eagle with a feathered crest",
+   "names": "harpy eagle, eagle",
+   "note": "Its talons are as big as a bear's claws"
+  },
+  {
+   "id": "bumblebee",
+   "band": 3,
+   "desc": "fuzzy bumblebee on a flower",
+   "names": "bumblebee, bee, bumble bee",
+   "note": "Bumblebees buzz to shake out pollen"
+  },
+  {
+   "id": "frigatebird",
+   "band": 3,
+   "desc": "frigatebird with a red throat pouch puffed up",
+   "names": "frigatebird, frigate bird",
+   "note": "Frigatebirds can stay aloft for weeks"
+  },
+  {
+   "id": "marlin",
+   "band": 3,
+   "desc": "blue marlin leaping with its spear bill",
+   "names": "marlin, blue marlin, swordfish",
+   "note": "Marlins are among the fastest fish"
+  },
+  {
+   "id": "frilledlizard",
+   "band": 3,
+   "desc": "frilled lizard with its frill open",
+   "names": "frilled lizard, frill-necked lizard",
+   "note": "It opens its frill to scare enemies"
+  },
+  {
+   "id": "scalpel",
+   "band": 4,
+   "desc": "surgical scalpel",
+   "names": "scalpel",
+   "note": "Scalpel blades are very sharp"
+  },
+  {
+   "id": "alligatorgar",
+   "band": 4,
+   "desc": "alligator gar with a long toothy snout",
+   "names": "alligator gar, gar",
+   "note": "Gars are older than the dinosaurs' extinction"
+  },
+  {
+   "id": "allspice",
+   "band": 4,
+   "desc": "allspice berries",
+   "names": "allspice, pimento",
+   "note": "It tastes like many spices"
+  },
+  {
+   "id": "oarfish",
+   "band": 4,
+   "desc": "oarfish, a very long silver ribbon fish with a red crest",
+   "names": "oarfish, king of herrings",
+   "note": "Oarfish can grow 8 metres long"
+  },
+  {
+   "id": "lilacbreastedroller",
+   "band": 4,
+   "desc": "lilac-breasted roller",
+   "names": "roller, lilac-breasted roller",
+   "note": "Rollers tumble in the air"
+  },
+  {
+   "id": "inhaler",
+   "band": 4,
+   "desc": "asthma inhaler",
+   "names": "inhaler, puffer",
+   "note": "It helps people breathe"
+  },
+  {
+   "id": "spoolofthread",
+   "band": 4,
+   "desc": "spools of thread",
+   "names": "thread, spool of thread, spool, cotton reel",
+   "note": "Thread was once wound on wooden spools"
+  },
+  {
+   "id": "voltaicpile",
+   "band": 5,
+   "desc": "voltaic pile of stacked discs",
+   "names": "voltaic pile, battery",
+   "note": "Volta made the first battery in 1800"
+  },
+  {
+   "id": "crystalradio",
+   "band": 5,
+   "desc": "crystal radio set with headphones",
+   "names": "crystal radio, crystal set",
+   "note": "It needs no battery"
+  },
+  {
+   "id": "hardangerfiddle",
+   "band": 5,
+   "desc": "Hardanger fiddle with ornate inlay and sympathetic strings",
+   "names": "hardanger fiddle, hardingfele",
+   "note": "It is Norway's national instrument"
+  },
+  {
+   "id": "blobfish",
+   "band": 5,
+   "desc": "blobfish with a droopy face",
+   "names": "blobfish",
+   "note": "It looks normal in the deep sea"
+  },
+  {
+   "id": "possetpot",
+   "band": 6,
+   "desc": "posset pot, a two-handled pottery pot with a spout",
+   "names": "posset pot",
+   "note": "Posset was hot milk curdled with ale"
+  }
+ ]
+}

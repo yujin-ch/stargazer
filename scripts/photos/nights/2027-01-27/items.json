@@ -1,0 +1,210 @@
+{
+ "date": "2027-01-27",
+ "items": [
+  {
+   "id": "raincoat",
+   "band": 1,
+   "desc": "yellow raincoat with a hood",
+   "names": "raincoat, rain jacket, mac",
+   "note": "Charles Macintosh made a waterproof coat in 1824"
+  },
+  {
+   "id": "stove",
+   "band": 1,
+   "desc": "gas stove with blue flames",
+   "names": "stove, cooker, hob",
+   "note": "Gas stoves first appeared in the 1820s"
+  },
+  {
+   "id": "coin",
+   "band": 1,
+   "desc": "shiny gold coin",
+   "names": "coin, gold coin",
+   "note": "The first coins were made in Lydia about 2,600 years ago"
+  },
+  {
+   "id": "licorice",
+   "band": 2,
+   "desc": "twisted red and black licorice",
+   "names": "licorice, liquorice",
+   "note": "Licorice comes from a root"
+  },
+  {
+   "id": "bubbletea",
+   "band": 2,
+   "desc": "bubble tea with tapioca pearls and a wide straw",
+   "names": "bubble tea, boba, boba tea",
+   "note": "Bubble tea comes from Taiwan"
+  },
+  {
+   "id": "basil",
+   "band": 2,
+   "desc": "pot of basil",
+   "names": "basil",
+   "note": "Basil goes in pesto",
+   "bg": "grey"
+  },
+  {
+   "id": "lawnflamingo",
+   "band": 2,
+   "desc": "pink plastic lawn flamingo",
+   "names": "lawn flamingo, plastic flamingo, flamingo",
+   "note": "The plastic flamingo was designed in 1957"
+  },
+  {
+   "id": "cementmixer",
+   "band": 2,
+   "desc": "cement mixer truck",
+   "names": "cement mixer, concrete mixer, mixer truck",
+   "note": "The drum keeps turning so concrete stays wet"
+  },
+  {
+   "id": "scone",
+   "band": 2,
+   "desc": "scone with jam and cream",
+   "names": "scone",
+   "note": "The Cornish put jam first, Devon cream first"
+  },
+  {
+   "id": "wardrobe",
+   "band": 2,
+   "desc": "wooden wardrobe",
+   "names": "wardrobe, closet, armoire",
+   "note": "Narnia was through a wardrobe"
+  },
+  {
+   "id": "musicstand",
+   "band": 3,
+   "desc": "music stand with sheet music",
+   "names": "music stand",
+   "note": "Musicians read from music stands"
+  },
+  {
+   "id": "filmcamera",
+   "band": 3,
+   "desc": "35mm film camera",
+   "names": "film camera, camera",
+   "note": "35mm film came from movie film"
+  },
+  {
+   "id": "bullfinch",
+   "band": 3,
+   "desc": "bullfinch with a pink chest",
+   "names": "bullfinch, finch",
+   "note": "Bullfinches eat fruit tree buds"
+  },
+  {
+   "id": "modem",
+   "band": 3,
+   "desc": "dial-up modem",
+   "names": "modem",
+   "note": "Dial-up modems screeched when connecting"
+  },
+  {
+   "id": "chefshat",
+   "band": 3,
+   "desc": "white chef's hat",
+   "names": "chef's hat, toque",
+   "note": "A chef's hat once had 100 pleats"
+  },
+  {
+   "id": "funnel",
+   "band": 3,
+   "desc": "kitchen funnel",
+   "names": "funnel",
+   "note": "Funnels guide liquid into bottles"
+  },
+  {
+   "id": "archery",
+   "band": 3,
+   "desc": "archery target with arrows",
+   "names": "archery, target, bow and arrow",
+   "note": "Archery is over 10,000 years old"
+  },
+  {
+   "id": "softshellturtle",
+   "band": 4,
+   "desc": "softshell turtle with a long snout",
+   "names": "softshell turtle, turtle",
+   "note": "Its shell is leathery"
+  },
+  {
+   "id": "wobbegong",
+   "band": 4,
+   "desc": "wobbegong carpet shark with a fringed face",
+   "names": "wobbegong, carpet shark",
+   "note": "It lies hidden on the sea floor"
+  },
+  {
+   "id": "jujube",
+   "band": 4,
+   "desc": "jujube dates",
+   "names": "jujube, red date",
+   "note": "They're eaten dried"
+  },
+  {
+   "id": "lemongrass",
+   "band": 4,
+   "desc": "stalks of lemongrass",
+   "names": "lemongrass",
+   "note": "It smells of lemon",
+   "bg": "grey"
+  },
+  {
+   "id": "tomatofrog",
+   "band": 4,
+   "desc": "tomato frog",
+   "names": "tomato frog",
+   "note": "It puffs up when scared"
+  },
+  {
+   "id": "brazilnut",
+   "band": 4,
+   "desc": "brazil nuts in a pod",
+   "names": "brazil nuts, brazil nut",
+   "note": "They grow in a coconut-like pod"
+  },
+  {
+   "id": "papercutter",
+   "band": 4,
+   "desc": "paper guillotine cutter",
+   "names": "paper cutter, guillotine, paper trimmer",
+   "note": "It cuts stacks of paper"
+  },
+  {
+   "id": "speakingtube",
+   "band": 5,
+   "desc": "brass speaking tube with a whistle",
+   "names": "speaking tube, voice pipe",
+   "note": "Ships used them between decks"
+  },
+  {
+   "id": "huemul",
+   "band": 5,
+   "desc": "huemul, a stocky Andean deer",
+   "names": "huemul, south andean deer",
+   "note": "It is on Chile's coat of arms"
+  },
+  {
+   "id": "distaff",
+   "band": 5,
+   "desc": "wooden distaff holding flax",
+   "names": "distaff",
+   "note": "The distaff side means the women's side of a family"
+  },
+  {
+   "id": "frenchcurves",
+   "band": 5,
+   "desc": "set of plastic French curves",
+   "names": "french curves, french curve",
+   "note": "Draughtsmen drew smooth curves with them"
+  },
+  {
+   "id": "glovestretcher",
+   "band": 6,
+   "desc": "glove stretcher, wooden tongs for widening glove fingers",
+   "names": "glove stretcher",
+   "note": "It stretched tight kid gloves"
+  }
+ ]
+}

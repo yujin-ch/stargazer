@@ -1,0 +1,211 @@
+{
+ "date": "2027-01-31",
+ "items": [
+  {
+   "id": "soap",
+   "band": 1,
+   "desc": "bar of soap with bubbles",
+   "names": "soap, bar of soap",
+   "note": "Soap was made in Babylon 4,500 years ago"
+  },
+  {
+   "id": "shampoo",
+   "band": 1,
+   "desc": "bottle of shampoo with a pump",
+   "names": "shampoo, shampoo bottle",
+   "note": "Shampoo comes from a Hindi word for massage"
+  },
+  {
+   "id": "apron",
+   "band": 1,
+   "desc": "red and white checked kitchen apron",
+   "names": "apron",
+   "note": "An apron was once a napron"
+  },
+  {
+   "id": "spaceshuttle",
+   "band": 2,
+   "desc": "space shuttle",
+   "names": "space shuttle, shuttle",
+   "note": "The shuttle flew 135 missions"
+  },
+  {
+   "id": "nutsandbolts",
+   "band": 2,
+   "desc": "nuts and bolts",
+   "names": "nuts and bolts, bolt, nut",
+   "note": "Bolts screw into nuts"
+  },
+  {
+   "id": "nuggets",
+   "band": 2,
+   "desc": "chicken nuggets with dipping sauce",
+   "names": "chicken nuggets, nuggets",
+   "note": "Chicken nuggets were invented in the 1950s"
+  },
+  {
+   "id": "emu",
+   "band": 2,
+   "desc": "emu, a tall shaggy brown flightless bird",
+   "names": "emu",
+   "note": "Emus can run at 50 km/h"
+  },
+  {
+   "id": "quilt",
+   "band": 2,
+   "desc": "patchwork quilt folded",
+   "names": "quilt, patchwork quilt, blanket",
+   "note": "Quilts are made of sewn layers"
+  },
+  {
+   "id": "modelingclay",
+   "band": 2,
+   "desc": "lumps of coloured modelling clay",
+   "names": "clay, modeling clay, plasticine, playdough",
+   "note": "Plasticine was invented in 1897"
+  },
+  {
+   "id": "bluejay",
+   "band": 2,
+   "desc": "blue jay with a crest",
+   "names": "blue jay, jay",
+   "note": "Blue jays can copy hawk calls"
+  },
+  {
+   "id": "spicerack",
+   "band": 3,
+   "desc": "wooden spice rack with jars",
+   "names": "spice rack, spices",
+   "note": "Spices once cost more than gold"
+  },
+  {
+   "id": "gannet",
+   "band": 3,
+   "desc": "northern gannet with a yellow head",
+   "names": "gannet",
+   "note": "Gannets dive into the sea at 100 km/h"
+  },
+  {
+   "id": "bluetit",
+   "band": 3,
+   "desc": "blue tit",
+   "names": "blue tit, tit",
+   "note": "Blue tits can learn to open milk bottles"
+  },
+  {
+   "id": "bobsled",
+   "band": 3,
+   "desc": "bobsleigh",
+   "names": "bobsled, bobsleigh",
+   "note": "Bobsleds reach 150 km/h"
+  },
+  {
+   "id": "swimgoggles",
+   "band": 3,
+   "desc": "blue swim goggles",
+   "names": "goggles, swim goggles, swimming goggles",
+   "note": "Goggles protect eyes from chlorine"
+  },
+  {
+   "id": "impala",
+   "band": 3,
+   "desc": "impala with lyre-shaped horns",
+   "names": "impala, antelope",
+   "note": "Impalas can leap 3 metres high"
+  },
+  {
+   "id": "chai",
+   "band": 3,
+   "desc": "cup of masala chai with spices",
+   "names": "chai, masala chai, tea",
+   "note": "Chai means tea"
+  },
+  {
+   "id": "hurricanelamp",
+   "band": 4,
+   "desc": "hurricane oil lamp",
+   "names": "hurricane lamp, oil lamp, lantern",
+   "note": "Its glass shields the flame from wind",
+   "bg": "grey"
+  },
+  {
+   "id": "stonefish",
+   "band": 4,
+   "desc": "stonefish that looks like a rock",
+   "names": "stonefish",
+   "note": "It's the most venomous fish"
+  },
+  {
+   "id": "cloche",
+   "band": 4,
+   "desc": "glass garden cloche",
+   "names": "cloche, bell jar",
+   "note": "It protects young plants",
+   "bg": "grey"
+  },
+  {
+   "id": "oriole",
+   "band": 4,
+   "desc": "golden oriole",
+   "names": "oriole, golden oriole",
+   "note": "Orioles weave hanging nests"
+  },
+  {
+   "id": "mameysapote",
+   "band": 4,
+   "desc": "mamey sapote, brown with salmon-orange flesh",
+   "names": "mamey, mamey sapote",
+   "note": "It tastes like sweet potato pie"
+  },
+  {
+   "id": "jaguarundi",
+   "band": 4,
+   "desc": "jaguarundi, a sleek reddish wild cat",
+   "names": "jaguarundi",
+   "note": "It looks more like a weasel than a cat"
+  },
+  {
+   "id": "pinenuts",
+   "band": 4,
+   "desc": "pine nuts",
+   "names": "pine nuts, pignoli",
+   "note": "They're in pesto"
+  },
+  {
+   "id": "tanpura",
+   "band": 5,
+   "desc": "tanpura, a long-necked Indian drone lute with a round gourd",
+   "names": "tanpura, tambura",
+   "note": "It plays a steady drone"
+  },
+  {
+   "id": "stockticker",
+   "band": 5,
+   "desc": "stock ticker machine under a glass dome",
+   "names": "stock ticker, ticker tape machine",
+   "note": "Ticker tape parades came from its tape",
+   "bg": "grey"
+  },
+  {
+   "id": "foucaultpendulum",
+   "band": 5,
+   "desc": "Foucault pendulum over a ring of pins",
+   "names": "foucault pendulum, pendulum",
+   "note": "It shows the Earth turning"
+  },
+  {
+   "id": "rebab",
+   "band": 5,
+   "desc": "rebab, a bowed instrument with a skin-covered body on a spike",
+   "names": "rebab, rabab",
+   "note": "It is one of the oldest bowed instruments"
+  },
+  {
+   "id": "quizzingglass",
+   "band": 6,
+   "desc": "quizzing glass, a single lens on a handle",
+   "names": "quizzing glass",
+   "note": "Regency dandies peered through them"
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+# date | band | id | what to draw | names | note | bg
+2027-01-29|1|sausage|grilled sausages|sausage, sausages, bangers|Sausages are one of the oldest preserved foods|
+2027-01-29|1|birdnest|bird nest with three blue eggs|nest, bird nest, eggs|Some birds' nests are used for soup|
+2027-01-29|1|battery|AA battery, copper top and black body|battery, aa battery|The word battery was first used for electricity by Benjamin Franklin|
+2027-01-29|2|newt|orange-bellied newt|newt, salamander|Newts can regrow lost legs|
+2027-01-29|2|budgie|green and yellow budgerigar|budgie, budgerigar, parakeet|Budgies can learn hundreds of words|grey
+2027-01-29|2|pagoda|red pagoda|pagoda|Pagodas have many roofs|
+2027-01-29|2|circustent|striped circus tent|circus tent, big top, tent|The big top is a circus tent|
+2027-01-29|2|birdfeeder|bird feeder with seeds|bird feeder, feeder|Feeders help birds in winter|
+2027-01-29|2|cremebrulee|crème brûlée with a caramelised top|creme brulee, crème brûlée|You crack the sugar top with a spoon|
+2027-01-29|2|hummus|bowl of hummus with olive oil|hummus, houmous|Hummus means chickpea in Arabic|
+2027-01-29|3|ramekin|ramekin dish|ramekin|Ramekins are for soufflés and crème brûlée|
+2027-01-29|3|lovebird|pair of lovebirds|lovebirds, lovebird|Lovebirds sit close together|grey
+2027-01-29|3|bobcat|bobcat with a short bobbed tail|bobcat, lynx|Bobcats are named for their short tail|
+2027-01-29|3|moussaka|moussaka slice|moussaka|Moussaka has layers of aubergine|
+2027-01-29|3|rugbyball|rugby ball|rugby ball, rugby, football|Rugby started at a school in 1823|
+2027-01-29|3|cdplayer|portable CD player|cd player, discman|CDs hold 74 minutes of music|
+2027-01-29|3|python|coiled ball python|python, snake, ball python|Ball pythons curl into a ball|
+2027-01-29|4|leafinsect|leaf insect|leaf insect|It looks just like a leaf|grey
+2027-01-29|4|pitcherandbasin|washstand pitcher and basin|pitcher and basin, jug and bowl|People washed with them before taps|
+2027-01-29|4|marula|marula fruit|marula|Elephants love marula fruit|
+2027-01-29|4|slidingbevel|sliding bevel|sliding bevel, bevel gauge|It copies angles|
+2027-01-29|4|shiitake|shiitake mushrooms|shiitake, mushroom|They grow on logs|
+2027-01-29|4|fireplacetools|fireplace tool set|fireplace tools, poker, fire irons|The poker stirs the fire|
+2027-01-29|4|burdock|burdock root|burdock, gobo|It's eaten in Japan|
+2027-01-29|5|inductioncoil|induction coil|induction coil, ruhmkorff coil|It makes high-voltage sparks|
+2027-01-29|5|saddlebilledstork|saddle-billed stork with a red and black bill|saddle-billed stork, stork|It is Africa's tallest stork|
+2027-01-29|5|chiru|Tibetan antelope chiru with long straight horns|chiru, tibetan antelope|Its wool is the finest in the world|
+2027-01-29|5|linsang|banded linsang, a slender spotted cat-like animal|linsang|It lives in Southeast Asian forests|
+2027-01-29|6|spitjack|spit jack, a clockwork roasting jack before a fire|spit jack, roasting jack, bottle jack|It turned meat in front of the fire|
+2027-01-30|1|rainboots|pair of red rubber rain boots|rain boots, wellies, wellington boots, gumboots|Wellies are named after the Duke of Wellington|
+2027-01-30|1|babybottle|baby bottle with milk|baby bottle, bottle|Ancient babies drank from clay bottles|
+2027-01-30|1|sweater|red knitted Christmas sweater with snowflakes|sweater, jumper, jersey, pullover|Jersey sweaters come from the island of Jersey|
+2027-01-30|2|honeydew|honeydew melon cut open|honeydew, melon|Honeydew has pale green flesh|grey
+2027-01-30|2|spacestation|space station with solar panels|space station, iss|The ISS goes round Earth every 90 minutes|
+2027-01-30|2|keyboard|computer keyboard|keyboard, computer keyboard|QWERTY was designed for typewriters|
+2027-01-30|2|projector|video projector|projector|Projectors make big pictures on walls|
+2027-01-30|2|carouselhorse|painted carousel horse on a pole|carousel horse, carousel, merry-go-round|Carousels came from knights' training games|
+2027-01-30|2|cargoship|cargo ship with containers|cargo ship, container ship, ship|Most goods travel by ship|
+2027-01-30|2|quadbike|quad bike|quad bike, atv, four-wheeler, quad|Quads have four wheels|
+2027-01-30|3|jalebi|orange jalebi spirals|jalebi|Jalebi is soaked in syrup|
+2027-01-30|3|volleyball|volleyball|volleyball, ball|Volleyball was invented in 1895|
+2027-01-30|3|butterdish|butter dish with a lid|butter dish|It keeps butter soft|
+2027-01-30|3|pingpongtable|ping pong table with paddles|ping pong, table tennis|Ping pong began as a parlour game|
+2027-01-30|3|puma|puma (cougar) crouching|puma, cougar, mountain lion|The puma has more names than any other mammal|
+2027-01-30|3|spermwhale|sperm whale with a huge square head|sperm whale, whale|Sperm whales have the biggest brains of any animal|
+2027-01-30|3|satay|chicken satay skewers with peanut sauce|satay, sate|Satay comes from Java|
+2027-01-30|4|pitanga|Surinam cherries, ribbed red|pitanga, surinam cherry|It's ribbed like a pumpkin|
+2027-01-30|4|trysquare|try square|try square, square|It checks right angles|
+2027-01-30|4|mantelclock|wooden mantel clock|mantel clock, clock|It sits on a mantelpiece|
+2027-01-30|4|desiccator|glass desiccator|desiccator|It keeps things dry|grey
+2027-01-30|4|mousebird|speckled mousebird|mousebird|Mousebirds creep like mice|
+2027-01-30|4|sandcat|sand cat, a small sandy wild cat with wide ears|sand cat|Furry feet protect it from hot sand|
+2027-01-30|4|enoki|enoki mushrooms|enoki, enokitake|They grow in long thin clusters|
+2027-01-30|5|sealmatrix|medieval bronze seal matrix|seal matrix, seal|It pressed designs into wax|
+2027-01-30|5|lacemakerslamp|lacemaker's lamp, a water-filled glass globe|lacemaker's lamp, flash, condenser|It focused candlelight|grey
+2027-01-30|5|pacarana|pacarana, a big slow spotted rodent|pacarana|Its name means false paca|
+2027-01-30|5|gutenbergpress|wooden Gutenberg printing press|printing press, gutenberg press, press|Gutenberg printed his Bible around 1455|
+2027-01-30|6|lur|Bronze Age lur, a long curved bronze horn|lur, bronze lur|Lurs are found in Danish bogs|
+2027-01-31|1|soap|bar of soap with bubbles|soap, bar of soap|Soap was made in Babylon 4,500 years ago|
+2027-01-31|1|shampoo|bottle of shampoo with a pump|shampoo, shampoo bottle|Shampoo comes from a Hindi word for massage|
+2027-01-31|1|apron|red and white checked kitchen apron|apron|An apron was once a napron|
+2027-01-31|2|spaceshuttle|space shuttle|space shuttle, shuttle|The shuttle flew 135 missions|
+2027-01-31|2|nutsandbolts|nuts and bolts|nuts and bolts, bolt, nut|Bolts screw into nuts|
+2027-01-31|2|nuggets|chicken nuggets with dipping sauce|chicken nuggets, nuggets|Chicken nuggets were invented in the 1950s|
+2027-01-31|2|emu|emu, a tall shaggy brown flightless bird|emu|Emus can run at 50 km/h|
+2027-01-31|2|quilt|patchwork quilt folded|quilt, patchwork quilt, blanket|Quilts are made of sewn layers|
+2027-01-31|2|modelingclay|lumps of coloured modelling clay|clay, modeling clay, plasticine, playdough|Plasticine was invented in 1897|
+2027-01-31|2|bluejay|blue jay with a crest|blue jay, jay|Blue jays can copy hawk calls|
+2027-01-31|3|spicerack|wooden spice rack with jars|spice rack, spices|Spices once cost more than gold|
+2027-01-31|3|gannet|northern gannet with a yellow head|gannet|Gannets dive into the sea at 100 km/h|
+2027-01-31|3|bluetit|blue tit|blue tit, tit|Blue tits can learn to open milk bottles|
+2027-01-31|3|bobsled|bobsleigh|bobsled, bobsleigh|Bobsleds reach 150 km/h|
+2027-01-31|3|swimgoggles|blue swim goggles|goggles, swim goggles, swimming goggles|Goggles protect eyes from chlorine|
+2027-01-31|3|impala|impala with lyre-shaped horns|impala, antelope|Impalas can leap 3 metres high|
+2027-01-31|3|chai|cup of masala chai with spices|chai, masala chai, tea|Chai means tea|
+2027-01-31|4|hurricanelamp|hurricane oil lamp|hurricane lamp, oil lamp, lantern|Its glass shields the flame from wind|grey
+2027-01-31|4|stonefish|stonefish that looks like a rock|stonefish|It's the most venomous fish|
+2027-01-31|4|cloche|glass garden cloche|cloche, bell jar|It protects young plants|grey
+2027-01-31|4|oriole|golden oriole|oriole, golden oriole|Orioles weave hanging nests|
+2027-01-31|4|mameysapote|mamey sapote, brown with salmon-orange flesh|mamey, mamey sapote|It tastes like sweet potato pie|
+2027-01-31|4|jaguarundi|jaguarundi, a sleek reddish wild cat|jaguarundi|It looks more like a weasel than a cat|
+2027-01-31|4|pinenuts|pine nuts|pine nuts, pignoli|They're in pesto|
+2027-01-31|5|tanpura|tanpura, a long-necked Indian drone lute with a round gourd|tanpura, tambura|It plays a steady drone|
+2027-01-31|5|stockticker|stock ticker machine under a glass dome|stock ticker, ticker tape machine|Ticker tape parades came from its tape|grey
+2027-01-31|5|foucaultpendulum|Foucault pendulum over a ring of pins|foucault pendulum, pendulum|It shows the Earth turning|
+2027-01-31|5|rebab|rebab, a bowed instrument with a skin-covered body on a spike|rebab, rabab|It is one of the oldest bowed instruments|
+2027-01-31|6|quizzingglass|quizzing glass, a single lens on a handle|quizzing glass|Regency dandies peered through them|

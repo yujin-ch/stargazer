@@ -1,0 +1,210 @@
+{
+ "date": "2027-01-16",
+ "items": [
+  {
+   "id": "fence",
+   "band": 1,
+   "desc": "white picket fence",
+   "names": "fence, picket fence",
+   "note": "Picket fences come from early American homes"
+  },
+  {
+   "id": "wallet",
+   "band": 1,
+   "desc": "brown leather wallet",
+   "names": "wallet",
+   "note": "Wallet once meant a bag for food"
+  },
+  {
+   "id": "towel",
+   "band": 1,
+   "desc": "folded fluffy blue towel",
+   "names": "towel",
+   "note": "Towel Day is on May 25"
+  },
+  {
+   "id": "windturbine",
+   "band": 2,
+   "desc": "white wind turbine",
+   "names": "wind turbine, windmill",
+   "note": "A turbine blade can be 100 m long"
+  },
+  {
+   "id": "brusselssprouts",
+   "band": 2,
+   "desc": "pile of Brussels sprouts",
+   "names": "brussels sprouts, sprouts",
+   "note": "They grow on a tall stalk",
+   "bg": "grey"
+  },
+  {
+   "id": "jellybeans",
+   "band": 2,
+   "desc": "pile of colourful jelly beans",
+   "names": "jelly beans, jellybeans",
+   "note": "Easter jelly beans began in the 1930s"
+  },
+  {
+   "id": "rollercoaster",
+   "band": 2,
+   "desc": "roller coaster with a loop",
+   "names": "roller coaster, rollercoaster, coaster",
+   "note": "The first loop coaster was in 1846"
+  },
+  {
+   "id": "dumptruck",
+   "band": 2,
+   "desc": "yellow dump truck",
+   "names": "dump truck, tipper truck, truck",
+   "note": "Dump trucks tip their loads"
+  },
+  {
+   "id": "seesaw",
+   "band": 2,
+   "desc": "playground seesaw",
+   "names": "seesaw, teeter-totter",
+   "note": "A seesaw is a lever"
+  },
+  {
+   "id": "marker",
+   "band": 2,
+   "desc": "set of coloured markers",
+   "names": "markers, marker, felt tip pens",
+   "note": "Felt-tip pens came in the 1960s"
+  },
+  {
+   "id": "halva",
+   "band": 3,
+   "desc": "block of halva",
+   "names": "halva, halwa",
+   "note": "Halva is made from sesame"
+  },
+  {
+   "id": "stockpot",
+   "band": 3,
+   "desc": "big stockpot",
+   "names": "stockpot, pot",
+   "note": "Stockpots make soup for crowds"
+  },
+  {
+   "id": "fencing",
+   "band": 3,
+   "desc": "fencing mask and foil",
+   "names": "fencing, foil, fencing mask, sword",
+   "note": "Fencing has been in every modern Olympics"
+  },
+  {
+   "id": "backgammon",
+   "band": 3,
+   "desc": "backgammon board",
+   "names": "backgammon",
+   "note": "Backgammon is one of the oldest board games"
+  },
+  {
+   "id": "yogamat",
+   "band": 3,
+   "desc": "rolled yoga mat",
+   "names": "yoga mat, mat",
+   "note": "Yoga is about 5,000 years old"
+  },
+  {
+   "id": "bowlingball",
+   "band": 3,
+   "desc": "bowling ball and pins",
+   "names": "bowling ball, bowling",
+   "note": "Bowling balls have three holes"
+  },
+  {
+   "id": "kitchentimer",
+   "band": 3,
+   "desc": "tomato-shaped kitchen timer",
+   "names": "kitchen timer, timer, egg timer",
+   "note": "The Pomodoro method is named after a tomato timer"
+  },
+  {
+   "id": "letteropener",
+   "band": 4,
+   "desc": "letter opener",
+   "names": "letter opener, paper knife",
+   "note": "It slits envelopes"
+  },
+  {
+   "id": "peccary",
+   "band": 4,
+   "desc": "collared peccary",
+   "names": "peccary, javelina",
+   "note": "Peccaries live in herds"
+  },
+  {
+   "id": "seamripper",
+   "band": 4,
+   "desc": "seam ripper",
+   "names": "seam ripper, stitch ripper",
+   "note": "It unpicks stitches"
+  },
+  {
+   "id": "boltcutters",
+   "band": 4,
+   "desc": "bolt cutters",
+   "names": "bolt cutters",
+   "note": "They cut chains and locks"
+  },
+  {
+   "id": "redriverhog",
+   "band": 4,
+   "desc": "red river hog with ear tufts",
+   "names": "red river hog, bush pig",
+   "note": "It's the most colourful pig"
+  },
+  {
+   "id": "yardlongbean",
+   "band": 4,
+   "desc": "yardlong beans",
+   "names": "yardlong bean, snake bean, long bean",
+   "note": "They can grow very long",
+   "bg": "grey"
+  },
+  {
+   "id": "guava",
+   "band": 4,
+   "desc": "pink guava cut open",
+   "names": "guava",
+   "note": "Guavas have lots of vitamin C"
+  },
+  {
+   "id": "cylinderphonograph",
+   "band": 5,
+   "desc": "Edison cylinder phonograph with a horn",
+   "names": "phonograph, cylinder phonograph, edison phonograph",
+   "note": "Edison first recorded Mary Had a Little Lamb"
+  },
+  {
+   "id": "gelada",
+   "band": 5,
+   "desc": "gelada with a red chest patch and long mane",
+   "names": "gelada, gelada baboon",
+   "note": "It mostly eats grass"
+  },
+  {
+   "id": "curta",
+   "band": 5,
+   "desc": "Curta calculator, a small hand-cranked cylinder",
+   "names": "curta, curta calculator",
+   "note": "Rally drivers used them"
+  },
+  {
+   "id": "typecase",
+   "band": 5,
+   "desc": "printer's type case with compartments of metal letters",
+   "names": "type case, job case, typecase",
+   "note": "Upper and lower case come from these drawers"
+  },
+  {
+   "id": "rattleback",
+   "band": 6,
+   "desc": "rattleback, a wooden spinning top shaped like a canoe",
+   "names": "rattleback, celt",
+   "note": "It spins one way and reverses"
+  }
+ ]
+}

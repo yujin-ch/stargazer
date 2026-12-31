@@ -1,0 +1,623 @@
+{
+ "date": "week-01-29",
+ "items": [
+  {
+   "id": "sausage",
+   "band": 1,
+   "desc": "grilled sausages",
+   "names": "sausage, sausages, bangers",
+   "note": "Sausages are one of the oldest preserved foods"
+  },
+  {
+   "id": "birdnest",
+   "band": 1,
+   "desc": "bird nest with three blue eggs",
+   "names": "nest, bird nest, eggs",
+   "note": "Some birds' nests are used for soup"
+  },
+  {
+   "id": "battery",
+   "band": 1,
+   "desc": "AA battery, copper top and black body",
+   "names": "battery, aa battery",
+   "note": "The word battery was first used for electricity by Benjamin Franklin"
+  },
+  {
+   "id": "newt",
+   "band": 2,
+   "desc": "orange-bellied newt",
+   "names": "newt, salamander",
+   "note": "Newts can regrow lost legs"
+  },
+  {
+   "id": "budgie",
+   "band": 2,
+   "desc": "green and yellow budgerigar",
+   "names": "budgie, budgerigar, parakeet",
+   "note": "Budgies can learn hundreds of words",
+   "bg": "grey"
+  },
+  {
+   "id": "pagoda",
+   "band": 2,
+   "desc": "red pagoda",
+   "names": "pagoda",
+   "note": "Pagodas have many roofs"
+  },
+  {
+   "id": "circustent",
+   "band": 2,
+   "desc": "striped circus tent",
+   "names": "circus tent, big top, tent",
+   "note": "The big top is a circus tent"
+  },
+  {
+   "id": "birdfeeder",
+   "band": 2,
+   "desc": "bird feeder with seeds",
+   "names": "bird feeder, feeder",
+   "note": "Feeders help birds in winter"
+  },
+  {
+   "id": "cremebrulee",
+   "band": 2,
+   "desc": "crème brûlée with a caramelised top",
+   "names": "creme brulee, crème brûlée",
+   "note": "You crack the sugar top with a spoon"
+  },
+  {
+   "id": "hummus",
+   "band": 2,
+   "desc": "bowl of hummus with olive oil",
+   "names": "hummus, houmous",
+   "note": "Hummus means chickpea in Arabic"
+  },
+  {
+   "id": "ramekin",
+   "band": 3,
+   "desc": "ramekin dish",
+   "names": "ramekin",
+   "note": "Ramekins are for soufflés and crème brûlée"
+  },
+  {
+   "id": "lovebird",
+   "band": 3,
+   "desc": "pair of lovebirds",
+   "names": "lovebirds, lovebird",
+   "note": "Lovebirds sit close together",
+   "bg": "grey"
+  },
+  {
+   "id": "bobcat",
+   "band": 3,
+   "desc": "bobcat with a short bobbed tail",
+   "names": "bobcat, lynx",
+   "note": "Bobcats are named for their short tail"
+  },
+  {
+   "id": "moussaka",
+   "band": 3,
+   "desc": "moussaka slice",
+   "names": "moussaka",
+   "note": "Moussaka has layers of aubergine"
+  },
+  {
+   "id": "rugbyball",
+   "band": 3,
+   "desc": "rugby ball",
+   "names": "rugby ball, rugby, football",
+   "note": "Rugby started at a school in 1823"
+  },
+  {
+   "id": "cdplayer",
+   "band": 3,
+   "desc": "portable CD player",
+   "names": "cd player, discman",
+   "note": "CDs hold 74 minutes of music"
+  },
+  {
+   "id": "python",
+   "band": 3,
+   "desc": "coiled ball python",
+   "names": "python, snake, ball python",
+   "note": "Ball pythons curl into a ball"
+  },
+  {
+   "id": "leafinsect",
+   "band": 4,
+   "desc": "leaf insect",
+   "names": "leaf insect",
+   "note": "It looks just like a leaf",
+   "bg": "grey"
+  },
+  {
+   "id": "pitcherandbasin",
+   "band": 4,
+   "desc": "washstand pitcher and basin",
+   "names": "pitcher and basin, jug and bowl",
+   "note": "People washed with them before taps"
+  },
+  {
+   "id": "marula",
+   "band": 4,
+   "desc": "marula fruit",
+   "names": "marula",
+   "note": "Elephants love marula fruit"
+  },
+  {
+   "id": "slidingbevel",
+   "band": 4,
+   "desc": "sliding bevel",
+   "names": "sliding bevel, bevel gauge",
+   "note": "It copies angles"
+  },
+  {
+   "id": "shiitake",
+   "band": 4,
+   "desc": "shiitake mushrooms",
+   "names": "shiitake, mushroom",
+   "note": "They grow on logs"
+  },
+  {
+   "id": "fireplacetools",
+   "band": 4,
+   "desc": "fireplace tool set",
+   "names": "fireplace tools, poker, fire irons",
+   "note": "The poker stirs the fire"
+  },
+  {
+   "id": "burdock",
+   "band": 4,
+   "desc": "burdock root",
+   "names": "burdock, gobo",
+   "note": "It's eaten in Japan"
+  },
+  {
+   "id": "inductioncoil",
+   "band": 5,
+   "desc": "induction coil",
+   "names": "induction coil, ruhmkorff coil",
+   "note": "It makes high-voltage sparks"
+  },
+  {
+   "id": "saddlebilledstork",
+   "band": 5,
+   "desc": "saddle-billed stork with a red and black bill",
+   "names": "saddle-billed stork, stork",
+   "note": "It is Africa's tallest stork"
+  },
+  {
+   "id": "chiru",
+   "band": 5,
+   "desc": "Tibetan antelope chiru with long straight horns",
+   "names": "chiru, tibetan antelope",
+   "note": "Its wool is the finest in the world"
+  },
+  {
+   "id": "linsang",
+   "band": 5,
+   "desc": "banded linsang, a slender spotted cat-like animal",
+   "names": "linsang",
+   "note": "It lives in Southeast Asian forests"
+  },
+  {
+   "id": "spitjack",
+   "band": 6,
+   "desc": "spit jack, a clockwork roasting jack before a fire",
+   "names": "spit jack, roasting jack, bottle jack",
+   "note": "It turned meat in front of the fire"
+  },
+  {
+   "id": "rainboots",
+   "band": 1,
+   "desc": "pair of red rubber rain boots",
+   "names": "rain boots, wellies, wellington boots, gumboots",
+   "note": "Wellies are named after the Duke of Wellington"
+  },
+  {
+   "id": "babybottle",
+   "band": 1,
+   "desc": "baby bottle with milk",
+   "names": "baby bottle, bottle",
+   "note": "Ancient babies drank from clay bottles"
+  },
+  {
+   "id": "sweater",
+   "band": 1,
+   "desc": "red knitted Christmas sweater with snowflakes",
+   "names": "sweater, jumper, jersey, pullover",
+   "note": "Jersey sweaters come from the island of Jersey"
+  },
+  {
+   "id": "honeydew",
+   "band": 2,
+   "desc": "honeydew melon cut open",
+   "names": "honeydew, melon",
+   "note": "Honeydew has pale green flesh",
+   "bg": "grey"
+  },
+  {
+   "id": "spacestation",
+   "band": 2,
+   "desc": "space station with solar panels",
+   "names": "space station, iss",
+   "note": "The ISS goes round Earth every 90 minutes"
+  },
+  {
+   "id": "keyboard",
+   "band": 2,
+   "desc": "computer keyboard",
+   "names": "keyboard, computer keyboard",
+   "note": "QWERTY was designed for typewriters"
+  },
+  {
+   "id": "projector",
+   "band": 2,
+   "desc": "video projector",
+   "names": "projector",
+   "note": "Projectors make big pictures on walls"
+  },
+  {
+   "id": "carouselhorse",
+   "band": 2,
+   "desc": "painted carousel horse on a pole",
+   "names": "carousel horse, carousel, merry-go-round",
+   "note": "Carousels came from knights' training games"
+  },
+  {
+   "id": "cargoship",
+   "band": 2,
+   "desc": "cargo ship with containers",
+   "names": "cargo ship, container ship, ship",
+   "note": "Most goods travel by ship"
+  },
+  {
+   "id": "quadbike",
+   "band": 2,
+   "desc": "quad bike",
+   "names": "quad bike, atv, four-wheeler, quad",
+   "note": "Quads have four wheels"
+  },
+  {
+   "id": "jalebi",
+   "band": 3,
+   "desc": "orange jalebi spirals",
+   "names": "jalebi",
+   "note": "Jalebi is soaked in syrup"
+  },
+  {
+   "id": "volleyball",
+   "band": 3,
+   "desc": "volleyball",
+   "names": "volleyball, ball",
+   "note": "Volleyball was invented in 1895"
+  },
+  {
+   "id": "butterdish",
+   "band": 3,
+   "desc": "butter dish with a lid",
+   "names": "butter dish",
+   "note": "It keeps butter soft"
+  },
+  {
+   "id": "pingpongtable",
+   "band": 3,
+   "desc": "ping pong table with paddles",
+   "names": "ping pong, table tennis",
+   "note": "Ping pong began as a parlour game"
+  },
+  {
+   "id": "puma",
+   "band": 3,
+   "desc": "puma (cougar) crouching",
+   "names": "puma, cougar, mountain lion",
+   "note": "The puma has more names than any other mammal"
+  },
+  {
+   "id": "spermwhale",
+   "band": 3,
+   "desc": "sperm whale with a huge square head",
+   "names": "sperm whale, whale",
+   "note": "Sperm whales have the biggest brains of any animal"
+  },
+  {
+   "id": "satay",
+   "band": 3,
+   "desc": "chicken satay skewers with peanut sauce",
+   "names": "satay, sate",
+   "note": "Satay comes from Java"
+  },
+  {
+   "id": "pitanga",
+   "band": 4,
+   "desc": "Surinam cherries, ribbed red",
+   "names": "pitanga, surinam cherry",
+   "note": "It's ribbed like a pumpkin"
+  },
+  {
+   "id": "trysquare",
+   "band": 4,
+   "desc": "try square",
+   "names": "try square, square",
+   "note": "It checks right angles"
+  },
+  {
+   "id": "mantelclock",
+   "band": 4,
+   "desc": "wooden mantel clock",
+   "names": "mantel clock, clock",
+   "note": "It sits on a mantelpiece"
+  },
+  {
+   "id": "desiccator",
+   "band": 4,
+   "desc": "glass desiccator",
+   "names": "desiccator",
+   "note": "It keeps things dry",
+   "bg": "grey"
+  },
+  {
+   "id": "mousebird",
+   "band": 4,
+   "desc": "speckled mousebird",
+   "names": "mousebird",
+   "note": "Mousebirds creep like mice"
+  },
+  {
+   "id": "sandcat",
+   "band": 4,
+   "desc": "sand cat, a small sandy wild cat with wide ears",
+   "names": "sand cat",
+   "note": "Furry feet protect it from hot sand"
+  },
+  {
+   "id": "enoki",
+   "band": 4,
+   "desc": "enoki mushrooms",
+   "names": "enoki, enokitake",
+   "note": "They grow in long thin clusters"
+  },
+  {
+   "id": "sealmatrix",
+   "band": 5,
+   "desc": "medieval bronze seal matrix",
+   "names": "seal matrix, seal",
+   "note": "It pressed designs into wax"
+  },
+  {
+   "id": "lacemakerslamp",
+   "band": 5,
+   "desc": "lacemaker's lamp, a water-filled glass globe",
+   "names": "lacemaker's lamp, flash, condenser",
+   "note": "It focused candlelight",
+   "bg": "grey"
+  },
+  {
+   "id": "pacarana",
+   "band": 5,
+   "desc": "pacarana, a big slow spotted rodent",
+   "names": "pacarana",
+   "note": "Its name means false paca"
+  },
+  {
+   "id": "gutenbergpress",
+   "band": 5,
+   "desc": "wooden Gutenberg printing press",
+   "names": "printing press, gutenberg press, press",
+   "note": "Gutenberg printed his Bible around 1455"
+  },
+  {
+   "id": "lur",
+   "band": 6,
+   "desc": "Bronze Age lur, a long curved bronze horn",
+   "names": "lur, bronze lur",
+   "note": "Lurs are found in Danish bogs"
+  },
+  {
+   "id": "soap",
+   "band": 1,
+   "desc": "bar of soap with bubbles",
+   "names": "soap, bar of soap",
+   "note": "Soap was made in Babylon 4,500 years ago"
+  },
+  {
+   "id": "shampoo",
+   "band": 1,
+   "desc": "bottle of shampoo with a pump",
+   "names": "shampoo, shampoo bottle",
+   "note": "Shampoo comes from a Hindi word for massage"
+  },
+  {
+   "id": "apron",
+   "band": 1,
+   "desc": "red and white checked kitchen apron",
+   "names": "apron",
+   "note": "An apron was once a napron"
+  },
+  {
+   "id": "spaceshuttle",
+   "band": 2,
+   "desc": "space shuttle",
+   "names": "space shuttle, shuttle",
+   "note": "The shuttle flew 135 missions"
+  },
+  {
+   "id": "nutsandbolts",
+   "band": 2,
+   "desc": "nuts and bolts",
+   "names": "nuts and bolts, bolt, nut",
+   "note": "Bolts screw into nuts"
+  },
+  {
+   "id": "nuggets",
+   "band": 2,
+   "desc": "chicken nuggets with dipping sauce",
+   "names": "chicken nuggets, nuggets",
+   "note": "Chicken nuggets were invented in the 1950s"
+  },
+  {
+   "id": "emu",
+   "band": 2,
+   "desc": "emu, a tall shaggy brown flightless bird",
+   "names": "emu",
+   "note": "Emus can run at 50 km/h"
+  },
+  {
+   "id": "quilt",
+   "band": 2,
+   "desc": "patchwork quilt folded",
+   "names": "quilt, patchwork quilt, blanket",
+   "note": "Quilts are made of sewn layers"
+  },
+  {
+   "id": "modelingclay",
+   "band": 2,
+   "desc": "lumps of coloured modelling clay",
+   "names": "clay, modeling clay, plasticine, playdough",
+   "note": "Plasticine was invented in 1897"
+  },
+  {
+   "id": "bluejay",
+   "band": 2,
+   "desc": "blue jay with a crest",
+   "names": "blue jay, jay",
+   "note": "Blue jays can copy hawk calls"
+  },
+  {
+   "id": "spicerack",
+   "band": 3,
+   "desc": "wooden spice rack with jars",
+   "names": "spice rack, spices",
+   "note": "Spices once cost more than gold"
+  },
+  {
+   "id": "gannet",
+   "band": 3,
+   "desc": "northern gannet with a yellow head",
+   "names": "gannet",
+   "note": "Gannets dive into the sea at 100 km/h"
+  },
+  {
+   "id": "bluetit",
+   "band": 3,
+   "desc": "blue tit",
+   "names": "blue tit, tit",
+   "note": "Blue tits can learn to open milk bottles"
+  },
+  {
+   "id": "bobsled",
+   "band": 3,
+   "desc": "bobsleigh",
+   "names": "bobsled, bobsleigh",
+   "note": "Bobsleds reach 150 km/h"
+  },
+  {
+   "id": "swimgoggles",
+   "band": 3,
+   "desc": "blue swim goggles",
+   "names": "goggles, swim goggles, swimming goggles",
+   "note": "Goggles protect eyes from chlorine"
+  },
+  {
+   "id": "impala",
+   "band": 3,
+   "desc": "impala with lyre-shaped horns",
+   "names": "impala, antelope",
+   "note": "Impalas can leap 3 metres high"
+  },
+  {
+   "id": "chai",
+   "band": 3,
+   "desc": "cup of masala chai with spices",
+   "names": "chai, masala chai, tea",
+   "note": "Chai means tea"
+  },
+  {
+   "id": "hurricanelamp",
+   "band": 4,
+   "desc": "hurricane oil lamp",
+   "names": "hurricane lamp, oil lamp, lantern",
+   "note": "Its glass shields the flame from wind",
+   "bg": "grey"
+  },
+  {
+   "id": "stonefish",
+   "band": 4,
+   "desc": "stonefish that looks like a rock",
+   "names": "stonefish",
+   "note": "It's the most venomous fish"
+  },
+  {
+   "id": "cloche",
+   "band": 4,
+   "desc": "glass garden cloche",
+   "names": "cloche, bell jar",
+   "note": "It protects young plants",
+   "bg": "grey"
+  },
+  {
+   "id": "oriole",
+   "band": 4,
+   "desc": "golden oriole",
+   "names": "oriole, golden oriole",
+   "note": "Orioles weave hanging nests"
+  },
+  {
+   "id": "mameysapote",
+   "band": 4,
+   "desc": "mamey sapote, brown with salmon-orange flesh",
+   "names": "mamey, mamey sapote",
+   "note": "It tastes like sweet potato pie"
+  },
+  {
+   "id": "jaguarundi",
+   "band": 4,
+   "desc": "jaguarundi, a sleek reddish wild cat",
+   "names": "jaguarundi",
+   "note": "It looks more like a weasel than a cat"
+  },
+  {
+   "id": "pinenuts",
+   "band": 4,
+   "desc": "pine nuts",
+   "names": "pine nuts, pignoli",
+   "note": "They're in pesto"
+  },
+  {
+   "id": "tanpura",
+   "band": 5,
+   "desc": "tanpura, a long-necked Indian drone lute with a round gourd",
+   "names": "tanpura, tambura",
+   "note": "It plays a steady drone"
+  },
+  {
+   "id": "stockticker",
+   "band": 5,
+   "desc": "stock ticker machine under a glass dome",
+   "names": "stock ticker, ticker tape machine",
+   "note": "Ticker tape parades came from its tape",
+   "bg": "grey"
+  },
+  {
+   "id": "foucaultpendulum",
+   "band": 5,
+   "desc": "Foucault pendulum over a ring of pins",
+   "names": "foucault pendulum, pendulum",
+   "note": "It shows the Earth turning"
+  },
+  {
+   "id": "rebab",
+   "band": 5,
+   "desc": "rebab, a bowed instrument with a skin-covered body on a spike",
+   "names": "rebab, rabab",
+   "note": "It is one of the oldest bowed instruments"
+  },
+  {
+   "id": "quizzingglass",
+   "band": 6,
+   "desc": "quizzing glass, a single lens on a handle",
+   "names": "quizzing glass",
+   "note": "Regency dandies peered through them"
+  }
+ ]
+}

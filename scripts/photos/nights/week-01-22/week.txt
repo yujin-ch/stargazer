@@ -1,0 +1,204 @@
+# date | band | id | what to draw | names | note | bg
+2027-01-22|1|lemonade|glass of lemonade with lemon slices|lemonade|Lemonade stands teach kids business|grey
+2027-01-22|1|toycar|red toy race car|toy car, car, race car|Toy cars became popular in the 1950s|
+2027-01-22|1|banknote|folded green paper banknote|money, banknote, bill, cash, note|China made the first paper money over 1,000 years ago|grey
+2027-01-22|2|beanbag|red beanbag chair|beanbag, bean bag|Beanbags were invented in 1968|
+2027-01-22|2|chickencoop|wooden chicken coop|chicken coop, hen house, coop|Hens lay eggs in nest boxes|
+2027-01-22|2|stopsign|red stop sign|stop sign|Stop signs are octagons|
+2027-01-22|2|clipboard|clipboard with paper|clipboard|A clipboard gives you a desk anywhere|
+2027-01-22|2|asparagus|bunch of green asparagus|asparagus|Asparagus can grow 25 cm in a day|grey
+2027-01-22|2|almonds|pile of almonds|almonds, almond|Almonds are seeds, not nuts|
+2027-01-22|2|gokart|go-kart|go-kart, go kart, kart|Go-karts came out in 1956|
+2027-01-22|3|addingmachine|mechanical adding machine with a crank|adding machine, calculator|Clerks added with crank machines|
+2027-01-22|3|stickinsect|stick insect on a twig|stick insect, walking stick, phasmid|Some stick insects are 60 cm long|
+2027-01-22|3|goboard|Go board with black and white stones|go, go board, weiqi, baduk|Go has more positions than atoms in the universe|
+2027-01-22|3|eggtart|Portuguese egg tarts|egg tart, pastel de nata, custard tart|Pastel de nata was made by monks in Lisbon|
+2027-01-22|3|handheldconsole|grey handheld game console|handheld console, game console, gameboy|Handheld consoles became huge in 1989|
+2027-01-22|3|kestrel|kestrel hovering|kestrel, falcon|Kestrels hover to spot mice|
+2027-01-22|3|couscous|bowl of couscous with vegetables|couscous|Couscous is tiny semolina grains|
+2027-01-22|4|oca|oca tubers, pink and knobbly|oca, new zealand yam|Oca comes from the Andes|
+2027-01-22|4|pinkingshears|pinking shears|pinking shears, pinking scissors|They cut zigzags so fabric won't fray|
+2027-01-22|4|pepinomelon|pepino melon with purple stripes|pepino, pepino melon|It's related to tomatoes|
+2027-01-22|4|tinsnips|tin snips|tin snips, snips|They cut sheet metal|
+2027-01-22|4|eland|common eland, a huge antelope with twisted horns|eland|The eland is the largest antelope|
+2027-01-22|4|macadamia|macadamia nuts|macadamia, macadamia nuts|They have very hard shells|
+2027-01-22|4|galangal|galangal root|galangal|It's like ginger|
+2027-01-22|5|lammergeier|bearded vulture with an orange chest|bearded vulture, lammergeier|It eats bones|
+2027-01-22|5|mellotron|mellotron, a keyboard that plays recorded tapes|mellotron|The Beatles used one on Strawberry Fields Forever|
+2027-01-22|5|barrelorgan|street barrel organ with a crank|barrel organ, street organ, hurdy-gurdy|Organ grinders played them in the street|
+2027-01-22|5|carnyx|carnyx, an ancient Celtic bronze war trumpet shaped like a boar's head|carnyx|It was held upright above the warriors|
+2027-01-22|6|raisinseeder|raisin seeder, a clamp-on crank machine|raisin seeder|It took seeds out of raisins|
+2027-01-23|1|calendar|wall calendar|calendar|The Gregorian calendar began in 1582|
+2027-01-23|1|sink|white bathroom sink with a tap|sink, basin, washbasin|A tap is called a faucet in America|
+2027-01-23|1|baseballcap|red baseball cap|baseball cap, cap, hat|The modern baseball cap shape dates to 1954|
+2027-01-23|2|leek|leek with white and green parts|leek|The leek is a national emblem of Wales|grey
+2027-01-23|2|quesadilla|quesadilla cut in wedges with melted cheese|quesadilla|Quesadilla comes from queso, cheese|
+2027-01-23|2|sparrow|house sparrow perched|sparrow, house sparrow|Sparrows live on every continent except Antarctica|
+2027-01-23|2|foodtruck|food truck with a window|food truck|Food trucks began as chuck wagons|
+2027-01-23|2|tiramisu|square of tiramisu dusted with cocoa|tiramisu|Tiramisu means pick me up|
+2027-01-23|2|rope|coil of rope|rope|Ropes were made 28,000 years ago|
+2027-01-23|2|steamroller|road roller with a big drum|steamroller, road roller|Rollers flatten new roads|
+2027-01-23|3|biryani|pot of biryani rice|biryani|Biryani was eaten by Mughal emperors|
+2027-01-23|3|melonballer|melon baller|melon baller, melon scoop|It scoops little balls of melon|
+2027-01-23|3|jugglingpins|three juggling clubs|juggling clubs, juggling pins, clubs|Jugglers toss clubs in patterns|
+2027-01-23|3|amplifier|guitar amplifier|amplifier, amp|Amps make guitars loud|
+2027-01-23|3|muskox|musk ox with long shaggy hair and curved horns|musk ox, muskox|Musk oxen survived the Ice Age|
+2027-01-23|3|matchalatte|matcha latte|matcha, matcha latte, green tea latte|Matcha is powdered green tea|grey
+2027-01-23|3|airhockey|air hockey table|air hockey|The puck floats on air|
+2027-01-23|4|chevrotain|mouse deer chevrotain|chevrotain, mouse deer|It's the smallest hoofed mammal|
+2027-01-23|4|allenkeys|Allen keys|allen keys, hex keys, allen key|Flat-pack furniture comes with them|
+2027-01-23|4|bongoantelope|bongo antelope, red with white stripes and spiral horns|bongo, bongo antelope|It's Africa's biggest forest antelope|
+2027-01-23|4|orchidmantis|pink orchid mantis|orchid mantis, mantis|It looks like a flower|
+2027-01-23|4|lanternfly|spotted lanternfly|lanternfly, spotted lanternfly|It has red underwings|
+2027-01-23|4|viscacha|mountain viscacha, a rabbit-like rodent on rocks|viscacha, vizcacha|It's related to chinchillas|
+2027-01-23|4|tuatara|tuatara, a spiny reptile|tuatara|Tuataras have a third eye|grey
+2027-01-23|5|jawharp|jaw harp, a small metal frame with a flexible tongue|jaw harp, jew's harp, mouth harp|You play it against your teeth|
+2027-01-23|5|thermoscope|Galileo's air thermoscope, a glass bulb and tube over water|thermoscope|It came before the thermometer|grey
+2027-01-23|5|torquetum|torquetum, a medieval astronomical instrument|torquetum|It converted star positions|
+2027-01-23|5|taiko|large Japanese taiko drum on a stand with sticks|taiko, taiko drum, japanese drum|Taiko drums were used to send signals in battle|
+2027-01-23|6|telautograph|telautograph, an early fax for handwriting|telautograph|It sent handwriting over wires|
+2027-01-24|1|handbag|red leather handbag with a top handle|handbag, purse, bag|Handbags became common when women's clothes lost their pockets|
+2027-01-24|1|postagestamp|postage stamp with a perforated edge|stamp, postage stamp|The first stamp, the Penny Black, was in 1840|
+2027-01-24|1|nailpolish|bottle of red nail polish|nail polish, nail varnish|Nail polish came from car paint in the 1920s|
+2027-01-24|2|crib|white baby crib|crib, cot, baby crib|Cribs have bars to keep babies safe|
+2027-01-24|2|hashbrowns|golden hash browns|hash browns, hash brown|Hash browns are grated fried potatoes|
+2027-01-24|2|doorknocker|brass lion head door knocker|door knocker, knocker|Knockers came before doorbells|
+2027-01-24|2|moped|red moped|moped, scooter|Moped means motor and pedals|
+2027-01-24|2|fishandchips|fish and chips in paper|fish and chips|Fish and chips is a classic British meal|
+2027-01-24|2|minivan|blue minivan|minivan, van, people carrier|Minivans carry big families|
+2027-01-24|2|coffeemaker|drip coffee maker with a glass pot|coffee maker, coffee machine|Drip coffee makers came in the 1970s|
+2027-01-24|3|lassi|glass of mango lassi|lassi, mango lassi|Lassi is a yogurt drink from India|
+2027-01-24|3|bighornsheep|bighorn sheep with huge curled horns|bighorn sheep, bighorn, ram|Rams clash horns at 30 km/h|
+2027-01-24|3|mahjong|mahjong tiles|mahjong, mah jong, mahjong tiles|Mahjong has 144 tiles|
+2027-01-24|3|cornhole|cornhole board with bean bags|cornhole, bean bag toss|Players throw bags into a hole|
+2027-01-24|3|barracuda|silver barracuda with sharp teeth|barracuda|Barracudas hunt with bursts of speed|
+2027-01-24|3|rattlesnake|rattlesnake with its tail rattle up|rattlesnake, snake|Each shed adds a new rattle segment|
+2027-01-24|3|profiteroles|profiteroles with chocolate sauce|profiteroles, cream puffs|They're choux pastry puffs|
+2027-01-24|4|quince|quince fruit|quince|Marmalade first meant quince paste|
+2027-01-24|4|bowerbird|satin bowerbird with blue objects|bowerbird, satin bowerbird|Males decorate bowers with blue things|
+2027-01-24|4|sichuanpepper|Sichuan peppercorns|sichuan pepper, sichuan peppercorns|They make your mouth tingle|
+2027-01-24|4|flounder|flounder flatfish with both eyes on one side|flounder, flatfish, plaice|Its eye moves across its head as it grows|
+2027-01-24|4|samphire|samphire sea vegetable|samphire, sea asparagus|It grows on salty shores|grey
+2027-01-24|4|tomatillo|tomatillos in papery husks|tomatillo|Salsa verde uses tomatillos|grey
+2027-01-24|4|dovetailsaw|dovetail saw|dovetail saw, backsaw, saw|It cuts fine joints|
+2027-01-24|5|woolcards|pair of wool carding paddles|wool cards, carders, hand carders|They comb wool before spinning|
+2027-01-24|5|angwantibo|angwantibo, a small golden primate with big eyes|angwantibo, golden potto|It moves very slowly through trees|
+2027-01-24|5|waterphone|waterphone, a steel bowl with bronze rods around the rim|waterphone|It makes eerie sounds in horror films|
+2027-01-24|5|herosfountain|Hero's fountain|hero's fountain|It seems to run forever|grey
+2027-01-24|6|flaxhackle|flax hackle, a board with sharp iron spikes|hackle, heckle, flax comb|It combed flax fibres|
+2027-01-25|1|beanie|knitted wool beanie hat with a pompom|beanie, bobble hat, woolly hat, toque|A pompom hat is called a toque in Canada|
+2027-01-25|1|bacon|strips of crispy bacon|bacon|Bacon was a common food in ancient Rome|
+2027-01-25|1|laundrybasket|wicker laundry basket with clothes|laundry basket, laundry, hamper|Some people use a chute|
+2027-01-25|2|limousine|black stretch limousine|limousine, limo|Limos stretch for parties|
+2027-01-25|2|guineapig|brown and white guinea pig|guinea pig, cavy|Guinea pigs jump for joy, called popcorning|
+2027-01-25|2|pirateship|pirate ship with black sails|pirate ship, ship|Pirates flew the Jolly Roger|
+2027-01-25|2|houseboat|houseboat|houseboat, boat|People live on houseboats in Amsterdam|
+2027-01-25|2|popcornmachine|red popcorn machine|popcorn machine, popcorn maker|Popcorn carts were sold at fairs from 1885|
+2027-01-25|2|ticket|red cinema ticket|ticket, admit one|Admit one tickets come on rolls|
+2027-01-25|2|busstop|bus stop shelter|bus stop|Bus stops have timetables|
+2027-01-25|3|schnitzel|schnitzel with a lemon wedge|schnitzel, wiener schnitzel|Wiener schnitzel is made of veal|
+2027-01-25|3|turkishdelight|cubes of Turkish delight dusted with sugar|turkish delight, lokum|Turkish delight is over 200 years old|
+2027-01-25|3|jacks|metal jacks and a red ball|jacks, knucklebones|Jacks was once played with sheep bones|
+2027-01-25|3|honeycomb|piece of golden honeycomb|honeycomb, honey|Bees build perfect hexagons|
+2027-01-25|3|waspnest|papery wasp nest|wasp nest, hornet nest, nest|Wasps make paper from chewed wood|
+2027-01-25|3|skiboots|ski boots|ski boots, boots|Ski boots clip into bindings|
+2027-01-25|3|tinwhistle|tin whistle|tin whistle, penny whistle, whistle|Tin whistles are big in Irish music|
+2027-01-25|4|eyechart|Snellen eye chart|eye chart, snellen chart|It tests how well you see|
+2027-01-25|4|hornedlizard|horned lizard|horned lizard, horned toad|It can squirt blood from its eyes|
+2027-01-25|4|socketset|socket wrench set|socket set, socket wrench, ratchet|Sockets fit different bolts|
+2027-01-25|4|lucuma|lucuma fruit|lucuma|It's an ice cream flavour in Peru|
+2027-01-25|4|loppers|loppers|loppers, pruners|They cut branches|
+2027-01-25|4|seagrapes|sea grapes seaweed|sea grapes, green caviar, umibudo|They pop in your mouth|grey
+2027-01-25|4|sidewinder|sidewinder rattlesnake moving sideways|sidewinder, rattlesnake|It moves sideways over sand|
+2027-01-25|5|volvelle|paper volvelle with rotating discs|volvelle, wheel chart|It's a paper calculator|
+2027-01-25|5|suona|suona, a Chinese double-reed horn with a flared brass bell|suona, chinese oboe|The suona is played at weddings and festivals|
+2027-01-25|5|psaltery|psaltery, a triangular zither plucked or bowed|psaltery, bowed psaltery|It appears in medieval paintings|
+2027-01-25|5|marabou|marabou stork with a bald head and throat pouch|marabou, marabou stork|It is called the undertaker bird|
+2027-01-25|6|posyholder|posy holder, a small silver cone for flowers|posy holder, tussie-mussie holder|Ladies carried flowers in them|
+2027-01-26|1|perfume|glass perfume bottle with a spray bulb|perfume, perfume bottle, scent|The oldest known perfume factory is 4,000 years old|grey
+2027-01-26|1|hanger|wooden coat hanger|hanger, coat hanger, clothes hanger|Wire hangers were invented in 1903|
+2027-01-26|1|peanutbutter|jar of peanut butter with a knife|peanut butter|It takes about 540 peanuts to make a jar|
+2027-01-26|2|garlicbread|slices of garlic bread|garlic bread|Garlic bread is an Italian-American creation|
+2027-01-26|2|cinnamonroll|cinnamon roll with icing|cinnamon roll, cinnamon bun|Sweden has a Cinnamon Bun Day|
+2027-01-26|2|smoothie|strawberry banana smoothie in a glass|smoothie|Smoothies are blended fruit|
+2027-01-26|2|kale|bunch of curly kale|kale|Kale is a kind of cabbage|grey
+2027-01-26|2|trawler|fishing trawler|trawler, fishing boat|Trawlers drag big nets|
+2027-01-26|2|desk|wooden desk with a drawer|desk|Desk comes from the Latin for table|
+2027-01-26|2|wasp|yellow and black wasp|wasp, yellowjacket|Wasps make paper nests by chewing wood|
+2027-01-26|3|catfish|catfish with long whiskers|catfish|Catfish taste with their whole body|
+2027-01-26|3|snowmonkey|Japanese macaque snow monkey in a hot spring|snow monkey, japanese macaque, macaque|Snow monkeys bathe in hot springs|
+2027-01-26|3|naan|naan bread|naan, naan bread, flatbread|Naan is baked in a tandoor|
+2027-01-26|3|basilisk|green basilisk lizard running on water|basilisk, jesus lizard|It can run across water|grey
+2027-01-26|3|exercisebike|exercise bike|exercise bike, stationary bike, spin bike|Exercise bikes date back to the 1700s|
+2027-01-26|3|cleaver|meat cleaver|cleaver, meat cleaver, chopper|Cleavers chop through bone|
+2027-01-26|3|blocktower|wooden block stacking tower|block tower, jenga, stacking blocks|The tower falls if you pull the wrong block|
+2027-01-26|4|moorishidol|Moorish idol fish with black, white and yellow bands|moorish idol|It has a long trailing fin|
+2027-01-26|4|wingedbean|winged beans|winged bean|Almost all of it can be eaten|grey
+2027-01-26|4|salsify|salsify roots|salsify, oyster plant|It tastes like oysters|
+2027-01-26|4|nightjar|camouflaged nightjar on the ground|nightjar, goatsucker|Nightjars hide by looking like dead leaves|
+2027-01-26|4|sprinkler|garden sprinkler spraying|sprinkler, lawn sprinkler|It waters the lawn|
+2027-01-26|4|rubberstamp|rubber stamp and ink pad|rubber stamp, stamp, ink pad|Rubber stamps came in the 1860s|
+2027-01-26|4|bushdog|bush dog, a stocky short-legged wild dog|bush dog|Bush dogs swim well|
+2027-01-26|5|inkleloom|inkle loom weaving a band|inkle loom, loom|It weaves narrow bands|
+2027-01-26|5|proportionaldividers|brass proportional dividers|proportional dividers, dividers|They scale drawings up or down|
+2027-01-26|5|ghatam|ghatam, a clay pot drum|ghatam, clay pot|Players tap it with fingers and palms|
+2027-01-26|5|glasssquid|glass squid, a see-through squid|glass squid, cranchiid|It can puff up like a balloon|grey
+2027-01-26|6|blackjackjug|leather blackjack jug|blackjack, leather jug, bombard|Tudors drank from leather jugs|
+2027-01-27|1|raincoat|yellow raincoat with a hood|raincoat, rain jacket, mac|Charles Macintosh made a waterproof coat in 1824|
+2027-01-27|1|stove|gas stove with blue flames|stove, cooker, hob|Gas stoves first appeared in the 1820s|
+2027-01-27|1|coin|shiny gold coin|coin, gold coin|The first coins were made in Lydia about 2,600 years ago|
+2027-01-27|2|licorice|twisted red and black licorice|licorice, liquorice|Licorice comes from a root|
+2027-01-27|2|bubbletea|bubble tea with tapioca pearls and a wide straw|bubble tea, boba, boba tea|Bubble tea comes from Taiwan|
+2027-01-27|2|basil|pot of basil|basil|Basil goes in pesto|grey
+2027-01-27|2|lawnflamingo|pink plastic lawn flamingo|lawn flamingo, plastic flamingo, flamingo|The plastic flamingo was designed in 1957|
+2027-01-27|2|cementmixer|cement mixer truck|cement mixer, concrete mixer, mixer truck|The drum keeps turning so concrete stays wet|
+2027-01-27|2|scone|scone with jam and cream|scone|The Cornish put jam first, Devon cream first|
+2027-01-27|2|wardrobe|wooden wardrobe|wardrobe, closet, armoire|Narnia was through a wardrobe|
+2027-01-27|3|musicstand|music stand with sheet music|music stand|Musicians read from music stands|
+2027-01-27|3|filmcamera|35mm film camera|film camera, camera|35mm film came from movie film|
+2027-01-27|3|bullfinch|bullfinch with a pink chest|bullfinch, finch|Bullfinches eat fruit tree buds|
+2027-01-27|3|modem|dial-up modem|modem|Dial-up modems screeched when connecting|
+2027-01-27|3|chefshat|white chef's hat|chef's hat, toque|A chef's hat once had 100 pleats|
+2027-01-27|3|funnel|kitchen funnel|funnel|Funnels guide liquid into bottles|
+2027-01-27|3|archery|archery target with arrows|archery, target, bow and arrow|Archery is over 10,000 years old|
+2027-01-27|4|softshellturtle|softshell turtle with a long snout|softshell turtle, turtle|Its shell is leathery|
+2027-01-27|4|wobbegong|wobbegong carpet shark with a fringed face|wobbegong, carpet shark|It lies hidden on the sea floor|
+2027-01-27|4|jujube|jujube dates|jujube, red date|They're eaten dried|
+2027-01-27|4|lemongrass|stalks of lemongrass|lemongrass|It smells of lemon|grey
+2027-01-27|4|tomatofrog|tomato frog|tomato frog|It puffs up when scared|
+2027-01-27|4|brazilnut|brazil nuts in a pod|brazil nuts, brazil nut|They grow in a coconut-like pod|
+2027-01-27|4|papercutter|paper guillotine cutter|paper cutter, guillotine, paper trimmer|It cuts stacks of paper|
+2027-01-27|5|speakingtube|brass speaking tube with a whistle|speaking tube, voice pipe|Ships used them between decks|
+2027-01-27|5|huemul|huemul, a stocky Andean deer|huemul, south andean deer|It is on Chile's coat of arms|
+2027-01-27|5|distaff|wooden distaff holding flax|distaff|The distaff side means the women's side of a family|
+2027-01-27|5|frenchcurves|set of plastic French curves|french curves, french curve|Draughtsmen drew smooth curves with them|
+2027-01-27|6|glovestretcher|glove stretcher, wooden tongs for widening glove fingers|glove stretcher|It stretched tight kid gloves|
+2027-01-28|1|rattle|baby rattle|rattle, baby rattle|Rattles were found in ancient tombs|
+2027-01-28|1|steak|grilled steak with grill marks|steak|Steak comes from an old Norse word for roast|
+2027-01-28|1|pajamas|striped blue pajamas folded|pajamas, pyjamas, pjs|Pyjama comes from Persian for leg clothing|
+2027-01-28|2|crayfish|red crayfish|crayfish, crawfish, crawdad|Crayfish are freshwater lobsters|
+2027-01-28|2|cashews|pile of cashews|cashews, cashew|Cashews grow under a fruit|
+2027-01-28|2|snowplow|snowplough truck|snowplow, snowplough, plow|Snowploughs clear roads in winter|
+2027-01-28|2|rug|round patterned rug|rug, carpet|Persian rugs can take years to knot|
+2027-01-28|2|marshmallows|pile of white and pink marshmallows|marshmallows, marshmallow|Marshmallows were made from a plant called marsh mallow|
+2027-01-28|2|tipi|tipi tent|tipi, teepee, tepee|Tipis were used by Plains peoples|
+2027-01-28|2|ducttape|roll of silver duct tape|duct tape, gaffer tape, tape|Duct tape was made for soldiers in WWII|
+2027-01-28|3|pronghorn|pronghorn antelope|pronghorn, antelope|The pronghorn is America's fastest land animal|
+2027-01-28|3|vcr|VCR video recorder with a tape|vcr, video recorder, vhs player|VCRs recorded TV shows|
+2027-01-28|3|deepfryer|deep fryer|deep fryer, fryer|Deep frying cooks at 180 °C|
+2027-01-28|3|bundtpan|bundt cake tin|bundt pan, bundt tin|The ring shape helps cakes bake evenly|
+2027-01-28|3|shakshuka|pan of shakshuka with eggs in tomato sauce|shakshuka|Shakshuka means mixed up|
+2027-01-28|3|firesalamander|black and yellow fire salamander|fire salamander, salamander|People once thought they came from fire|
+2027-01-28|3|bingo|bingo card and balls|bingo|Bingo started as an Italian lottery|
+2027-01-28|4|trogon|elegant trogon|trogon|Trogons have bright red bellies|
+2027-01-28|4|fretsaw|fret saw|fret saw, saw|It cuts tight curves|
+2027-01-28|4|liebigcondenser|Liebig condenser glass tube|liebig condenser, condenser|It cools vapour back to liquid|grey
+2027-01-28|4|drillpress|drill press|drill press, pillar drill|It drills straight holes|
+2027-01-28|4|mustardseed|mustard seeds|mustard seeds, mustard|Mustard is made from these|
+2027-01-28|4|heatgun|heat gun|heat gun|It blows very hot air|
+2027-01-28|4|oystermushroom|oyster mushrooms|oyster mushroom, mushroom|They look like oysters|
+2027-01-28|5|violadagamba|viola da gamba, a fretted bowed viol held between the knees|viola da gamba, viol, gamba|Gamba means leg in Italian|
+2027-01-28|5|playerpiano|player piano with a paper roll|player piano, pianola|It plays by itself from punched rolls|
+2027-01-28|5|sanxian|sanxian, a three-string Chinese lute with a snakeskin body|sanxian|Its name means three strings|
+2027-01-28|5|geisslertube|glowing Geissler tube|geissler tube|It was the ancestor of neon lights|grey
+2027-01-28|6|wheatstonebridge|Wheatstone bridge in a wooden box|wheatstone bridge|It measures resistance|

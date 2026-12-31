@@ -1,0 +1,209 @@
+{
+ "date": "2027-01-12",
+ "items": [
+  {
+   "id": "swingset",
+   "band": 1,
+   "desc": "playground swing set",
+   "names": "swings, swing set, swing",
+   "note": "Swings were drawn on ancient Greek vases"
+  },
+  {
+   "id": "bathroomscale",
+   "band": 1,
+   "desc": "bathroom scale",
+   "names": "scale, bathroom scale, scales",
+   "note": "Your weight changes during the day"
+  },
+  {
+   "id": "ketchup",
+   "band": 1,
+   "desc": "red ketchup bottle",
+   "names": "ketchup, tomato sauce, catsup",
+   "note": "Ketchup was sold as medicine in the 1830s"
+  },
+  {
+   "id": "coyote",
+   "band": 2,
+   "desc": "coyote howling",
+   "names": "coyote",
+   "note": "Coyotes live even in big cities"
+  },
+  {
+   "id": "glider",
+   "band": 2,
+   "desc": "white glider plane",
+   "names": "glider, sailplane",
+   "note": "Gliders fly with no engine"
+  },
+  {
+   "id": "corndog",
+   "band": 2,
+   "desc": "corn dog on a stick with mustard",
+   "names": "corn dog, corndog",
+   "note": "Corn dogs are a fair food favourite"
+  },
+  {
+   "id": "sweetpotato",
+   "band": 2,
+   "desc": "sweet potatoes, one cut showing orange flesh",
+   "names": "sweet potato, yam",
+   "note": "Sweet potatoes are not potatoes"
+  },
+  {
+   "id": "coloredpencils",
+   "band": 2,
+   "desc": "box of coloured pencils",
+   "names": "colored pencils, coloured pencils, pencils",
+   "note": "Coloured pencils use wax and pigment"
+  },
+  {
+   "id": "nectarine",
+   "band": 2,
+   "desc": "ripe nectarine",
+   "names": "nectarine",
+   "note": "A nectarine is a peach with smooth skin"
+  },
+  {
+   "id": "ferry",
+   "band": 2,
+   "desc": "car ferry",
+   "names": "ferry, boat",
+   "note": "Ferries carry cars across water"
+  },
+  {
+   "id": "saucepan",
+   "band": 3,
+   "desc": "steel saucepan with a lid",
+   "names": "saucepan, pot, pan",
+   "note": "Saucepans have long handles"
+  },
+  {
+   "id": "teacosy",
+   "band": 3,
+   "desc": "knitted tea cosy on a teapot",
+   "names": "tea cosy, tea cozy",
+   "note": "It keeps the teapot warm"
+  },
+  {
+   "id": "rowingmachine",
+   "band": 3,
+   "desc": "rowing machine",
+   "names": "rowing machine, rower, erg",
+   "note": "Rowing works most muscles"
+  },
+  {
+   "id": "boules",
+   "band": 3,
+   "desc": "pétanque boules and a jack",
+   "names": "boules, petanque, bocce",
+   "note": "Players throw balls close to the jack"
+  },
+  {
+   "id": "diabolo",
+   "band": 3,
+   "desc": "diabolo on a string between two sticks",
+   "names": "diabolo, chinese yoyo",
+   "note": "It spins on a string"
+  },
+  {
+   "id": "scubatank",
+   "band": 3,
+   "desc": "scuba tank with regulator",
+   "names": "scuba tank, air tank, diving tank",
+   "note": "Scuba stands for self-contained underwater breathing apparatus"
+  },
+  {
+   "id": "centipede",
+   "band": 3,
+   "desc": "orange centipede",
+   "names": "centipede",
+   "note": "Centipedes never have exactly 100 legs"
+  },
+  {
+   "id": "cowrie",
+   "band": 4,
+   "desc": "glossy spotted cowrie shells",
+   "names": "cowrie, cowrie shell, cowry",
+   "note": "Cowrie shells were used as money"
+  },
+  {
+   "id": "dandelion",
+   "band": 4,
+   "desc": "dandelion flower and seed head",
+   "names": "dandelion",
+   "note": "You can eat dandelion leaves",
+   "bg": "grey"
+  },
+  {
+   "id": "seabuckthorn",
+   "band": 4,
+   "desc": "sea buckthorn berries",
+   "names": "sea buckthorn",
+   "note": "They're very sour"
+  },
+  {
+   "id": "goliathbeetle",
+   "band": 4,
+   "desc": "goliath beetle",
+   "names": "goliath beetle, beetle",
+   "note": "It's one of the heaviest insects"
+  },
+  {
+   "id": "muskrat",
+   "band": 4,
+   "desc": "muskrat swimming",
+   "names": "muskrat",
+   "note": "Muskrats build lodges like beavers"
+  },
+  {
+   "id": "coalscuttle",
+   "band": 4,
+   "desc": "coal scuttle",
+   "names": "coal scuttle, coal bucket",
+   "note": "It carried coal to the fire"
+  },
+  {
+   "id": "centrifuge",
+   "band": 4,
+   "desc": "lab centrifuge",
+   "names": "centrifuge",
+   "note": "It spins samples to separate them"
+  },
+  {
+   "id": "maxwellswheel",
+   "band": 5,
+   "desc": "Maxwell's wheel on two strings",
+   "names": "maxwell's wheel, yo-yo",
+   "note": "It shows energy changing form"
+  },
+  {
+   "id": "helmetedhornbill",
+   "band": 5,
+   "desc": "helmeted hornbill with a solid casque",
+   "names": "helmeted hornbill, hornbill",
+   "note": "Its casque is solid like ivory"
+  },
+  {
+   "id": "philippineeagle",
+   "band": 5,
+   "desc": "Philippine eagle with a shaggy crest",
+   "names": "philippine eagle, monkey-eating eagle, eagle",
+   "note": "It is the national bird of the Philippines"
+  },
+  {
+   "id": "copyingpress",
+   "band": 5,
+   "desc": "cast-iron copying press with a big wheel",
+   "names": "copying press, letter press",
+   "note": "It copied letters onto damp tissue paper"
+  },
+  {
+   "id": "warpingboard",
+   "band": 6,
+   "desc": "warping board, a wooden frame with pegs",
+   "names": "warping board, warping frame",
+   "note": "Weavers measure threads on it"
+  }
+ ]
+}

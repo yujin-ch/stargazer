@@ -1,0 +1,209 @@
+{
+ "date": "2027-01-18",
+ "items": [
+  {
+   "id": "omelette",
+   "band": 1,
+   "desc": "folded yellow omelette",
+   "names": "omelette, omelet",
+   "note": "The world's biggest omelette used 145,000 eggs"
+  },
+  {
+   "id": "bull",
+   "band": 1,
+   "desc": "black bull with horns",
+   "names": "bull",
+   "note": "Bulls are colour-blind to red"
+  },
+  {
+   "id": "trashcan",
+   "band": 1,
+   "desc": "metal trash can with a lid",
+   "names": "trash can, bin, garbage can, dustbin",
+   "note": "Wheelie bins came in the 1980s"
+  },
+  {
+   "id": "raisins",
+   "band": 2,
+   "desc": "small box of raisins spilling",
+   "names": "raisins, raisin",
+   "note": "Raisins are dried grapes"
+  },
+  {
+   "id": "pumpkinpie",
+   "band": 2,
+   "desc": "pumpkin pie with whipped cream",
+   "names": "pumpkin pie, pie",
+   "note": "Pumpkin pie is a Thanksgiving classic"
+  },
+  {
+   "id": "mashedpotatoes",
+   "band": 2,
+   "desc": "bowl of mashed potatoes with butter",
+   "names": "mashed potatoes, mash",
+   "note": "Mash goes with bangers in the UK"
+  },
+  {
+   "id": "firepit",
+   "band": 2,
+   "desc": "fire pit with flames",
+   "names": "fire pit, campfire, bonfire",
+   "note": "People have gathered round fires for ages"
+  },
+  {
+   "id": "poolfloat",
+   "band": 2,
+   "desc": "inflatable swim ring",
+   "names": "pool float, swim ring, rubber ring, float",
+   "note": "Floats help you stay up in water"
+  },
+  {
+   "id": "onigiri",
+   "band": 2,
+   "desc": "onigiri rice ball wrapped in seaweed",
+   "names": "onigiri, rice ball",
+   "note": "Onigiri are Japan's lunchbox favourite"
+  },
+  {
+   "id": "canary",
+   "band": 2,
+   "desc": "yellow canary on a perch",
+   "names": "canary",
+   "note": "Miners took canaries underground to detect gas"
+  },
+  {
+   "id": "spanakopita",
+   "band": 3,
+   "desc": "spanakopita triangles",
+   "names": "spanakopita, spinach pie",
+   "note": "Spanakopita is spinach in filo"
+  },
+  {
+   "id": "bibimbap",
+   "band": 3,
+   "desc": "bowl of bibimbap with an egg on top",
+   "names": "bibimbap",
+   "note": "Bibimbap means mixed rice"
+  },
+  {
+   "id": "gibbon",
+   "band": 3,
+   "desc": "white-handed gibbon swinging",
+   "names": "gibbon, ape",
+   "note": "Gibbons swing through trees at 55 km/h"
+  },
+  {
+   "id": "treadmill",
+   "band": 3,
+   "desc": "treadmill",
+   "names": "treadmill",
+   "note": "Treadmills were once used for punishment"
+  },
+  {
+   "id": "measuringjug",
+   "band": 3,
+   "desc": "glass measuring jug",
+   "names": "measuring jug, measuring cup",
+   "note": "It shows how much liquid you have",
+   "bg": "grey"
+  },
+  {
+   "id": "kulfi",
+   "band": 3,
+   "desc": "kulfi on a stick",
+   "names": "kulfi, ice cream",
+   "note": "Kulfi is dense Indian ice cream"
+  },
+  {
+   "id": "tuna",
+   "band": 3,
+   "desc": "bluefin tuna swimming",
+   "names": "tuna, bluefin tuna",
+   "note": "Bluefin tuna can weigh 600 kg"
+  },
+  {
+   "id": "weevil",
+   "band": 4,
+   "desc": "weevil with a long snout",
+   "names": "weevil",
+   "note": "There are over 60,000 kinds of weevil"
+  },
+  {
+   "id": "waterstrider",
+   "band": 4,
+   "desc": "water strider on water",
+   "names": "water strider, pond skater",
+   "note": "It walks on water"
+  },
+  {
+   "id": "acai",
+   "band": 4,
+   "desc": "açaí berries",
+   "names": "acai, açaí, acai berries",
+   "note": "It's a palm fruit"
+  },
+  {
+   "id": "paca",
+   "band": 4,
+   "desc": "spotted paca",
+   "names": "paca, gibnut",
+   "note": "Pacas are big rodents"
+  },
+  {
+   "id": "umbrellabird",
+   "band": 4,
+   "desc": "Amazonian umbrellabird with a big crest",
+   "names": "umbrellabird",
+   "note": "Its crest looks like an umbrella"
+  },
+  {
+   "id": "rasp",
+   "band": 4,
+   "desc": "wood rasp",
+   "names": "rasp, file",
+   "note": "It shapes wood"
+  },
+  {
+   "id": "baobabfruit",
+   "band": 4,
+   "desc": "baobab fruit pod",
+   "names": "baobab fruit, baobab",
+   "note": "It has chalky pulp"
+  },
+  {
+   "id": "kelvinwaterdropper",
+   "band": 5,
+   "desc": "Kelvin water dropper with drips and cans",
+   "names": "kelvin water dropper",
+   "note": "Falling water makes sparks"
+  },
+  {
+   "id": "yangqin",
+   "band": 5,
+   "desc": "yangqin, a Chinese hammered dulcimer",
+   "names": "yangqin, chinese dulcimer, dulcimer",
+   "note": "It is played with two bamboo beaters"
+  },
+  {
+   "id": "chatelaine",
+   "band": 5,
+   "desc": "silver chatelaine with hanging tools",
+   "names": "chatelaine",
+   "note": "Housekeepers wore keys and tools on it"
+  },
+  {
+   "id": "centrifugalgovernor",
+   "band": 5,
+   "desc": "centrifugal governor with two balls",
+   "names": "centrifugal governor, governor, flyball governor",
+   "note": "It controlled steam engine speed"
+  },
+  {
+   "id": "tabletweaving",
+   "band": 6,
+   "desc": "tablet weaving cards with a woven band",
+   "names": "tablet weaving, card weaving",
+   "note": "Vikings wove belts this way"
+  }
+ ]
+}

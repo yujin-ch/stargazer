@@ -1,0 +1,212 @@
+{
+ "date": "2027-01-23",
+ "items": [
+  {
+   "id": "calendar",
+   "band": 1,
+   "desc": "wall calendar",
+   "names": "calendar",
+   "note": "The Gregorian calendar began in 1582"
+  },
+  {
+   "id": "sink",
+   "band": 1,
+   "desc": "white bathroom sink with a tap",
+   "names": "sink, basin, washbasin",
+   "note": "A tap is called a faucet in America"
+  },
+  {
+   "id": "baseballcap",
+   "band": 1,
+   "desc": "red baseball cap",
+   "names": "baseball cap, cap, hat",
+   "note": "The modern baseball cap shape dates to 1954"
+  },
+  {
+   "id": "leek",
+   "band": 2,
+   "desc": "leek with white and green parts",
+   "names": "leek",
+   "note": "The leek is a national emblem of Wales",
+   "bg": "grey"
+  },
+  {
+   "id": "quesadilla",
+   "band": 2,
+   "desc": "quesadilla cut in wedges with melted cheese",
+   "names": "quesadilla",
+   "note": "Quesadilla comes from queso, cheese"
+  },
+  {
+   "id": "sparrow",
+   "band": 2,
+   "desc": "house sparrow perched",
+   "names": "sparrow, house sparrow",
+   "note": "Sparrows live on every continent except Antarctica"
+  },
+  {
+   "id": "foodtruck",
+   "band": 2,
+   "desc": "food truck with a window",
+   "names": "food truck",
+   "note": "Food trucks began as chuck wagons"
+  },
+  {
+   "id": "tiramisu",
+   "band": 2,
+   "desc": "square of tiramisu dusted with cocoa",
+   "names": "tiramisu",
+   "note": "Tiramisu means pick me up"
+  },
+  {
+   "id": "rope",
+   "band": 2,
+   "desc": "coil of rope",
+   "names": "rope",
+   "note": "Ropes were made 28,000 years ago"
+  },
+  {
+   "id": "steamroller",
+   "band": 2,
+   "desc": "road roller with a big drum",
+   "names": "steamroller, road roller",
+   "note": "Rollers flatten new roads"
+  },
+  {
+   "id": "biryani",
+   "band": 3,
+   "desc": "pot of biryani rice",
+   "names": "biryani",
+   "note": "Biryani was eaten by Mughal emperors"
+  },
+  {
+   "id": "melonballer",
+   "band": 3,
+   "desc": "melon baller",
+   "names": "melon baller, melon scoop",
+   "note": "It scoops little balls of melon"
+  },
+  {
+   "id": "jugglingpins",
+   "band": 3,
+   "desc": "three juggling clubs",
+   "names": "juggling clubs, juggling pins, clubs",
+   "note": "Jugglers toss clubs in patterns"
+  },
+  {
+   "id": "amplifier",
+   "band": 3,
+   "desc": "guitar amplifier",
+   "names": "amplifier, amp",
+   "note": "Amps make guitars loud"
+  },
+  {
+   "id": "muskox",
+   "band": 3,
+   "desc": "musk ox with long shaggy hair and curved horns",
+   "names": "musk ox, muskox",
+   "note": "Musk oxen survived the Ice Age"
+  },
+  {
+   "id": "matchalatte",
+   "band": 3,
+   "desc": "matcha latte",
+   "names": "matcha, matcha latte, green tea latte",
+   "note": "Matcha is powdered green tea",
+   "bg": "grey"
+  },
+  {
+   "id": "airhockey",
+   "band": 3,
+   "desc": "air hockey table",
+   "names": "air hockey",
+   "note": "The puck floats on air"
+  },
+  {
+   "id": "chevrotain",
+   "band": 4,
+   "desc": "mouse deer chevrotain",
+   "names": "chevrotain, mouse deer",
+   "note": "It's the smallest hoofed mammal"
+  },
+  {
+   "id": "allenkeys",
+   "band": 4,
+   "desc": "Allen keys",
+   "names": "allen keys, hex keys, allen key",
+   "note": "Flat-pack furniture comes with them"
+  },
+  {
+   "id": "bongoantelope",
+   "band": 4,
+   "desc": "bongo antelope, red with white stripes and spiral horns",
+   "names": "bongo, bongo antelope",
+   "note": "It's Africa's biggest forest antelope"
+  },
+  {
+   "id": "orchidmantis",
+   "band": 4,
+   "desc": "pink orchid mantis",
+   "names": "orchid mantis, mantis",
+   "note": "It looks like a flower"
+  },
+  {
+   "id": "lanternfly",
+   "band": 4,
+   "desc": "spotted lanternfly",
+   "names": "lanternfly, spotted lanternfly",
+   "note": "It has red underwings"
+  },
+  {
+   "id": "viscacha",
+   "band": 4,
+   "desc": "mountain viscacha, a rabbit-like rodent on rocks",
+   "names": "viscacha, vizcacha",
+   "note": "It's related to chinchillas"
+  },
+  {
+   "id": "tuatara",
+   "band": 4,
+   "desc": "tuatara, a spiny reptile",
+   "names": "tuatara",
+   "note": "Tuataras have a third eye",
+   "bg": "grey"
+  },
+  {
+   "id": "jawharp",
+   "band": 5,
+   "desc": "jaw harp, a small metal frame with a flexible tongue",
+   "names": "jaw harp, jew's harp, mouth harp",
+   "note": "You play it against your teeth"
+  },
+  {
+   "id": "thermoscope",
+   "band": 5,
+   "desc": "Galileo's air thermoscope, a glass bulb and tube over water",
+   "names": "thermoscope",
+   "note": "It came before the thermometer",
+   "bg": "grey"
+  },
+  {
+   "id": "torquetum",
+   "band": 5,
+   "desc": "torquetum, a medieval astronomical instrument",
+   "names": "torquetum",
+   "note": "It converted star positions"
+  },
+  {
+   "id": "taiko",
+   "band": 5,
+   "desc": "large Japanese taiko drum on a stand with sticks",
+   "names": "taiko, taiko drum, japanese drum",
+   "note": "Taiko drums were used to send signals in battle"
+  },
+  {
+   "id": "telautograph",
+   "band": 6,
+   "desc": "telautograph, an early fax for handwriting",
+   "names": "telautograph",
+   "note": "It sent handwriting over wires"
+  }
+ ]
+}

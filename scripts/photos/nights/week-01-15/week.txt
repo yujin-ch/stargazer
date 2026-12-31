@@ -1,0 +1,204 @@
+# date | band | id | what to draw | names | note | bg
+2027-01-15|1|clothespin|wooden clothes pegs|clothespin, clothes peg, peg|The spring clothes peg was invented in 1853|
+2027-01-15|1|ricebowl|bowl of white rice with chopsticks|rice, bowl of rice|Half the world eats rice every day|
+2027-01-15|1|toilet|white toilet|toilet, loo, lavatory|Toilets flush with a siphon|
+2027-01-15|2|computermouse|computer mouse|mouse, computer mouse|The first mouse was made of wood|
+2027-01-15|2|sardines|open tin of sardines|sardines, sardine, tin of sardines|Sardines are named after Sardinia|
+2027-01-15|2|friedrice|plate of fried rice with peas and egg|fried rice, rice|Fried rice uses up yesterday's rice|
+2027-01-15|2|mussels|bowl of steamed mussels|mussels, mussel|Mussels attach to rocks with threads|
+2027-01-15|2|porridge|bowl of oatmeal porridge with berries|porridge, oatmeal, oats|Goldilocks liked her porridge just right|
+2027-01-15|2|vrheadset|white VR headset|vr headset, virtual reality headset, vr|VR headsets show a screen to each eye|
+2027-01-15|2|jumbojet|jumbo jet airliner|jumbo jet, airliner, plane, jet|A jumbo jet can carry 400 people|
+2027-01-15|3|pizzapeel|wooden pizza peel with a pizza|pizza peel, peel|Peels slide pizzas into hot ovens|
+2027-01-15|3|stilts|wooden stilts|stilts|Shepherds in France walked on stilts|
+2027-01-15|3|tandoori|tandoori chicken|tandoori chicken, tandoori|It's cooked in a clay oven|
+2027-01-15|3|autoharp|autoharp|autoharp, zither|You press bars to play chords|
+2027-01-15|3|picklejar|jar of pickles|pickles, pickle jar, gherkins|Cleopatra said pickles kept her beautiful|grey
+2027-01-15|3|bettafish|red betta fish with flowing fins|betta, betta fish, siamese fighting fish|Male bettas build bubble nests|
+2027-01-15|3|cockatiel|grey cockatiel with a yellow crest|cockatiel|Cockatiels whistle tunes|
+2027-01-15|4|tui|tui, a dark bird with a white throat tuft|tui|Tuis can sing two notes at once|
+2027-01-15|4|firstaidkit|first aid kit|first aid kit, medical kit|It holds bandages and plasters|
+2027-01-15|4|puffball|giant puffball mushroom|puffball, puffball mushroom|It can be as big as a football|
+2027-01-15|4|citron|citron, a big bumpy citrus|citron, etrog|It's one of the original citrus|
+2027-01-15|4|calamansi|calamansi citrus|calamansi, calamondin|It's a Filipino lime|grey
+2027-01-15|4|nori|sheets of nori seaweed|nori, seaweed|Nori wraps sushi|
+2027-01-15|4|calibrationweights|set of brass weights|weights, calibration weights, brass weights|They check scales are accurate|
+2027-01-15|5|tucotuco|tuco-tuco, a burrowing rodent with big front teeth|tuco-tuco|It is named for its tuc-tuc call|
+2027-01-15|5|bandura|bandura, a Ukrainian lute-harp with many strings|bandura|It can have over 60 strings|
+2027-01-15|5|ngoni|ngoni, a West African lute with a skin-covered wooden body|ngoni|The ngoni may be an ancestor of the banjo|
+2027-01-15|5|jacobsladder|Jacob's ladder spark gap with a climbing arc|jacob's ladder, spark gap|Sparks climb up the wires|
+2027-01-15|6|steppedreckoner|Leibniz stepped reckoner, a long brass calculator|stepped reckoner, leibniz calculator|Leibniz designed it in 1673|
+2027-01-16|1|fence|white picket fence|fence, picket fence|Picket fences come from early American homes|
+2027-01-16|1|wallet|brown leather wallet|wallet|Wallet once meant a bag for food|
+2027-01-16|1|towel|folded fluffy blue towel|towel|Towel Day is on May 25|
+2027-01-16|2|windturbine|white wind turbine|wind turbine, windmill|A turbine blade can be 100 m long|
+2027-01-16|2|brusselssprouts|pile of Brussels sprouts|brussels sprouts, sprouts|They grow on a tall stalk|grey
+2027-01-16|2|jellybeans|pile of colourful jelly beans|jelly beans, jellybeans|Easter jelly beans began in the 1930s|
+2027-01-16|2|rollercoaster|roller coaster with a loop|roller coaster, rollercoaster, coaster|The first loop coaster was in 1846|
+2027-01-16|2|dumptruck|yellow dump truck|dump truck, tipper truck, truck|Dump trucks tip their loads|
+2027-01-16|2|seesaw|playground seesaw|seesaw, teeter-totter|A seesaw is a lever|
+2027-01-16|2|marker|set of coloured markers|markers, marker, felt tip pens|Felt-tip pens came in the 1960s|
+2027-01-16|3|halva|block of halva|halva, halwa|Halva is made from sesame|
+2027-01-16|3|stockpot|big stockpot|stockpot, pot|Stockpots make soup for crowds|
+2027-01-16|3|fencing|fencing mask and foil|fencing, foil, fencing mask, sword|Fencing has been in every modern Olympics|
+2027-01-16|3|backgammon|backgammon board|backgammon|Backgammon is one of the oldest board games|
+2027-01-16|3|yogamat|rolled yoga mat|yoga mat, mat|Yoga is about 5,000 years old|
+2027-01-16|3|bowlingball|bowling ball and pins|bowling ball, bowling|Bowling balls have three holes|
+2027-01-16|3|kitchentimer|tomato-shaped kitchen timer|kitchen timer, timer, egg timer|The Pomodoro method is named after a tomato timer|
+2027-01-16|4|letteropener|letter opener|letter opener, paper knife|It slits envelopes|
+2027-01-16|4|peccary|collared peccary|peccary, javelina|Peccaries live in herds|
+2027-01-16|4|seamripper|seam ripper|seam ripper, stitch ripper|It unpicks stitches|
+2027-01-16|4|boltcutters|bolt cutters|bolt cutters|They cut chains and locks|
+2027-01-16|4|redriverhog|red river hog with ear tufts|red river hog, bush pig|It's the most colourful pig|
+2027-01-16|4|yardlongbean|yardlong beans|yardlong bean, snake bean, long bean|They can grow very long|grey
+2027-01-16|4|guava|pink guava cut open|guava|Guavas have lots of vitamin C|
+2027-01-16|5|cylinderphonograph|Edison cylinder phonograph with a horn|phonograph, cylinder phonograph, edison phonograph|Edison first recorded Mary Had a Little Lamb|
+2027-01-16|5|gelada|gelada with a red chest patch and long mane|gelada, gelada baboon|It mostly eats grass|
+2027-01-16|5|curta|Curta calculator, a small hand-cranked cylinder|curta, curta calculator|Rally drivers used them|
+2027-01-16|5|typecase|printer's type case with compartments of metal letters|type case, job case, typecase|Upper and lower case come from these drawers|
+2027-01-16|6|rattleback|rattleback, a wooden spinning top shaped like a canoe|rattleback, celt|It spins one way and reverses|
+2027-01-17|1|salad|bowl of green salad with tomatoes|salad|Salad comes from the Latin for salt|
+2027-01-17|1|wagon|red toy wagon with a long handle|wagon, red wagon, cart|Red wagons have been a toy for 100 years|
+2027-01-17|1|sunglasses|pair of black sunglasses|sunglasses, shades|Inuit people made snow goggles from bone|
+2027-01-17|2|longship|Viking longship with a dragon head|longship, viking ship|Longships could sail up rivers|
+2027-01-17|2|onionrings|pile of onion rings|onion rings|Onion rings are battered and deep fried|
+2027-01-17|2|hawk|red-tailed hawk perched|hawk, red-tailed hawk|Hawks can see four times sharper than people|
+2027-01-17|2|bananasplit|banana split with three scoops|banana split, sundae|The banana split was invented in 1904|
+2027-01-17|2|lifeboat|orange lifeboat|lifeboat|Lifeboats rescue people at sea|
+2027-01-17|2|avocadotoast|avocado toast with a poached egg|avocado toast, toast|Avocado toast became a café hit in the 2010s|
+2027-01-17|2|sodacan|red soda can|soda, soda can, can, pop|Ring-pull cans came in the 1960s|
+2027-01-17|3|airfryer|black air fryer|air fryer|Air fryers cook with hot air|
+2027-01-17|3|sugarglider|sugar glider on a branch|sugar glider|Sugar gliders love sweet sap|
+2027-01-17|3|keytar|keytar keyboard guitar|keytar|A keytar is a keyboard worn like a guitar|
+2027-01-17|3|bratwurst|bratwurst in a bun|bratwurst, sausage, brat|Germany has over 1,500 kinds of sausage|
+2027-01-17|3|trout|rainbow trout with a pink stripe|trout, rainbow trout|Trout like cold, clean water|
+2027-01-17|3|cherrypitter|cherry pitter|cherry pitter, cherry stoner|It pushes the stone out of a cherry|
+2027-01-17|3|melodica|melodica with a mouthpiece|melodica, blow organ|You blow while pressing keys|
+2027-01-17|4|studfinder|stud finder|stud finder|It finds beams in walls|
+2027-01-17|4|bluetang|blue tang fish|blue tang, surgeonfish, tang|It has a scalpel-sharp spine near its tail|
+2027-01-17|4|seedtray|seed tray with seedlings|seed tray, seedlings|Seeds sprout in trays|grey
+2027-01-17|4|hotwaterbottle|red hot water bottle|hot water bottle|It warms your bed|
+2027-01-17|4|benchgrinder|bench grinder|bench grinder, grinder|It sharpens tools|
+2027-01-17|4|emeraldtreeboa|emerald tree boa coiled on a branch|emerald tree boa, tree boa, boa|It loops over branches|grey
+2027-01-17|4|acerola|acerola cherries|acerola, barbados cherry|It's packed with vitamin C|
+2027-01-17|5|megalethoscope|megalethoscope, a large wooden viewer with a lens for photos|megalethoscope|It made photos look lit by day or night|
+2027-01-17|5|shehnai|shehnai, an Indian wooden reed pipe with a flared bell|shehnai|It is played at Indian weddings|
+2027-01-17|5|megamouth|megamouth shark with a huge mouth|megamouth shark, megamouth|It was discovered in 1976|
+2027-01-17|5|steamertrunk|old steamer trunk with travel stickers|steamer trunk, trunk|Steamer trunks were made for ship voyages|
+2027-01-17|6|triquetrum|triquetrum, a wooden astronomical instrument of three hinged rods|triquetrum, parallactic rule|Copernicus used one|
+2027-01-18|1|omelette|folded yellow omelette|omelette, omelet|The world's biggest omelette used 145,000 eggs|
+2027-01-18|1|bull|black bull with horns|bull|Bulls are colour-blind to red|
+2027-01-18|1|trashcan|metal trash can with a lid|trash can, bin, garbage can, dustbin|Wheelie bins came in the 1980s|
+2027-01-18|2|raisins|small box of raisins spilling|raisins, raisin|Raisins are dried grapes|
+2027-01-18|2|pumpkinpie|pumpkin pie with whipped cream|pumpkin pie, pie|Pumpkin pie is a Thanksgiving classic|
+2027-01-18|2|mashedpotatoes|bowl of mashed potatoes with butter|mashed potatoes, mash|Mash goes with bangers in the UK|
+2027-01-18|2|firepit|fire pit with flames|fire pit, campfire, bonfire|People have gathered round fires for ages|
+2027-01-18|2|poolfloat|inflatable swim ring|pool float, swim ring, rubber ring, float|Floats help you stay up in water|
+2027-01-18|2|onigiri|onigiri rice ball wrapped in seaweed|onigiri, rice ball|Onigiri are Japan's lunchbox favourite|
+2027-01-18|2|canary|yellow canary on a perch|canary|Miners took canaries underground to detect gas|
+2027-01-18|3|spanakopita|spanakopita triangles|spanakopita, spinach pie|Spanakopita is spinach in filo|
+2027-01-18|3|bibimbap|bowl of bibimbap with an egg on top|bibimbap|Bibimbap means mixed rice|
+2027-01-18|3|gibbon|white-handed gibbon swinging|gibbon, ape|Gibbons swing through trees at 55 km/h|
+2027-01-18|3|treadmill|treadmill|treadmill|Treadmills were once used for punishment|
+2027-01-18|3|measuringjug|glass measuring jug|measuring jug, measuring cup|It shows how much liquid you have|grey
+2027-01-18|3|kulfi|kulfi on a stick|kulfi, ice cream|Kulfi is dense Indian ice cream|
+2027-01-18|3|tuna|bluefin tuna swimming|tuna, bluefin tuna|Bluefin tuna can weigh 600 kg|
+2027-01-18|4|weevil|weevil with a long snout|weevil|There are over 60,000 kinds of weevil|
+2027-01-18|4|waterstrider|water strider on water|water strider, pond skater|It walks on water|
+2027-01-18|4|acai|açaí berries|acai, açaí, acai berries|It's a palm fruit|
+2027-01-18|4|paca|spotted paca|paca, gibnut|Pacas are big rodents|
+2027-01-18|4|umbrellabird|Amazonian umbrellabird with a big crest|umbrellabird|Its crest looks like an umbrella|
+2027-01-18|4|rasp|wood rasp|rasp, file|It shapes wood|
+2027-01-18|4|baobabfruit|baobab fruit pod|baobab fruit, baobab|It has chalky pulp|
+2027-01-18|5|kelvinwaterdropper|Kelvin water dropper with drips and cans|kelvin water dropper|Falling water makes sparks|
+2027-01-18|5|yangqin|yangqin, a Chinese hammered dulcimer|yangqin, chinese dulcimer, dulcimer|It is played with two bamboo beaters|
+2027-01-18|5|chatelaine|silver chatelaine with hanging tools|chatelaine|Housekeepers wore keys and tools on it|
+2027-01-18|5|centrifugalgovernor|centrifugal governor with two balls|centrifugal governor, governor, flyball governor|It controlled steam engine speed|
+2027-01-18|6|tabletweaving|tablet weaving cards with a woven band|tablet weaving, card weaving|Vikings wove belts this way|
+2027-01-19|1|pacifier|baby pacifier dummy|pacifier, dummy, binky, soother|Pacifiers calm babies|
+2027-01-19|1|flipflops|pair of blue flip-flops|flip flops, flip-flops, thongs, sandals|Ancient Egyptians wore flip-flops of papyrus|
+2027-01-19|1|hoodie|grey hooded sweatshirt|hoodie, hooded sweatshirt, sweatshirt|Hoodies were made for cold warehouse workers in the 1930s|
+2027-01-19|2|watertower|water tower|water tower|Water towers use gravity to push water|
+2027-01-19|2|smartwatch|smartwatch|smartwatch, watch|Smartwatches count your steps|
+2027-01-19|2|monstertruck|monster truck with huge wheels|monster truck, truck|Monster trucks can jump 70 m|
+2027-01-19|2|guacamole|bowl of guacamole with tortilla chips|guacamole, guac|The Aztecs made guacamole|
+2027-01-19|2|gardengnome|garden gnome with a red hat|garden gnome, gnome|Garden gnomes came from Germany|
+2027-01-19|2|tempura|crispy shrimp tempura|tempura|Portuguese missionaries brought frying to Japan|
+2027-01-19|2|chocolatefountain|chocolate fountain with strawberries|chocolate fountain, fountain|Chocolate fountains are a party hit|
+2027-01-19|3|hornet|European hornet|hornet, wasp|Hornets are the biggest wasps|
+2027-01-19|3|firefly|glowing firefly at night|firefly, lightning bug|Fireflies flash to find mates|
+2027-01-19|3|electriceel|electric eel|electric eel, eel|It can make a 600-volt shock|
+2027-01-19|3|caiman|spectacled caiman|caiman, crocodile, alligator|Caimans are related to alligators|
+2027-01-19|3|wren|tiny wren with an upturned tail|wren|Wrens sing very loudly for their size|
+2027-01-19|3|barbell|barbell with weight plates|barbell, weights|Olympic barbells weigh 20 kg|
+2027-01-19|3|stoat|white stoat in winter ermine coat with a black tail tip|stoat, ermine, weasel|Kings wore ermine fur on robes|
+2027-01-19|4|billhook|billhook|billhook|It's used for hedge laying|
+2027-01-19|4|chalkline|chalk line reel|chalk line|It snaps a straight line|
+2027-01-19|4|seakrait|banded sea krait|sea krait, sea snake|It hunts in coral reefs|
+2027-01-19|4|pincushion|tomato pincushion|pincushion, pin cushion|The tomato shape is a tradition|
+2027-01-19|4|fishingcat|fishing cat with webbed paws|fishing cat|It dives for fish|
+2027-01-19|4|clotheshorse|wooden clothes airer|clothes horse, drying rack, airer|It dries clothes indoors|
+2027-01-19|4|leafyseadragon|leafy seadragon with leaf-like frills|leafy seadragon, sea dragon, seadragon|Males carry the eggs|grey
+2027-01-19|5|sewingbird|sewing bird clamp|sewing bird|It held fabric like a third hand|
+2027-01-19|5|saz|saz, a Turkish long-necked lute|saz, baglama|It has movable frets|
+2027-01-19|5|douc|red-shanked douc langur, a colourful monkey|douc, douc langur|It is called the costumed ape|
+2027-01-19|5|serow|serow, a goat-antelope with short horns|serow|It lives on steep forest slopes|
+2027-01-19|6|octobass|octobass, a giant double bass with levers|octobass|It's so tall you play it on a stand|
+2027-01-20|1|slide|playground slide with a ladder|slide, playground slide|The first playground slide was in 1922|
+2027-01-20|1|toiletpaper|roll of white toilet paper|toilet paper, toilet roll, loo roll|Toilet paper was sold in rolls from the 1890s|
+2027-01-20|1|sundae|ice cream sundae with a cherry on top|sundae, ice cream sundae|Sundaes may be named after Sunday|
+2027-01-20|2|bumpercar|bumper car|bumper car, dodgem, dodgems|Bumper cars came in the 1920s|
+2027-01-20|2|birdbath|stone birdbath|birdbath, bird bath|Birds bathe to keep feathers clean|
+2027-01-20|2|scrambledeggs|plate of scrambled eggs on toast|scrambled eggs, eggs|Stirring slowly makes eggs creamy|
+2027-01-20|2|silo|farm silo|silo|Silos store grain|
+2027-01-20|2|bookshelf|bookshelf full of books|bookshelf, bookcase, shelf|The oldest library had clay tablets|
+2027-01-20|2|iguana|green iguana on a branch|iguana, lizard|Iguanas have a third eye on top of the head|grey
+2027-01-20|2|chalk|box of coloured chalk|chalk|Chalk is made of tiny sea fossils|
+2027-01-20|3|taiyaki|fish-shaped taiyaki cake|taiyaki|Taiyaki means baked sea bream|
+2027-01-20|3|kimchi|jar of kimchi|kimchi|Koreans eat kimchi with almost every meal|
+2027-01-20|3|discus|discus|discus|Discus throwing was in the ancient Olympics|
+2027-01-20|3|borscht|bowl of red borscht with sour cream|borscht, beet soup|Borscht is red from beetroot|
+2027-01-20|3|pokebowl|poke bowl with tuna and rice|poke, poke bowl|Poke means to cut in Hawaiian|
+2027-01-20|3|checkers|checkers board with pieces|checkers, draughts|Checkers is 5,000 years old|
+2027-01-20|3|alfajores|alfajores sandwich cookies|alfajores, alfajor|They're filled with dulce de leche|
+2027-01-20|4|rolodex|rolodex card file|rolodex, card file|It held phone numbers|
+2027-01-20|4|paddlefish|American paddlefish with a long flat snout|paddlefish, spoonbill|Its snout senses electricity|
+2027-01-20|4|uglifruit|ugli fruit|ugli fruit, jamaican tangelo|It's ugly on purpose|grey
+2027-01-20|4|rowanberries|rowan berries|rowan, rowan berries, mountain ash|Birds love rowan berries|
+2027-01-20|4|lunamoth|luna moth|luna moth, moth|Luna moths live only a week as adults|grey
+2027-01-20|4|sunbird|purple sunbird feeding on a flower|sunbird|Sunbirds are like Old World hummingbirds|
+2027-01-20|4|triplebeambalance|triple beam balance|triple beam balance, balance, scale|It weighs things with sliding weights|
+2027-01-20|5|khene|khene, a Lao mouth organ of long bamboo pipes in two rows|khene, khaen|Its sound comes from metal reeds in each pipe|
+2027-01-20|5|pascaline|Pascal's calculator, a brass box with dials|pascaline, pascal's calculator|Pascal made it at 19|
+2027-01-20|5|apothecaryscale|brass apothecary scale with weights|apothecary scale, balance, scales|Chemists weighed tiny amounts on it|
+2027-01-20|5|zorilla|zorilla, a black and white striped polecat|zorilla, striped polecat|Its spray is very smelly|
+2027-01-20|6|dipleidoscope|dipleidoscope, a small brass prism instrument for timing noon|dipleidoscope|It shows two sun images that merge at noon|
+2027-01-21|1|necklace|pearl necklace|necklace, pearl necklace, pearls|Pearls are the only gems made by animals|
+2027-01-21|1|dustpan|dustpan and brush|dustpan, dustpan and brush|A dustpan scoops up dust|
+2027-01-21|1|bathrobe|white fluffy bathrobe on a hanger|bathrobe, robe, dressing gown|Fancy hotels made bathrobes famous|
+2027-01-21|2|cappuccino|cappuccino with foam art|cappuccino, coffee, latte|Cappuccino is named after Capuchin monks|
+2027-01-21|2|deckchair|striped deck chair|deck chair, deckchair, beach chair|Deck chairs were used on ships|
+2027-01-21|2|clawmachine|claw machine with toys|claw machine, claw game, crane game|Claw machines are hard to win|
+2027-01-21|2|cricket|brown cricket insect|cricket|Crickets chirp faster when it's warmer|
+2027-01-21|2|dates|pile of brown dates|dates, date|Date palms can live 100 years|
+2027-01-21|2|dirtbike|dirt bike motorcycle|dirt bike, motocross bike, motorbike|Dirt bikes are built for rough tracks|
+2027-01-21|2|watercolors|watercolour paint set with a brush|watercolors, watercolours, paints|Watercolours are mixed with water|
+2027-01-21|3|slug|orange garden slug|slug|Slugs have four noses|
+2027-01-21|3|gilamonster|Gila monster, black and orange beaded lizard|gila monster, lizard|It's one of few venomous lizards|
+2027-01-21|3|goulash|bowl of goulash|goulash, stew|Goulash is Hungary's national dish|
+2027-01-21|3|sheetmusic|sheet music|sheet music, music score|Music notes sit on five lines|
+2027-01-21|3|dingo|ginger dingo standing|dingo, wild dog|Dingoes are Australia's wild dogs|
+2027-01-21|3|toboggan|wooden toboggan|toboggan, sled, sledge|Toboggan is a Mi'kmaq word|
+2027-01-21|3|starling|glossy starling|starling|Starlings fly in huge swirling flocks|
+2027-01-21|4|lungfish|African lungfish|lungfish|Lungfish can breathe air and survive dry mud|
+2027-01-21|4|arowana|silver arowana fish|arowana, dragon fish|Arowanas leap out of water to catch insects|
+2027-01-21|4|glassfrog|glass frog with see-through belly|glass frog|You can see its heart beat|grey
+2027-01-21|4|hearingaid|hearing aid|hearing aid|Modern ones are tiny|
+2027-01-21|4|sloes|sloe berries|sloes, sloe, blackthorn|Sloe gin is made from them|
+2027-01-21|4|blackgarlic|black garlic cloves|black garlic|It's aged until sweet|
+2027-01-21|4|pumpsprayer|garden pump sprayer|sprayer, pump sprayer, garden sprayer|You pump it to build pressure|
+2027-01-21|5|toysteamengine|toy steam engine with a flywheel|steam engine, toy steam engine|Toy steam engines really run on steam|
+2027-01-21|5|hirola|hirola, a rare antelope with white spectacles around its eyes|hirola, hunter's hartebeest|It is one of the rarest antelopes|
+2027-01-21|5|ringdial|brass ring dial sundial|ring dial, sundial|A sunbeam through a hole tells the time|
+2027-01-21|5|biwa|biwa, a Japanese short-necked lute with a big plectrum|biwa, japanese lute|Storytellers sang tales to the biwa|
+2027-01-21|6|salamandertool|kitchen salamander, an iron disc on a long handle|salamander, kitchen salamander|Heated red hot, it browned food|

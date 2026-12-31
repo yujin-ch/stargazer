@@ -1,0 +1,211 @@
+{
+ "date": "2027-01-29",
+ "items": [
+  {
+   "id": "sausage",
+   "band": 1,
+   "desc": "grilled sausages",
+   "names": "sausage, sausages, bangers",
+   "note": "Sausages are one of the oldest preserved foods"
+  },
+  {
+   "id": "birdnest",
+   "band": 1,
+   "desc": "bird nest with three blue eggs",
+   "names": "nest, bird nest, eggs",
+   "note": "Some birds' nests are used for soup"
+  },
+  {
+   "id": "battery",
+   "band": 1,
+   "desc": "AA battery, copper top and black body",
+   "names": "battery, aa battery",
+   "note": "The word battery was first used for electricity by Benjamin Franklin"
+  },
+  {
+   "id": "newt",
+   "band": 2,
+   "desc": "orange-bellied newt",
+   "names": "newt, salamander",
+   "note": "Newts can regrow lost legs"
+  },
+  {
+   "id": "budgie",
+   "band": 2,
+   "desc": "green and yellow budgerigar",
+   "names": "budgie, budgerigar, parakeet",
+   "note": "Budgies can learn hundreds of words",
+   "bg": "grey"
+  },
+  {
+   "id": "pagoda",
+   "band": 2,
+   "desc": "red pagoda",
+   "names": "pagoda",
+   "note": "Pagodas have many roofs"
+  },
+  {
+   "id": "circustent",
+   "band": 2,
+   "desc": "striped circus tent",
+   "names": "circus tent, big top, tent",
+   "note": "The big top is a circus tent"
+  },
+  {
+   "id": "birdfeeder",
+   "band": 2,
+   "desc": "bird feeder with seeds",
+   "names": "bird feeder, feeder",
+   "note": "Feeders help birds in winter"
+  },
+  {
+   "id": "cremebrulee",
+   "band": 2,
+   "desc": "crème brûlée with a caramelised top",
+   "names": "creme brulee, crème brûlée",
+   "note": "You crack the sugar top with a spoon"
+  },
+  {
+   "id": "hummus",
+   "band": 2,
+   "desc": "bowl of hummus with olive oil",
+   "names": "hummus, houmous",
+   "note": "Hummus means chickpea in Arabic"
+  },
+  {
+   "id": "ramekin",
+   "band": 3,
+   "desc": "ramekin dish",
+   "names": "ramekin",
+   "note": "Ramekins are for soufflés and crème brûlée"
+  },
+  {
+   "id": "lovebird",
+   "band": 3,
+   "desc": "pair of lovebirds",
+   "names": "lovebirds, lovebird",
+   "note": "Lovebirds sit close together",
+   "bg": "grey"
+  },
+  {
+   "id": "bobcat",
+   "band": 3,
+   "desc": "bobcat with a short bobbed tail",
+   "names": "bobcat, lynx",
+   "note": "Bobcats are named for their short tail"
+  },
+  {
+   "id": "moussaka",
+   "band": 3,
+   "desc": "moussaka slice",
+   "names": "moussaka",
+   "note": "Moussaka has layers of aubergine"
+  },
+  {
+   "id": "rugbyball",
+   "band": 3,
+   "desc": "rugby ball",
+   "names": "rugby ball, rugby, football",
+   "note": "Rugby started at a school in 1823"
+  },
+  {
+   "id": "cdplayer",
+   "band": 3,
+   "desc": "portable CD player",
+   "names": "cd player, discman",
+   "note": "CDs hold 74 minutes of music"
+  },
+  {
+   "id": "python",
+   "band": 3,
+   "desc": "coiled ball python",
+   "names": "python, snake, ball python",
+   "note": "Ball pythons curl into a ball"
+  },
+  {
+   "id": "leafinsect",
+   "band": 4,
+   "desc": "leaf insect",
+   "names": "leaf insect",
+   "note": "It looks just like a leaf",
+   "bg": "grey"
+  },
+  {
+   "id": "pitcherandbasin",
+   "band": 4,
+   "desc": "washstand pitcher and basin",
+   "names": "pitcher and basin, jug and bowl",
+   "note": "People washed with them before taps"
+  },
+  {
+   "id": "marula",
+   "band": 4,
+   "desc": "marula fruit",
+   "names": "marula",
+   "note": "Elephants love marula fruit"
+  },
+  {
+   "id": "slidingbevel",
+   "band": 4,
+   "desc": "sliding bevel",
+   "names": "sliding bevel, bevel gauge",
+   "note": "It copies angles"
+  },
+  {
+   "id": "shiitake",
+   "band": 4,
+   "desc": "shiitake mushrooms",
+   "names": "shiitake, mushroom",
+   "note": "They grow on logs"
+  },
+  {
+   "id": "fireplacetools",
+   "band": 4,
+   "desc": "fireplace tool set",
+   "names": "fireplace tools, poker, fire irons",
+   "note": "The poker stirs the fire"
+  },
+  {
+   "id": "burdock",
+   "band": 4,
+   "desc": "burdock root",
+   "names": "burdock, gobo",
+   "note": "It's eaten in Japan"
+  },
+  {
+   "id": "inductioncoil",
+   "band": 5,
+   "desc": "induction coil",
+   "names": "induction coil, ruhmkorff coil",
+   "note": "It makes high-voltage sparks"
+  },
+  {
+   "id": "saddlebilledstork",
+   "band": 5,
+   "desc": "saddle-billed stork with a red and black bill",
+   "names": "saddle-billed stork, stork",
+   "note": "It is Africa's tallest stork"
+  },
+  {
+   "id": "chiru",
+   "band": 5,
+   "desc": "Tibetan antelope chiru with long straight horns",
+   "names": "chiru, tibetan antelope",
+   "note": "Its wool is the finest in the world"
+  },
+  {
+   "id": "linsang",
+   "band": 5,
+   "desc": "banded linsang, a slender spotted cat-like animal",
+   "names": "linsang",
+   "note": "It lives in Southeast Asian forests"
+  },
+  {
+   "id": "spitjack",
+   "band": 6,
+   "desc": "spit jack, a clockwork roasting jack before a fire",
+   "names": "spit jack, roasting jack, bottle jack",
+   "note": "It turned meat in front of the fire"
+  }
+ ]
+}

@@ -1,0 +1,211 @@
+{
+ "date": "2027-01-10",
+ "items": [
+  {
+   "id": "orangejuice",
+   "band": 1,
+   "desc": "glass of orange juice next to oranges",
+   "names": "orange juice, juice",
+   "note": "Florida grows lots of oranges for juice",
+   "bg": "grey"
+  },
+  {
+   "id": "jello",
+   "band": 1,
+   "desc": "wobbly red jelly dessert in a mould shape",
+   "names": "jello, jelly, gelatin",
+   "note": "Jelly wobbles because of gelatin"
+  },
+  {
+   "id": "pinwheel",
+   "band": 1,
+   "desc": "colourful paper pinwheel on a stick",
+   "names": "pinwheel, windmill toy, whirligig",
+   "note": "A pinwheel spins in the wind"
+  },
+  {
+   "id": "paperairplane",
+   "band": 2,
+   "desc": "white paper airplane",
+   "names": "paper airplane, paper plane",
+   "note": "The record flight is over 77 metres"
+  },
+  {
+   "id": "solarpanel",
+   "band": 2,
+   "desc": "solar panel",
+   "names": "solar panel, solar",
+   "note": "Solar panels turn sunlight into electricity"
+  },
+  {
+   "id": "gazebo",
+   "band": 2,
+   "desc": "white garden gazebo",
+   "names": "gazebo",
+   "note": "Gazebos are open garden shelters"
+  },
+  {
+   "id": "towtruck",
+   "band": 2,
+   "desc": "tow truck",
+   "names": "tow truck, breakdown truck",
+   "note": "Tow trucks pull broken cars"
+  },
+  {
+   "id": "elk",
+   "band": 2,
+   "desc": "bull elk with huge antlers",
+   "names": "elk, wapiti",
+   "note": "Elk bugle loudly in autumn"
+  },
+  {
+   "id": "hare",
+   "band": 2,
+   "desc": "brown hare with long black-tipped ears",
+   "names": "hare, ?rabbit",
+   "note": "Hares are born with fur and open eyes"
+  },
+  {
+   "id": "weasel",
+   "band": 2,
+   "desc": "weasel standing up",
+   "names": "weasel",
+   "note": "Weasels do a hopping war dance"
+  },
+  {
+   "id": "redcrownedcrane",
+   "band": 3,
+   "desc": "red-crowned crane dancing",
+   "names": "crane, red-crowned crane, japanese crane",
+   "note": "Cranes dance to court"
+  },
+  {
+   "id": "guitarpedal",
+   "band": 3,
+   "desc": "guitar effects pedal",
+   "names": "guitar pedal, effects pedal, stompbox",
+   "note": "Pedals change a guitar's sound"
+  },
+  {
+   "id": "foosball",
+   "band": 3,
+   "desc": "foosball table",
+   "names": "foosball, table football, table soccer",
+   "note": "Foosball players spin rods"
+  },
+  {
+   "id": "madeleine",
+   "band": 3,
+   "desc": "shell-shaped madeleines",
+   "names": "madeleines, madeleine",
+   "note": "Proust wrote about madeleines"
+  },
+  {
+   "id": "pooltable",
+   "band": 3,
+   "desc": "pool table with balls",
+   "names": "pool table, billiards, snooker, pool",
+   "note": "Pool tables have six pockets"
+  },
+  {
+   "id": "flyingsquirrel",
+   "band": 3,
+   "desc": "flying squirrel gliding",
+   "names": "flying squirrel, squirrel",
+   "note": "Flying squirrels glide, not fly"
+  },
+  {
+   "id": "zester",
+   "band": 3,
+   "desc": "citrus zester with a lemon",
+   "names": "zester, grater",
+   "note": "It scrapes the coloured skin off lemons"
+  },
+  {
+   "id": "tracingwheel",
+   "band": 4,
+   "desc": "tracing wheel",
+   "names": "tracing wheel",
+   "note": "It marks patterns on fabric"
+  },
+  {
+   "id": "pandan",
+   "band": 4,
+   "desc": "pandan leaves",
+   "names": "pandan, screwpine",
+   "note": "It flavours green cakes",
+   "bg": "grey"
+  },
+  {
+   "id": "langsat",
+   "band": 4,
+   "desc": "langsat fruit",
+   "names": "langsat, lanzones",
+   "note": "They grow in clusters"
+  },
+  {
+   "id": "dentures",
+   "band": 4,
+   "desc": "false teeth dentures",
+   "names": "dentures, false teeth",
+   "note": "George Washington had dentures"
+  },
+  {
+   "id": "chickenofthewoods",
+   "band": 4,
+   "desc": "chicken of the woods fungus",
+   "names": "chicken of the woods, sulphur shelf",
+   "note": "It tastes like chicken"
+  },
+  {
+   "id": "cuscus",
+   "band": 4,
+   "desc": "spotted cuscus with big round eyes",
+   "names": "cuscus, spotted cuscus",
+   "note": "It's a slow-moving marsupial"
+  },
+  {
+   "id": "johndory",
+   "band": 4,
+   "desc": "John Dory fish with a dark spot",
+   "names": "john dory, dory, st peter's fish",
+   "note": "The spot is called St Peter's thumbprint"
+  },
+  {
+   "id": "olinguito",
+   "band": 5,
+   "desc": "olinguito, a small fluffy orange-brown carnivore",
+   "names": "olinguito",
+   "note": "It was only described in 2013"
+  },
+  {
+   "id": "gunterschain",
+   "band": 5,
+   "desc": "Gunter's chain, a surveyor's chain of metal links",
+   "names": "gunter's chain, surveyor's chain, chain",
+   "note": "A cricket pitch is one chain long"
+  },
+  {
+   "id": "electroscope",
+   "band": 5,
+   "desc": "gold leaf electroscope in a glass jar",
+   "names": "electroscope, gold leaf electroscope",
+   "note": "The leaves spread apart when charged",
+   "bg": "grey"
+  },
+  {
+   "id": "bookbindingpress",
+   "band": 5,
+   "desc": "wooden bookbinding press with a screw",
+   "names": "book press, bookbinding press",
+   "note": "It presses books flat while glue dries"
+  },
+  {
+   "id": "tidepredictor",
+   "band": 6,
+   "desc": "Kelvin tide-predicting machine with pulleys",
+   "names": "tide predictor, tide-predicting machine",
+   "note": "It calculated tides with pulleys"
+  }
+ ]
+}

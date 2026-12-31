@@ -1,0 +1,211 @@
+{
+ "date": "2027-01-24",
+ "items": [
+  {
+   "id": "handbag",
+   "band": 1,
+   "desc": "red leather handbag with a top handle",
+   "names": "handbag, purse, bag",
+   "note": "Handbags became common when women's clothes lost their pockets"
+  },
+  {
+   "id": "postagestamp",
+   "band": 1,
+   "desc": "postage stamp with a perforated edge",
+   "names": "stamp, postage stamp",
+   "note": "The first stamp, the Penny Black, was in 1840"
+  },
+  {
+   "id": "nailpolish",
+   "band": 1,
+   "desc": "bottle of red nail polish",
+   "names": "nail polish, nail varnish",
+   "note": "Nail polish came from car paint in the 1920s"
+  },
+  {
+   "id": "crib",
+   "band": 2,
+   "desc": "white baby crib",
+   "names": "crib, cot, baby crib",
+   "note": "Cribs have bars to keep babies safe"
+  },
+  {
+   "id": "hashbrowns",
+   "band": 2,
+   "desc": "golden hash browns",
+   "names": "hash browns, hash brown",
+   "note": "Hash browns are grated fried potatoes"
+  },
+  {
+   "id": "doorknocker",
+   "band": 2,
+   "desc": "brass lion head door knocker",
+   "names": "door knocker, knocker",
+   "note": "Knockers came before doorbells"
+  },
+  {
+   "id": "moped",
+   "band": 2,
+   "desc": "red moped",
+   "names": "moped, scooter",
+   "note": "Moped means motor and pedals"
+  },
+  {
+   "id": "fishandchips",
+   "band": 2,
+   "desc": "fish and chips in paper",
+   "names": "fish and chips",
+   "note": "Fish and chips is a classic British meal"
+  },
+  {
+   "id": "minivan",
+   "band": 2,
+   "desc": "blue minivan",
+   "names": "minivan, van, people carrier",
+   "note": "Minivans carry big families"
+  },
+  {
+   "id": "coffeemaker",
+   "band": 2,
+   "desc": "drip coffee maker with a glass pot",
+   "names": "coffee maker, coffee machine",
+   "note": "Drip coffee makers came in the 1970s"
+  },
+  {
+   "id": "lassi",
+   "band": 3,
+   "desc": "glass of mango lassi",
+   "names": "lassi, mango lassi",
+   "note": "Lassi is a yogurt drink from India"
+  },
+  {
+   "id": "bighornsheep",
+   "band": 3,
+   "desc": "bighorn sheep with huge curled horns",
+   "names": "bighorn sheep, bighorn, ram",
+   "note": "Rams clash horns at 30 km/h"
+  },
+  {
+   "id": "mahjong",
+   "band": 3,
+   "desc": "mahjong tiles",
+   "names": "mahjong, mah jong, mahjong tiles",
+   "note": "Mahjong has 144 tiles"
+  },
+  {
+   "id": "cornhole",
+   "band": 3,
+   "desc": "cornhole board with bean bags",
+   "names": "cornhole, bean bag toss",
+   "note": "Players throw bags into a hole"
+  },
+  {
+   "id": "barracuda",
+   "band": 3,
+   "desc": "silver barracuda with sharp teeth",
+   "names": "barracuda",
+   "note": "Barracudas hunt with bursts of speed"
+  },
+  {
+   "id": "rattlesnake",
+   "band": 3,
+   "desc": "rattlesnake with its tail rattle up",
+   "names": "rattlesnake, snake",
+   "note": "Each shed adds a new rattle segment"
+  },
+  {
+   "id": "profiteroles",
+   "band": 3,
+   "desc": "profiteroles with chocolate sauce",
+   "names": "profiteroles, cream puffs",
+   "note": "They're choux pastry puffs"
+  },
+  {
+   "id": "quince",
+   "band": 4,
+   "desc": "quince fruit",
+   "names": "quince",
+   "note": "Marmalade first meant quince paste"
+  },
+  {
+   "id": "bowerbird",
+   "band": 4,
+   "desc": "satin bowerbird with blue objects",
+   "names": "bowerbird, satin bowerbird",
+   "note": "Males decorate bowers with blue things"
+  },
+  {
+   "id": "sichuanpepper",
+   "band": 4,
+   "desc": "Sichuan peppercorns",
+   "names": "sichuan pepper, sichuan peppercorns",
+   "note": "They make your mouth tingle"
+  },
+  {
+   "id": "flounder",
+   "band": 4,
+   "desc": "flounder flatfish with both eyes on one side",
+   "names": "flounder, flatfish, plaice",
+   "note": "Its eye moves across its head as it grows"
+  },
+  {
+   "id": "samphire",
+   "band": 4,
+   "desc": "samphire sea vegetable",
+   "names": "samphire, sea asparagus",
+   "note": "It grows on salty shores",
+   "bg": "grey"
+  },
+  {
+   "id": "tomatillo",
+   "band": 4,
+   "desc": "tomatillos in papery husks",
+   "names": "tomatillo",
+   "note": "Salsa verde uses tomatillos",
+   "bg": "grey"
+  },
+  {
+   "id": "dovetailsaw",
+   "band": 4,
+   "desc": "dovetail saw",
+   "names": "dovetail saw, backsaw, saw",
+   "note": "It cuts fine joints"
+  },
+  {
+   "id": "woolcards",
+   "band": 5,
+   "desc": "pair of wool carding paddles",
+   "names": "wool cards, carders, hand carders",
+   "note": "They comb wool before spinning"
+  },
+  {
+   "id": "angwantibo",
+   "band": 5,
+   "desc": "angwantibo, a small golden primate with big eyes",
+   "names": "angwantibo, golden potto",
+   "note": "It moves very slowly through trees"
+  },
+  {
+   "id": "waterphone",
+   "band": 5,
+   "desc": "waterphone, a steel bowl with bronze rods around the rim",
+   "names": "waterphone",
+   "note": "It makes eerie sounds in horror films"
+  },
+  {
+   "id": "herosfountain",
+   "band": 5,
+   "desc": "Hero's fountain",
+   "names": "hero's fountain",
+   "note": "It seems to run forever",
+   "bg": "grey"
+  },
+  {
+   "id": "flaxhackle",
+   "band": 6,
+   "desc": "flax hackle, a board with sharp iron spikes",
+   "names": "hackle, heckle, flax comb",
+   "note": "It combed flax fibres"
+  }
+ ]
+}

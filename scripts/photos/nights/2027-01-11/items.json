@@ -1,0 +1,213 @@
+{
+ "date": "2027-01-11",
+ "items": [
+  {
+   "id": "icecubes",
+   "band": 1,
+   "desc": "pile of clear ice cubes",
+   "names": "ice, ice cubes, ice cube",
+   "note": "Ice floats because it is lighter than water",
+   "bg": "grey"
+  },
+  {
+   "id": "treasuremap",
+   "band": 1,
+   "desc": "old treasure map with an X",
+   "names": "treasure map, map",
+   "note": "Treasure maps are mostly pirate fiction"
+  },
+  {
+   "id": "beehive",
+   "band": 1,
+   "desc": "traditional straw beehive skep with bees",
+   "names": "beehive, hive, skep",
+   "note": "A hive can hold 60,000 bees"
+  },
+  {
+   "id": "eraser",
+   "band": 2,
+   "desc": "pink rubber eraser",
+   "names": "eraser, rubber",
+   "note": "Before erasers, people used bread"
+  },
+  {
+   "id": "salmon",
+   "band": 2,
+   "desc": "salmon leaping",
+   "names": "salmon",
+   "note": "Salmon swim back to the river where they hatched"
+  },
+  {
+   "id": "passport",
+   "band": 2,
+   "desc": "passport with a gold crest",
+   "names": "passport",
+   "note": "Passports date back to ancient Persia"
+  },
+  {
+   "id": "campervan",
+   "band": 2,
+   "desc": "retro camper van",
+   "names": "camper van, campervan, camper, van",
+   "note": "Camper vans are homes on wheels"
+  },
+  {
+   "id": "trampoline",
+   "band": 2,
+   "desc": "round trampoline",
+   "names": "trampoline",
+   "note": "Trampolines were invented in 1936"
+  },
+  {
+   "id": "pho",
+   "band": 2,
+   "desc": "bowl of Vietnamese pho soup with noodles and herbs",
+   "names": "pho, noodle soup",
+   "note": "Pho is Vietnam's national dish"
+  },
+  {
+   "id": "jeep",
+   "band": 2,
+   "desc": "green off-road jeep",
+   "names": "jeep, off-road vehicle, 4x4",
+   "note": "Jeeps were made for WWII",
+   "bg": "grey"
+  },
+  {
+   "id": "faxmachine",
+   "band": 3,
+   "desc": "fax machine",
+   "names": "fax machine, fax",
+   "note": "The fax was invented before the telephone"
+  },
+  {
+   "id": "punchingbag",
+   "band": 3,
+   "desc": "red punching bag",
+   "names": "punching bag, punch bag, heavy bag",
+   "note": "Boxers train on heavy bags"
+  },
+  {
+   "id": "baton",
+   "band": 3,
+   "desc": "conductor's baton",
+   "names": "baton, conductor's baton",
+   "note": "Conductors once banged a staff on the floor"
+  },
+  {
+   "id": "punchcard",
+   "band": 3,
+   "desc": "computer punch card",
+   "names": "punch card, punched card",
+   "note": "Early computers read programs from punch cards"
+  },
+  {
+   "id": "bluefootedbooby",
+   "band": 3,
+   "desc": "blue-footed booby",
+   "names": "blue-footed booby, booby",
+   "note": "Males show off their blue feet"
+  },
+  {
+   "id": "wetsuit",
+   "band": 3,
+   "desc": "black wetsuit",
+   "names": "wetsuit",
+   "note": "Wetsuits trap a thin layer of water"
+  },
+  {
+   "id": "strudel",
+   "band": 3,
+   "desc": "apple strudel slice",
+   "names": "strudel, apple strudel",
+   "note": "Strudel dough is stretched paper thin"
+  },
+  {
+   "id": "dentalmirror",
+   "band": 4,
+   "desc": "dental mirror and probe",
+   "names": "dental mirror, dentist mirror",
+   "note": "Dentists see your teeth with it"
+  },
+  {
+   "id": "separatoryfunnel",
+   "band": 4,
+   "desc": "separatory funnel with two layers of liquid",
+   "names": "separatory funnel, sep funnel",
+   "note": "It separates liquids that don't mix",
+   "bg": "grey"
+  },
+  {
+   "id": "dipper",
+   "band": 4,
+   "desc": "white-throated dipper on a rock",
+   "names": "dipper",
+   "note": "Dippers walk underwater"
+  },
+  {
+   "id": "duiker",
+   "band": 4,
+   "desc": "blue duiker, a tiny antelope",
+   "names": "duiker",
+   "note": "Duiker means diver in Afrikaans"
+  },
+  {
+   "id": "triggerfish",
+   "band": 4,
+   "desc": "Picasso triggerfish with painted patterns",
+   "names": "triggerfish, picasso triggerfish",
+   "note": "Its spine locks it into crevices"
+  },
+  {
+   "id": "knittingneedles",
+   "band": 4,
+   "desc": "knitting needles and yarn",
+   "names": "knitting needles, knitting",
+   "note": "Knitting is at least 1,000 years old"
+  },
+  {
+   "id": "kea",
+   "band": 4,
+   "desc": "kea, an olive-green New Zealand parrot",
+   "names": "kea",
+   "note": "Keas are famous for stealing from cars",
+   "bg": "grey"
+  },
+  {
+   "id": "seaangel",
+   "band": 5,
+   "desc": "sea angel, a tiny see-through swimming sea slug",
+   "names": "sea angel",
+   "note": "It flaps wing-like lobes to swim",
+   "bg": "grey"
+  },
+  {
+   "id": "hollerith",
+   "band": 5,
+   "desc": "Hollerith tabulating machine",
+   "names": "hollerith machine, tabulator",
+   "note": "It counted the 1890 US census"
+  },
+  {
+   "id": "planetable",
+   "band": 5,
+   "desc": "surveyor's plane table on a tripod with an alidade",
+   "names": "plane table, alidade",
+   "note": "Surveyors drew maps in the field on it"
+  },
+  {
+   "id": "heliochronometer",
+   "band": 5,
+   "desc": "heliochronometer, a precise sundial with a lens",
+   "names": "heliochronometer, sundial",
+   "note": "It was used to set clocks"
+  },
+  {
+   "id": "trombamarina",
+   "band": 6,
+   "desc": "tromba marina, a very tall one-string bowed instrument",
+   "names": "tromba marina, nun's fiddle",
+   "note": "It sounds like a trumpet"
+  }
+ ]
+}

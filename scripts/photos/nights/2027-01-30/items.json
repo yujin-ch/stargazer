@@ -1,0 +1,211 @@
+{
+ "date": "2027-01-30",
+ "items": [
+  {
+   "id": "rainboots",
+   "band": 1,
+   "desc": "pair of red rubber rain boots",
+   "names": "rain boots, wellies, wellington boots, gumboots",
+   "note": "Wellies are named after the Duke of Wellington"
+  },
+  {
+   "id": "babybottle",
+   "band": 1,
+   "desc": "baby bottle with milk",
+   "names": "baby bottle, bottle",
+   "note": "Ancient babies drank from clay bottles"
+  },
+  {
+   "id": "sweater",
+   "band": 1,
+   "desc": "red knitted Christmas sweater with snowflakes",
+   "names": "sweater, jumper, jersey, pullover",
+   "note": "Jersey sweaters come from the island of Jersey"
+  },
+  {
+   "id": "honeydew",
+   "band": 2,
+   "desc": "honeydew melon cut open",
+   "names": "honeydew, melon",
+   "note": "Honeydew has pale green flesh",
+   "bg": "grey"
+  },
+  {
+   "id": "spacestation",
+   "band": 2,
+   "desc": "space station with solar panels",
+   "names": "space station, iss",
+   "note": "The ISS goes round Earth every 90 minutes"
+  },
+  {
+   "id": "keyboard",
+   "band": 2,
+   "desc": "computer keyboard",
+   "names": "keyboard, computer keyboard",
+   "note": "QWERTY was designed for typewriters"
+  },
+  {
+   "id": "projector",
+   "band": 2,
+   "desc": "video projector",
+   "names": "projector",
+   "note": "Projectors make big pictures on walls"
+  },
+  {
+   "id": "carouselhorse",
+   "band": 2,
+   "desc": "painted carousel horse on a pole",
+   "names": "carousel horse, carousel, merry-go-round",
+   "note": "Carousels came from knights' training games"
+  },
+  {
+   "id": "cargoship",
+   "band": 2,
+   "desc": "cargo ship with containers",
+   "names": "cargo ship, container ship, ship",
+   "note": "Most goods travel by ship"
+  },
+  {
+   "id": "quadbike",
+   "band": 2,
+   "desc": "quad bike",
+   "names": "quad bike, atv, four-wheeler, quad",
+   "note": "Quads have four wheels"
+  },
+  {
+   "id": "jalebi",
+   "band": 3,
+   "desc": "orange jalebi spirals",
+   "names": "jalebi",
+   "note": "Jalebi is soaked in syrup"
+  },
+  {
+   "id": "volleyball",
+   "band": 3,
+   "desc": "volleyball",
+   "names": "volleyball, ball",
+   "note": "Volleyball was invented in 1895"
+  },
+  {
+   "id": "butterdish",
+   "band": 3,
+   "desc": "butter dish with a lid",
+   "names": "butter dish",
+   "note": "It keeps butter soft"
+  },
+  {
+   "id": "pingpongtable",
+   "band": 3,
+   "desc": "ping pong table with paddles",
+   "names": "ping pong, table tennis",
+   "note": "Ping pong began as a parlour game"
+  },
+  {
+   "id": "puma",
+   "band": 3,
+   "desc": "puma (cougar) crouching",
+   "names": "puma, cougar, mountain lion",
+   "note": "The puma has more names than any other mammal"
+  },
+  {
+   "id": "spermwhale",
+   "band": 3,
+   "desc": "sperm whale with a huge square head",
+   "names": "sperm whale, whale",
+   "note": "Sperm whales have the biggest brains of any animal"
+  },
+  {
+   "id": "satay",
+   "band": 3,
+   "desc": "chicken satay skewers with peanut sauce",
+   "names": "satay, sate",
+   "note": "Satay comes from Java"
+  },
+  {
+   "id": "pitanga",
+   "band": 4,
+   "desc": "Surinam cherries, ribbed red",
+   "names": "pitanga, surinam cherry",
+   "note": "It's ribbed like a pumpkin"
+  },
+  {
+   "id": "trysquare",
+   "band": 4,
+   "desc": "try square",
+   "names": "try square, square",
+   "note": "It checks right angles"
+  },
+  {
+   "id": "mantelclock",
+   "band": 4,
+   "desc": "wooden mantel clock",
+   "names": "mantel clock, clock",
+   "note": "It sits on a mantelpiece"
+  },
+  {
+   "id": "desiccator",
+   "band": 4,
+   "desc": "glass desiccator",
+   "names": "desiccator",
+   "note": "It keeps things dry",
+   "bg": "grey"
+  },
+  {
+   "id": "mousebird",
+   "band": 4,
+   "desc": "speckled mousebird",
+   "names": "mousebird",
+   "note": "Mousebirds creep like mice"
+  },
+  {
+   "id": "sandcat",
+   "band": 4,
+   "desc": "sand cat, a small sandy wild cat with wide ears",
+   "names": "sand cat",
+   "note": "Furry feet protect it from hot sand"
+  },
+  {
+   "id": "enoki",
+   "band": 4,
+   "desc": "enoki mushrooms",
+   "names": "enoki, enokitake",
+   "note": "They grow in long thin clusters"
+  },
+  {
+   "id": "sealmatrix",
+   "band": 5,
+   "desc": "medieval bronze seal matrix",
+   "names": "seal matrix, seal",
+   "note": "It pressed designs into wax"
+  },
+  {
+   "id": "lacemakerslamp",
+   "band": 5,
+   "desc": "lacemaker's lamp, a water-filled glass globe",
+   "names": "lacemaker's lamp, flash, condenser",
+   "note": "It focused candlelight",
+   "bg": "grey"
+  },
+  {
+   "id": "pacarana",
+   "band": 5,
+   "desc": "pacarana, a big slow spotted rodent",
+   "names": "pacarana",
+   "note": "Its name means false paca"
+  },
+  {
+   "id": "gutenbergpress",
+   "band": 5,
+   "desc": "wooden Gutenberg printing press",
+   "names": "printing press, gutenberg press, press",
+   "note": "Gutenberg printed his Bible around 1455"
+  },
+  {
+   "id": "lur",
+   "band": 6,
+   "desc": "Bronze Age lur, a long curved bronze horn",
+   "names": "lur, bronze lur",
+   "note": "Lurs are found in Danish bogs"
+  }
+ ]
+}

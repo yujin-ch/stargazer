@@ -1,0 +1,211 @@
+{
+ "date": "2027-01-20",
+ "items": [
+  {
+   "id": "slide",
+   "band": 1,
+   "desc": "playground slide with a ladder",
+   "names": "slide, playground slide",
+   "note": "The first playground slide was in 1922"
+  },
+  {
+   "id": "toiletpaper",
+   "band": 1,
+   "desc": "roll of white toilet paper",
+   "names": "toilet paper, toilet roll, loo roll",
+   "note": "Toilet paper was sold in rolls from the 1890s"
+  },
+  {
+   "id": "sundae",
+   "band": 1,
+   "desc": "ice cream sundae with a cherry on top",
+   "names": "sundae, ice cream sundae",
+   "note": "Sundaes may be named after Sunday"
+  },
+  {
+   "id": "bumpercar",
+   "band": 2,
+   "desc": "bumper car",
+   "names": "bumper car, dodgem, dodgems",
+   "note": "Bumper cars came in the 1920s"
+  },
+  {
+   "id": "birdbath",
+   "band": 2,
+   "desc": "stone birdbath",
+   "names": "birdbath, bird bath",
+   "note": "Birds bathe to keep feathers clean"
+  },
+  {
+   "id": "scrambledeggs",
+   "band": 2,
+   "desc": "plate of scrambled eggs on toast",
+   "names": "scrambled eggs, eggs",
+   "note": "Stirring slowly makes eggs creamy"
+  },
+  {
+   "id": "silo",
+   "band": 2,
+   "desc": "farm silo",
+   "names": "silo",
+   "note": "Silos store grain"
+  },
+  {
+   "id": "bookshelf",
+   "band": 2,
+   "desc": "bookshelf full of books",
+   "names": "bookshelf, bookcase, shelf",
+   "note": "The oldest library had clay tablets"
+  },
+  {
+   "id": "iguana",
+   "band": 2,
+   "desc": "green iguana on a branch",
+   "names": "iguana, lizard",
+   "note": "Iguanas have a third eye on top of the head",
+   "bg": "grey"
+  },
+  {
+   "id": "chalk",
+   "band": 2,
+   "desc": "box of coloured chalk",
+   "names": "chalk",
+   "note": "Chalk is made of tiny sea fossils"
+  },
+  {
+   "id": "taiyaki",
+   "band": 3,
+   "desc": "fish-shaped taiyaki cake",
+   "names": "taiyaki",
+   "note": "Taiyaki means baked sea bream"
+  },
+  {
+   "id": "kimchi",
+   "band": 3,
+   "desc": "jar of kimchi",
+   "names": "kimchi",
+   "note": "Koreans eat kimchi with almost every meal"
+  },
+  {
+   "id": "discus",
+   "band": 3,
+   "desc": "discus",
+   "names": "discus",
+   "note": "Discus throwing was in the ancient Olympics"
+  },
+  {
+   "id": "borscht",
+   "band": 3,
+   "desc": "bowl of red borscht with sour cream",
+   "names": "borscht, beet soup",
+   "note": "Borscht is red from beetroot"
+  },
+  {
+   "id": "pokebowl",
+   "band": 3,
+   "desc": "poke bowl with tuna and rice",
+   "names": "poke, poke bowl",
+   "note": "Poke means to cut in Hawaiian"
+  },
+  {
+   "id": "checkers",
+   "band": 3,
+   "desc": "checkers board with pieces",
+   "names": "checkers, draughts",
+   "note": "Checkers is 5,000 years old"
+  },
+  {
+   "id": "alfajores",
+   "band": 3,
+   "desc": "alfajores sandwich cookies",
+   "names": "alfajores, alfajor",
+   "note": "They're filled with dulce de leche"
+  },
+  {
+   "id": "rolodex",
+   "band": 4,
+   "desc": "rolodex card file",
+   "names": "rolodex, card file",
+   "note": "It held phone numbers"
+  },
+  {
+   "id": "paddlefish",
+   "band": 4,
+   "desc": "American paddlefish with a long flat snout",
+   "names": "paddlefish, spoonbill",
+   "note": "Its snout senses electricity"
+  },
+  {
+   "id": "uglifruit",
+   "band": 4,
+   "desc": "ugli fruit",
+   "names": "ugli fruit, jamaican tangelo",
+   "note": "It's ugly on purpose",
+   "bg": "grey"
+  },
+  {
+   "id": "rowanberries",
+   "band": 4,
+   "desc": "rowan berries",
+   "names": "rowan, rowan berries, mountain ash",
+   "note": "Birds love rowan berries"
+  },
+  {
+   "id": "lunamoth",
+   "band": 4,
+   "desc": "luna moth",
+   "names": "luna moth, moth",
+   "note": "Luna moths live only a week as adults",
+   "bg": "grey"
+  },
+  {
+   "id": "sunbird",
+   "band": 4,
+   "desc": "purple sunbird feeding on a flower",
+   "names": "sunbird",
+   "note": "Sunbirds are like Old World hummingbirds"
+  },
+  {
+   "id": "triplebeambalance",
+   "band": 4,
+   "desc": "triple beam balance",
+   "names": "triple beam balance, balance, scale",
+   "note": "It weighs things with sliding weights"
+  },
+  {
+   "id": "khene",
+   "band": 5,
+   "desc": "khene, a Lao mouth organ of long bamboo pipes in two rows",
+   "names": "khene, khaen",
+   "note": "Its sound comes from metal reeds in each pipe"
+  },
+  {
+   "id": "pascaline",
+   "band": 5,
+   "desc": "Pascal's calculator, a brass box with dials",
+   "names": "pascaline, pascal's calculator",
+   "note": "Pascal made it at 19"
+  },
+  {
+   "id": "apothecaryscale",
+   "band": 5,
+   "desc": "brass apothecary scale with weights",
+   "names": "apothecary scale, balance, scales",
+   "note": "Chemists weighed tiny amounts on it"
+  },
+  {
+   "id": "zorilla",
+   "band": 5,
+   "desc": "zorilla, a black and white striped polecat",
+   "names": "zorilla, striped polecat",
+   "note": "Its spray is very smelly"
+  },
+  {
+   "id": "dipleidoscope",
+   "band": 6,
+   "desc": "dipleidoscope, a small brass prism instrument for timing noon",
+   "names": "dipleidoscope",
+   "note": "It shows two sun images that merge at noon"
+  }
+ ]
+}

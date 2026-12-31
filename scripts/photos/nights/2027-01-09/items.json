@@ -1,0 +1,211 @@
+{
+ "date": "2027-01-09",
+ "items": [
+  {
+   "id": "chick",
+   "band": 1,
+   "desc": "fluffy yellow baby chick",
+   "names": "chick, baby chick, chicken",
+   "note": "Chicks talk to their mother from inside the egg"
+  },
+  {
+   "id": "creditcard",
+   "band": 1,
+   "desc": "blue credit card with a gold chip",
+   "names": "credit card, bank card, card",
+   "note": "The first credit card, Diners Club, came out in 1950"
+  },
+  {
+   "id": "doghouse",
+   "band": 1,
+   "desc": "red wooden doghouse",
+   "names": "doghouse, kennel, dog house",
+   "note": "Kennel comes from the Latin for dog"
+  },
+  {
+   "id": "doormat",
+   "band": 2,
+   "desc": "welcome doormat",
+   "names": "doormat, welcome mat, mat",
+   "note": "Doormats keep dirt outside"
+  },
+  {
+   "id": "makiroll",
+   "band": 2,
+   "desc": "sushi maki rolls with salmon and avocado",
+   "names": "sushi, maki, sushi roll, maki roll",
+   "note": "Maki means roll in Japanese"
+  },
+  {
+   "id": "seaplane",
+   "band": 2,
+   "desc": "seaplane with floats",
+   "names": "seaplane, floatplane",
+   "note": "Seaplanes take off from water"
+  },
+  {
+   "id": "highchair",
+   "band": 2,
+   "desc": "wooden high chair",
+   "names": "high chair, highchair",
+   "note": "High chairs lift babies to the table"
+  },
+  {
+   "id": "beachumbrella",
+   "band": 2,
+   "desc": "striped beach umbrella",
+   "names": "beach umbrella, parasol, umbrella",
+   "note": "Parasols shade from the sun"
+  },
+  {
+   "id": "swallow",
+   "band": 2,
+   "desc": "barn swallow with a forked tail",
+   "names": "swallow, barn swallow",
+   "note": "Swallows fly to Africa each winter"
+  },
+  {
+   "id": "satellitedish",
+   "band": 2,
+   "desc": "satellite dish",
+   "names": "satellite dish, dish",
+   "note": "Dishes point to satellites in space"
+  },
+  {
+   "id": "poisondartfrog",
+   "band": 3,
+   "desc": "blue poison dart frog",
+   "names": "poison dart frog, dart frog, frog",
+   "note": "Bright colours warn they're poisonous"
+  },
+  {
+   "id": "cheeseslicer",
+   "band": 3,
+   "desc": "cheese slicer",
+   "names": "cheese slicer, cheese plane",
+   "note": "It was invented in Norway in 1925"
+  },
+  {
+   "id": "paddleboard",
+   "band": 3,
+   "desc": "stand-up paddleboard with a paddle",
+   "names": "paddleboard, sup, paddle board",
+   "note": "Paddleboarding came from Hawaii"
+  },
+  {
+   "id": "hurdle",
+   "band": 3,
+   "desc": "track hurdle",
+   "names": "hurdle, hurdles",
+   "note": "Hurdles fall over if you hit them"
+  },
+  {
+   "id": "waterbuffalo",
+   "band": 3,
+   "desc": "water buffalo with big curved horns",
+   "names": "water buffalo, buffalo, carabao",
+   "note": "Mozzarella is made from buffalo milk"
+  },
+  {
+   "id": "blackforestcake",
+   "band": 3,
+   "desc": "Black Forest cake with cherries",
+   "names": "black forest cake, black forest gateau",
+   "note": "It's named after cherry brandy from the Black Forest"
+  },
+  {
+   "id": "masonjar",
+   "band": 3,
+   "desc": "mason jar with a lid",
+   "names": "mason jar, jar",
+   "note": "Mason jars were patented in 1858",
+   "bg": "grey"
+  },
+  {
+   "id": "nyala",
+   "band": 4,
+   "desc": "male nyala with a shaggy coat and spiral horns",
+   "names": "nyala",
+   "note": "Males and females look very different"
+  },
+  {
+   "id": "ethiopianwolf",
+   "band": 4,
+   "desc": "Ethiopian wolf with red fur",
+   "names": "ethiopian wolf, simien fox",
+   "note": "It's the rarest wild dog in Africa"
+  },
+  {
+   "id": "toucanet",
+   "band": 4,
+   "desc": "emerald toucanet",
+   "names": "toucanet",
+   "note": "Toucanets are small toucans",
+   "bg": "grey"
+  },
+  {
+   "id": "starapple",
+   "band": 4,
+   "desc": "star apple cut showing a star",
+   "names": "star apple, caimito",
+   "note": "It shows a star when cut"
+  },
+  {
+   "id": "bluetonguedskink",
+   "band": 4,
+   "desc": "blue-tongued skink showing its tongue",
+   "names": "blue-tongued skink, skink",
+   "note": "It flashes its blue tongue to scare enemies"
+  },
+  {
+   "id": "woodlathe",
+   "band": 4,
+   "desc": "wood lathe",
+   "names": "lathe, wood lathe",
+   "note": "It spins wood to carve it"
+  },
+  {
+   "id": "pudu",
+   "band": 4,
+   "desc": "pudu, a tiny deer",
+   "names": "pudu",
+   "note": "The pudu is the smallest deer"
+  },
+  {
+   "id": "cimbalom",
+   "band": 5,
+   "desc": "cimbalom, a large concert hammered dulcimer on legs",
+   "names": "cimbalom",
+   "note": "It is played in Hungarian folk music"
+  },
+  {
+   "id": "mridangam",
+   "band": 5,
+   "desc": "mridangam, a two-headed South Indian barrel drum",
+   "names": "mridangam",
+   "note": "It is the main drum of Carnatic music"
+  },
+  {
+   "id": "writingautomaton",
+   "band": 5,
+   "desc": "antique writing automaton, a doll boy at a desk with a quill",
+   "names": "writing automaton, automaton, the writer",
+   "note": "Jaquet-Droz's writer from the 1770s still works"
+  },
+  {
+   "id": "airpump",
+   "band": 5,
+   "desc": "antique air pump with a glass bell jar",
+   "names": "air pump, vacuum pump, bell jar",
+   "note": "Robert Boyle used one in 1659",
+   "bg": "grey"
+  },
+  {
+   "id": "barkersmill",
+   "band": 6,
+   "desc": "Barker's mill, a spinning water wheel",
+   "names": "barker's mill, barker's wheel",
+   "note": "It was an early reaction turbine"
+  }
+ ]
+}

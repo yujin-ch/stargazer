@@ -1,0 +1,210 @@
+{
+ "date": "2027-01-15",
+ "items": [
+  {
+   "id": "clothespin",
+   "band": 1,
+   "desc": "wooden clothes pegs",
+   "names": "clothespin, clothes peg, peg",
+   "note": "The spring clothes peg was invented in 1853"
+  },
+  {
+   "id": "ricebowl",
+   "band": 1,
+   "desc": "bowl of white rice with chopsticks",
+   "names": "rice, bowl of rice",
+   "note": "Half the world eats rice every day"
+  },
+  {
+   "id": "toilet",
+   "band": 1,
+   "desc": "white toilet",
+   "names": "toilet, loo, lavatory",
+   "note": "Toilets flush with a siphon"
+  },
+  {
+   "id": "computermouse",
+   "band": 2,
+   "desc": "computer mouse",
+   "names": "mouse, computer mouse",
+   "note": "The first mouse was made of wood"
+  },
+  {
+   "id": "sardines",
+   "band": 2,
+   "desc": "open tin of sardines",
+   "names": "sardines, sardine, tin of sardines",
+   "note": "Sardines are named after Sardinia"
+  },
+  {
+   "id": "friedrice",
+   "band": 2,
+   "desc": "plate of fried rice with peas and egg",
+   "names": "fried rice, rice",
+   "note": "Fried rice uses up yesterday's rice"
+  },
+  {
+   "id": "mussels",
+   "band": 2,
+   "desc": "bowl of steamed mussels",
+   "names": "mussels, mussel",
+   "note": "Mussels attach to rocks with threads"
+  },
+  {
+   "id": "porridge",
+   "band": 2,
+   "desc": "bowl of oatmeal porridge with berries",
+   "names": "porridge, oatmeal, oats",
+   "note": "Goldilocks liked her porridge just right"
+  },
+  {
+   "id": "vrheadset",
+   "band": 2,
+   "desc": "white VR headset",
+   "names": "vr headset, virtual reality headset, vr",
+   "note": "VR headsets show a screen to each eye"
+  },
+  {
+   "id": "jumbojet",
+   "band": 2,
+   "desc": "jumbo jet airliner",
+   "names": "jumbo jet, airliner, plane, jet",
+   "note": "A jumbo jet can carry 400 people"
+  },
+  {
+   "id": "pizzapeel",
+   "band": 3,
+   "desc": "wooden pizza peel with a pizza",
+   "names": "pizza peel, peel",
+   "note": "Peels slide pizzas into hot ovens"
+  },
+  {
+   "id": "stilts",
+   "band": 3,
+   "desc": "wooden stilts",
+   "names": "stilts",
+   "note": "Shepherds in France walked on stilts"
+  },
+  {
+   "id": "tandoori",
+   "band": 3,
+   "desc": "tandoori chicken",
+   "names": "tandoori chicken, tandoori",
+   "note": "It's cooked in a clay oven"
+  },
+  {
+   "id": "autoharp",
+   "band": 3,
+   "desc": "autoharp",
+   "names": "autoharp, zither",
+   "note": "You press bars to play chords"
+  },
+  {
+   "id": "picklejar",
+   "band": 3,
+   "desc": "jar of pickles",
+   "names": "pickles, pickle jar, gherkins",
+   "note": "Cleopatra said pickles kept her beautiful",
+   "bg": "grey"
+  },
+  {
+   "id": "bettafish",
+   "band": 3,
+   "desc": "red betta fish with flowing fins",
+   "names": "betta, betta fish, siamese fighting fish",
+   "note": "Male bettas build bubble nests"
+  },
+  {
+   "id": "cockatiel",
+   "band": 3,
+   "desc": "grey cockatiel with a yellow crest",
+   "names": "cockatiel",
+   "note": "Cockatiels whistle tunes"
+  },
+  {
+   "id": "tui",
+   "band": 4,
+   "desc": "tui, a dark bird with a white throat tuft",
+   "names": "tui",
+   "note": "Tuis can sing two notes at once"
+  },
+  {
+   "id": "firstaidkit",
+   "band": 4,
+   "desc": "first aid kit",
+   "names": "first aid kit, medical kit",
+   "note": "It holds bandages and plasters"
+  },
+  {
+   "id": "puffball",
+   "band": 4,
+   "desc": "giant puffball mushroom",
+   "names": "puffball, puffball mushroom",
+   "note": "It can be as big as a football"
+  },
+  {
+   "id": "citron",
+   "band": 4,
+   "desc": "citron, a big bumpy citrus",
+   "names": "citron, etrog",
+   "note": "It's one of the original citrus"
+  },
+  {
+   "id": "calamansi",
+   "band": 4,
+   "desc": "calamansi citrus",
+   "names": "calamansi, calamondin",
+   "note": "It's a Filipino lime",
+   "bg": "grey"
+  },
+  {
+   "id": "nori",
+   "band": 4,
+   "desc": "sheets of nori seaweed",
+   "names": "nori, seaweed",
+   "note": "Nori wraps sushi"
+  },
+  {
+   "id": "calibrationweights",
+   "band": 4,
+   "desc": "set of brass weights",
+   "names": "weights, calibration weights, brass weights",
+   "note": "They check scales are accurate"
+  },
+  {
+   "id": "tucotuco",
+   "band": 5,
+   "desc": "tuco-tuco, a burrowing rodent with big front teeth",
+   "names": "tuco-tuco",
+   "note": "It is named for its tuc-tuc call"
+  },
+  {
+   "id": "bandura",
+   "band": 5,
+   "desc": "bandura, a Ukrainian lute-harp with many strings",
+   "names": "bandura",
+   "note": "It can have over 60 strings"
+  },
+  {
+   "id": "ngoni",
+   "band": 5,
+   "desc": "ngoni, a West African lute with a skin-covered wooden body",
+   "names": "ngoni",
+   "note": "The ngoni may be an ancestor of the banjo"
+  },
+  {
+   "id": "jacobsladder",
+   "band": 5,
+   "desc": "Jacob's ladder spark gap with a climbing arc",
+   "names": "jacob's ladder, spark gap",
+   "note": "Sparks climb up the wires"
+  },
+  {
+   "id": "steppedreckoner",
+   "band": 6,
+   "desc": "Leibniz stepped reckoner, a long brass calculator",
+   "names": "stepped reckoner, leibniz calculator",
+   "note": "Leibniz designed it in 1673"
+  }
+ ]
+}

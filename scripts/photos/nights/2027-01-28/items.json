@@ -1,0 +1,210 @@
+{
+ "date": "2027-01-28",
+ "items": [
+  {
+   "id": "rattle",
+   "band": 1,
+   "desc": "baby rattle",
+   "names": "rattle, baby rattle",
+   "note": "Rattles were found in ancient tombs"
+  },
+  {
+   "id": "steak",
+   "band": 1,
+   "desc": "grilled steak with grill marks",
+   "names": "steak",
+   "note": "Steak comes from an old Norse word for roast"
+  },
+  {
+   "id": "pajamas",
+   "band": 1,
+   "desc": "striped blue pajamas folded",
+   "names": "pajamas, pyjamas, pjs",
+   "note": "Pyjama comes from Persian for leg clothing"
+  },
+  {
+   "id": "crayfish",
+   "band": 2,
+   "desc": "red crayfish",
+   "names": "crayfish, crawfish, crawdad",
+   "note": "Crayfish are freshwater lobsters"
+  },
+  {
+   "id": "cashews",
+   "band": 2,
+   "desc": "pile of cashews",
+   "names": "cashews, cashew",
+   "note": "Cashews grow under a fruit"
+  },
+  {
+   "id": "snowplow",
+   "band": 2,
+   "desc": "snowplough truck",
+   "names": "snowplow, snowplough, plow",
+   "note": "Snowploughs clear roads in winter"
+  },
+  {
+   "id": "rug",
+   "band": 2,
+   "desc": "round patterned rug",
+   "names": "rug, carpet",
+   "note": "Persian rugs can take years to knot"
+  },
+  {
+   "id": "marshmallows",
+   "band": 2,
+   "desc": "pile of white and pink marshmallows",
+   "names": "marshmallows, marshmallow",
+   "note": "Marshmallows were made from a plant called marsh mallow"
+  },
+  {
+   "id": "tipi",
+   "band": 2,
+   "desc": "tipi tent",
+   "names": "tipi, teepee, tepee",
+   "note": "Tipis were used by Plains peoples"
+  },
+  {
+   "id": "ducttape",
+   "band": 2,
+   "desc": "roll of silver duct tape",
+   "names": "duct tape, gaffer tape, tape",
+   "note": "Duct tape was made for soldiers in WWII"
+  },
+  {
+   "id": "pronghorn",
+   "band": 3,
+   "desc": "pronghorn antelope",
+   "names": "pronghorn, antelope",
+   "note": "The pronghorn is America's fastest land animal"
+  },
+  {
+   "id": "vcr",
+   "band": 3,
+   "desc": "VCR video recorder with a tape",
+   "names": "vcr, video recorder, vhs player",
+   "note": "VCRs recorded TV shows"
+  },
+  {
+   "id": "deepfryer",
+   "band": 3,
+   "desc": "deep fryer",
+   "names": "deep fryer, fryer",
+   "note": "Deep frying cooks at 180 °C"
+  },
+  {
+   "id": "bundtpan",
+   "band": 3,
+   "desc": "bundt cake tin",
+   "names": "bundt pan, bundt tin",
+   "note": "The ring shape helps cakes bake evenly"
+  },
+  {
+   "id": "shakshuka",
+   "band": 3,
+   "desc": "pan of shakshuka with eggs in tomato sauce",
+   "names": "shakshuka",
+   "note": "Shakshuka means mixed up"
+  },
+  {
+   "id": "firesalamander",
+   "band": 3,
+   "desc": "black and yellow fire salamander",
+   "names": "fire salamander, salamander",
+   "note": "People once thought they came from fire"
+  },
+  {
+   "id": "bingo",
+   "band": 3,
+   "desc": "bingo card and balls",
+   "names": "bingo",
+   "note": "Bingo started as an Italian lottery"
+  },
+  {
+   "id": "trogon",
+   "band": 4,
+   "desc": "elegant trogon",
+   "names": "trogon",
+   "note": "Trogons have bright red bellies"
+  },
+  {
+   "id": "fretsaw",
+   "band": 4,
+   "desc": "fret saw",
+   "names": "fret saw, saw",
+   "note": "It cuts tight curves"
+  },
+  {
+   "id": "liebigcondenser",
+   "band": 4,
+   "desc": "Liebig condenser glass tube",
+   "names": "liebig condenser, condenser",
+   "note": "It cools vapour back to liquid",
+   "bg": "grey"
+  },
+  {
+   "id": "drillpress",
+   "band": 4,
+   "desc": "drill press",
+   "names": "drill press, pillar drill",
+   "note": "It drills straight holes"
+  },
+  {
+   "id": "mustardseed",
+   "band": 4,
+   "desc": "mustard seeds",
+   "names": "mustard seeds, mustard",
+   "note": "Mustard is made from these"
+  },
+  {
+   "id": "heatgun",
+   "band": 4,
+   "desc": "heat gun",
+   "names": "heat gun",
+   "note": "It blows very hot air"
+  },
+  {
+   "id": "oystermushroom",
+   "band": 4,
+   "desc": "oyster mushrooms",
+   "names": "oyster mushroom, mushroom",
+   "note": "They look like oysters"
+  },
+  {
+   "id": "violadagamba",
+   "band": 5,
+   "desc": "viola da gamba, a fretted bowed viol held between the knees",
+   "names": "viola da gamba, viol, gamba",
+   "note": "Gamba means leg in Italian"
+  },
+  {
+   "id": "playerpiano",
+   "band": 5,
+   "desc": "player piano with a paper roll",
+   "names": "player piano, pianola",
+   "note": "It plays by itself from punched rolls"
+  },
+  {
+   "id": "sanxian",
+   "band": 5,
+   "desc": "sanxian, a three-string Chinese lute with a snakeskin body",
+   "names": "sanxian",
+   "note": "Its name means three strings"
+  },
+  {
+   "id": "geisslertube",
+   "band": 5,
+   "desc": "glowing Geissler tube",
+   "names": "geissler tube",
+   "note": "It was the ancestor of neon lights",
+   "bg": "grey"
+  },
+  {
+   "id": "wheatstonebridge",
+   "band": 6,
+   "desc": "Wheatstone bridge in a wooden box",
+   "names": "wheatstone bridge",
+   "note": "It measures resistance"
+  }
+ ]
+}

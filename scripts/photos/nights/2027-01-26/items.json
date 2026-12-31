@@ -1,0 +1,213 @@
+{
+ "date": "2027-01-26",
+ "items": [
+  {
+   "id": "perfume",
+   "band": 1,
+   "desc": "glass perfume bottle with a spray bulb",
+   "names": "perfume, perfume bottle, scent",
+   "note": "The oldest known perfume factory is 4,000 years old",
+   "bg": "grey"
+  },
+  {
+   "id": "hanger",
+   "band": 1,
+   "desc": "wooden coat hanger",
+   "names": "hanger, coat hanger, clothes hanger",
+   "note": "Wire hangers were invented in 1903"
+  },
+  {
+   "id": "peanutbutter",
+   "band": 1,
+   "desc": "jar of peanut butter with a knife",
+   "names": "peanut butter",
+   "note": "It takes about 540 peanuts to make a jar"
+  },
+  {
+   "id": "garlicbread",
+   "band": 2,
+   "desc": "slices of garlic bread",
+   "names": "garlic bread",
+   "note": "Garlic bread is an Italian-American creation"
+  },
+  {
+   "id": "cinnamonroll",
+   "band": 2,
+   "desc": "cinnamon roll with icing",
+   "names": "cinnamon roll, cinnamon bun",
+   "note": "Sweden has a Cinnamon Bun Day"
+  },
+  {
+   "id": "smoothie",
+   "band": 2,
+   "desc": "strawberry banana smoothie in a glass",
+   "names": "smoothie",
+   "note": "Smoothies are blended fruit"
+  },
+  {
+   "id": "kale",
+   "band": 2,
+   "desc": "bunch of curly kale",
+   "names": "kale",
+   "note": "Kale is a kind of cabbage",
+   "bg": "grey"
+  },
+  {
+   "id": "trawler",
+   "band": 2,
+   "desc": "fishing trawler",
+   "names": "trawler, fishing boat",
+   "note": "Trawlers drag big nets"
+  },
+  {
+   "id": "desk",
+   "band": 2,
+   "desc": "wooden desk with a drawer",
+   "names": "desk",
+   "note": "Desk comes from the Latin for table"
+  },
+  {
+   "id": "wasp",
+   "band": 2,
+   "desc": "yellow and black wasp",
+   "names": "wasp, yellowjacket",
+   "note": "Wasps make paper nests by chewing wood"
+  },
+  {
+   "id": "catfish",
+   "band": 3,
+   "desc": "catfish with long whiskers",
+   "names": "catfish",
+   "note": "Catfish taste with their whole body"
+  },
+  {
+   "id": "snowmonkey",
+   "band": 3,
+   "desc": "Japanese macaque snow monkey in a hot spring",
+   "names": "snow monkey, japanese macaque, macaque",
+   "note": "Snow monkeys bathe in hot springs"
+  },
+  {
+   "id": "naan",
+   "band": 3,
+   "desc": "naan bread",
+   "names": "naan, naan bread, flatbread",
+   "note": "Naan is baked in a tandoor"
+  },
+  {
+   "id": "basilisk",
+   "band": 3,
+   "desc": "green basilisk lizard running on water",
+   "names": "basilisk, jesus lizard",
+   "note": "It can run across water",
+   "bg": "grey"
+  },
+  {
+   "id": "exercisebike",
+   "band": 3,
+   "desc": "exercise bike",
+   "names": "exercise bike, stationary bike, spin bike",
+   "note": "Exercise bikes date back to the 1700s"
+  },
+  {
+   "id": "cleaver",
+   "band": 3,
+   "desc": "meat cleaver",
+   "names": "cleaver, meat cleaver, chopper",
+   "note": "Cleavers chop through bone"
+  },
+  {
+   "id": "blocktower",
+   "band": 3,
+   "desc": "wooden block stacking tower",
+   "names": "block tower, jenga, stacking blocks",
+   "note": "The tower falls if you pull the wrong block"
+  },
+  {
+   "id": "moorishidol",
+   "band": 4,
+   "desc": "Moorish idol fish with black, white and yellow bands",
+   "names": "moorish idol",
+   "note": "It has a long trailing fin"
+  },
+  {
+   "id": "wingedbean",
+   "band": 4,
+   "desc": "winged beans",
+   "names": "winged bean",
+   "note": "Almost all of it can be eaten",
+   "bg": "grey"
+  },
+  {
+   "id": "salsify",
+   "band": 4,
+   "desc": "salsify roots",
+   "names": "salsify, oyster plant",
+   "note": "It tastes like oysters"
+  },
+  {
+   "id": "nightjar",
+   "band": 4,
+   "desc": "camouflaged nightjar on the ground",
+   "names": "nightjar, goatsucker",
+   "note": "Nightjars hide by looking like dead leaves"
+  },
+  {
+   "id": "sprinkler",
+   "band": 4,
+   "desc": "garden sprinkler spraying",
+   "names": "sprinkler, lawn sprinkler",
+   "note": "It waters the lawn"
+  },
+  {
+   "id": "rubberstamp",
+   "band": 4,
+   "desc": "rubber stamp and ink pad",
+   "names": "rubber stamp, stamp, ink pad",
+   "note": "Rubber stamps came in the 1860s"
+  },
+  {
+   "id": "bushdog",
+   "band": 4,
+   "desc": "bush dog, a stocky short-legged wild dog",
+   "names": "bush dog",
+   "note": "Bush dogs swim well"
+  },
+  {
+   "id": "inkleloom",
+   "band": 5,
+   "desc": "inkle loom weaving a band",
+   "names": "inkle loom, loom",
+   "note": "It weaves narrow bands"
+  },
+  {
+   "id": "proportionaldividers",
+   "band": 5,
+   "desc": "brass proportional dividers",
+   "names": "proportional dividers, dividers",
+   "note": "They scale drawings up or down"
+  },
+  {
+   "id": "ghatam",
+   "band": 5,
+   "desc": "ghatam, a clay pot drum",
+   "names": "ghatam, clay pot",
+   "note": "Players tap it with fingers and palms"
+  },
+  {
+   "id": "glasssquid",
+   "band": 5,
+   "desc": "glass squid, a see-through squid",
+   "names": "glass squid, cranchiid",
+   "note": "It can puff up like a balloon",
+   "bg": "grey"
+  },
+  {
+   "id": "blackjackjug",
+   "band": 6,
+   "desc": "leather blackjack jug",
+   "names": "blackjack, leather jug, bombard",
+   "note": "Tudors drank from leather jugs"
+  }
+ ]
+}

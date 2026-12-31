@@ -1,0 +1,209 @@
+{
+ "date": "2027-01-19",
+ "items": [
+  {
+   "id": "pacifier",
+   "band": 1,
+   "desc": "baby pacifier dummy",
+   "names": "pacifier, dummy, binky, soother",
+   "note": "Pacifiers calm babies"
+  },
+  {
+   "id": "flipflops",
+   "band": 1,
+   "desc": "pair of blue flip-flops",
+   "names": "flip flops, flip-flops, thongs, sandals",
+   "note": "Ancient Egyptians wore flip-flops of papyrus"
+  },
+  {
+   "id": "hoodie",
+   "band": 1,
+   "desc": "grey hooded sweatshirt",
+   "names": "hoodie, hooded sweatshirt, sweatshirt",
+   "note": "Hoodies were made for cold warehouse workers in the 1930s"
+  },
+  {
+   "id": "watertower",
+   "band": 2,
+   "desc": "water tower",
+   "names": "water tower",
+   "note": "Water towers use gravity to push water"
+  },
+  {
+   "id": "smartwatch",
+   "band": 2,
+   "desc": "smartwatch",
+   "names": "smartwatch, watch",
+   "note": "Smartwatches count your steps"
+  },
+  {
+   "id": "monstertruck",
+   "band": 2,
+   "desc": "monster truck with huge wheels",
+   "names": "monster truck, truck",
+   "note": "Monster trucks can jump 70 m"
+  },
+  {
+   "id": "guacamole",
+   "band": 2,
+   "desc": "bowl of guacamole with tortilla chips",
+   "names": "guacamole, guac",
+   "note": "The Aztecs made guacamole"
+  },
+  {
+   "id": "gardengnome",
+   "band": 2,
+   "desc": "garden gnome with a red hat",
+   "names": "garden gnome, gnome",
+   "note": "Garden gnomes came from Germany"
+  },
+  {
+   "id": "tempura",
+   "band": 2,
+   "desc": "crispy shrimp tempura",
+   "names": "tempura",
+   "note": "Portuguese missionaries brought frying to Japan"
+  },
+  {
+   "id": "chocolatefountain",
+   "band": 2,
+   "desc": "chocolate fountain with strawberries",
+   "names": "chocolate fountain, fountain",
+   "note": "Chocolate fountains are a party hit"
+  },
+  {
+   "id": "hornet",
+   "band": 3,
+   "desc": "European hornet",
+   "names": "hornet, wasp",
+   "note": "Hornets are the biggest wasps"
+  },
+  {
+   "id": "firefly",
+   "band": 3,
+   "desc": "glowing firefly at night",
+   "names": "firefly, lightning bug",
+   "note": "Fireflies flash to find mates"
+  },
+  {
+   "id": "electriceel",
+   "band": 3,
+   "desc": "electric eel",
+   "names": "electric eel, eel",
+   "note": "It can make a 600-volt shock"
+  },
+  {
+   "id": "caiman",
+   "band": 3,
+   "desc": "spectacled caiman",
+   "names": "caiman, crocodile, alligator",
+   "note": "Caimans are related to alligators"
+  },
+  {
+   "id": "wren",
+   "band": 3,
+   "desc": "tiny wren with an upturned tail",
+   "names": "wren",
+   "note": "Wrens sing very loudly for their size"
+  },
+  {
+   "id": "barbell",
+   "band": 3,
+   "desc": "barbell with weight plates",
+   "names": "barbell, weights",
+   "note": "Olympic barbells weigh 20 kg"
+  },
+  {
+   "id": "stoat",
+   "band": 3,
+   "desc": "white stoat in winter ermine coat with a black tail tip",
+   "names": "stoat, ermine, weasel",
+   "note": "Kings wore ermine fur on robes"
+  },
+  {
+   "id": "billhook",
+   "band": 4,
+   "desc": "billhook",
+   "names": "billhook",
+   "note": "It's used for hedge laying"
+  },
+  {
+   "id": "chalkline",
+   "band": 4,
+   "desc": "chalk line reel",
+   "names": "chalk line",
+   "note": "It snaps a straight line"
+  },
+  {
+   "id": "seakrait",
+   "band": 4,
+   "desc": "banded sea krait",
+   "names": "sea krait, sea snake",
+   "note": "It hunts in coral reefs"
+  },
+  {
+   "id": "pincushion",
+   "band": 4,
+   "desc": "tomato pincushion",
+   "names": "pincushion, pin cushion",
+   "note": "The tomato shape is a tradition"
+  },
+  {
+   "id": "fishingcat",
+   "band": 4,
+   "desc": "fishing cat with webbed paws",
+   "names": "fishing cat",
+   "note": "It dives for fish"
+  },
+  {
+   "id": "clotheshorse",
+   "band": 4,
+   "desc": "wooden clothes airer",
+   "names": "clothes horse, drying rack, airer",
+   "note": "It dries clothes indoors"
+  },
+  {
+   "id": "leafyseadragon",
+   "band": 4,
+   "desc": "leafy seadragon with leaf-like frills",
+   "names": "leafy seadragon, sea dragon, seadragon",
+   "note": "Males carry the eggs",
+   "bg": "grey"
+  },
+  {
+   "id": "sewingbird",
+   "band": 5,
+   "desc": "sewing bird clamp",
+   "names": "sewing bird",
+   "note": "It held fabric like a third hand"
+  },
+  {
+   "id": "saz",
+   "band": 5,
+   "desc": "saz, a Turkish long-necked lute",
+   "names": "saz, baglama",
+   "note": "It has movable frets"
+  },
+  {
+   "id": "douc",
+   "band": 5,
+   "desc": "red-shanked douc langur, a colourful monkey",
+   "names": "douc, douc langur",
+   "note": "It is called the costumed ape"
+  },
+  {
+   "id": "serow",
+   "band": 5,
+   "desc": "serow, a goat-antelope with short horns",
+   "names": "serow",
+   "note": "It lives on steep forest slopes"
+  },
+  {
+   "id": "octobass",
+   "band": 6,
+   "desc": "octobass, a giant double bass with levers",
+   "names": "octobass",
+   "note": "It's so tall you play it on a stand"
+  }
+ ]
+}

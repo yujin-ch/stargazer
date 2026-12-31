@@ -1,0 +1,211 @@
+{
+ "date": "2027-01-13",
+ "items": [
+  {
+   "id": "bunkbed",
+   "band": 1,
+   "desc": "wooden bunk bed with a ladder",
+   "names": "bunk bed, bunk beds, bunk",
+   "note": "Bunk beds save space"
+  },
+  {
+   "id": "bridge",
+   "band": 1,
+   "desc": "stone arch bridge",
+   "names": "bridge, arch bridge",
+   "note": "Romans built arch bridges still standing today"
+  },
+  {
+   "id": "frenchtoast",
+   "band": 1,
+   "desc": "stack of French toast with berries",
+   "names": "french toast",
+   "note": "French toast was eaten in ancient Rome"
+  },
+  {
+   "id": "mosquito",
+   "band": 2,
+   "desc": "mosquito side view with long legs",
+   "names": "mosquito",
+   "note": "Only female mosquitoes bite"
+  },
+  {
+   "id": "racecar",
+   "band": 2,
+   "desc": "Formula 1 race car",
+   "names": "race car, racing car, formula 1, f1",
+   "note": "F1 cars can go 350 km/h"
+  },
+  {
+   "id": "curry",
+   "band": 2,
+   "desc": "bowl of curry with rice",
+   "names": "curry, curry and rice",
+   "note": "Curry powder was invented by the British"
+  },
+  {
+   "id": "smartphone",
+   "band": 2,
+   "desc": "smartphone with a bright screen",
+   "names": "smartphone, phone, mobile phone, cell phone",
+   "note": "The first smartphone came out in 1994"
+  },
+  {
+   "id": "paintpalette",
+   "band": 2,
+   "desc": "artist's paint palette with blobs of paint",
+   "names": "palette, paint palette",
+   "note": "Painters mix colours on a palette"
+  },
+  {
+   "id": "macandcheese",
+   "band": 2,
+   "desc": "bowl of macaroni and cheese",
+   "names": "macaroni and cheese, mac and cheese, macaroni",
+   "note": "Thomas Jefferson served macaroni and cheese"
+  },
+  {
+   "id": "blackboard",
+   "band": 2,
+   "desc": "classroom blackboard with chalk writing",
+   "names": "blackboard, chalkboard",
+   "note": "Blackboards were first used in 1801"
+  },
+  {
+   "id": "foodprocessor",
+   "band": 3,
+   "desc": "food processor",
+   "names": "food processor, blender",
+   "note": "Food processors chop in seconds"
+  },
+  {
+   "id": "mooncake",
+   "band": 3,
+   "desc": "mooncake with a pattern",
+   "names": "mooncake, moon cake",
+   "note": "Mooncakes are eaten at the Mid-Autumn Festival"
+  },
+  {
+   "id": "lacrossestick",
+   "band": 3,
+   "desc": "lacrosse stick and ball",
+   "names": "lacrosse stick, lacrosse",
+   "note": "Lacrosse comes from a game of Indigenous peoples"
+  },
+  {
+   "id": "quail",
+   "band": 3,
+   "desc": "brown quail",
+   "names": "quail",
+   "note": "Quail eggs are speckled"
+  },
+  {
+   "id": "dosa",
+   "band": 3,
+   "desc": "crispy dosa with chutneys",
+   "names": "dosa",
+   "note": "Dosas are made of rice and lentils"
+  },
+  {
+   "id": "gravyboat",
+   "band": 3,
+   "desc": "gravy boat with gravy",
+   "names": "gravy boat, sauce boat",
+   "note": "Gravy boats were made of silver"
+  },
+  {
+   "id": "cricketbat",
+   "band": 3,
+   "desc": "cricket bat and red ball",
+   "names": "cricket bat, cricket",
+   "note": "Cricket bats are made of willow"
+  },
+  {
+   "id": "flyingfish",
+   "band": 4,
+   "desc": "flying fish gliding with wing-like fins",
+   "names": "flying fish",
+   "note": "Flying fish glide up to 200 metres"
+  },
+  {
+   "id": "jewelbeetle",
+   "band": 4,
+   "desc": "metallic jewel beetle",
+   "names": "jewel beetle",
+   "note": "Its shell is used in jewellery"
+  },
+  {
+   "id": "wirestripper",
+   "band": 4,
+   "desc": "wire strippers",
+   "names": "wire stripper, wire strippers",
+   "note": "They strip insulation"
+  },
+  {
+   "id": "wheelchair",
+   "band": 4,
+   "desc": "wheelchair",
+   "names": "wheelchair",
+   "note": "Folding wheelchairs came in 1933"
+  },
+  {
+   "id": "katydid",
+   "band": 4,
+   "desc": "green katydid",
+   "names": "katydid, bush cricket",
+   "note": "Katydids sing katy-did",
+   "bg": "grey"
+  },
+  {
+   "id": "fingerlime",
+   "band": 4,
+   "desc": "finger lime with caviar-like pulp",
+   "names": "finger lime, caviar lime",
+   "note": "Its pulp looks like caviar",
+   "bg": "grey"
+  },
+  {
+   "id": "oilbird",
+   "band": 4,
+   "desc": "oilbird in a cave",
+   "names": "oilbird, guacharo",
+   "note": "It uses echolocation like a bat"
+  },
+  {
+   "id": "sarod",
+   "band": 5,
+   "desc": "sarod, an Indian fretless lute with a metal fingerboard",
+   "names": "sarod",
+   "note": "It is played with a coconut-shell plectrum"
+  },
+  {
+   "id": "guqin",
+   "band": 5,
+   "desc": "guqin, a long plain Chinese zither with seven strings",
+   "names": "guqin, qin",
+   "note": "Confucius is said to have played the guqin"
+  },
+  {
+   "id": "psychrometer",
+   "band": 5,
+   "desc": "sling psychrometer with two thermometers",
+   "names": "psychrometer, sling psychrometer, whirling hygrometer",
+   "note": "You whirl it to measure humidity"
+  },
+  {
+   "id": "operaglasses",
+   "band": 5,
+   "desc": "opera glasses with a handle",
+   "names": "opera glasses, binoculars",
+   "note": "Theatregoers used them"
+  },
+  {
+   "id": "saccharometer",
+   "band": 6,
+   "desc": "saccharometer, a glass float for measuring sugar",
+   "names": "saccharometer",
+   "note": "Brewers measured sugar with it",
+   "bg": "grey"
+  }
+ ]
+}

@@ -1,0 +1,211 @@
+{
+ "date": "2027-01-22",
+ "items": [
+  {
+   "id": "lemonade",
+   "band": 1,
+   "desc": "glass of lemonade with lemon slices",
+   "names": "lemonade",
+   "note": "Lemonade stands teach kids business",
+   "bg": "grey"
+  },
+  {
+   "id": "toycar",
+   "band": 1,
+   "desc": "red toy race car",
+   "names": "toy car, car, race car",
+   "note": "Toy cars became popular in the 1950s"
+  },
+  {
+   "id": "banknote",
+   "band": 1,
+   "desc": "folded green paper banknote",
+   "names": "money, banknote, bill, cash, note",
+   "note": "China made the first paper money over 1,000 years ago",
+   "bg": "grey"
+  },
+  {
+   "id": "beanbag",
+   "band": 2,
+   "desc": "red beanbag chair",
+   "names": "beanbag, bean bag",
+   "note": "Beanbags were invented in 1968"
+  },
+  {
+   "id": "chickencoop",
+   "band": 2,
+   "desc": "wooden chicken coop",
+   "names": "chicken coop, hen house, coop",
+   "note": "Hens lay eggs in nest boxes"
+  },
+  {
+   "id": "stopsign",
+   "band": 2,
+   "desc": "red stop sign",
+   "names": "stop sign",
+   "note": "Stop signs are octagons"
+  },
+  {
+   "id": "clipboard",
+   "band": 2,
+   "desc": "clipboard with paper",
+   "names": "clipboard",
+   "note": "A clipboard gives you a desk anywhere"
+  },
+  {
+   "id": "asparagus",
+   "band": 2,
+   "desc": "bunch of green asparagus",
+   "names": "asparagus",
+   "note": "Asparagus can grow 25 cm in a day",
+   "bg": "grey"
+  },
+  {
+   "id": "almonds",
+   "band": 2,
+   "desc": "pile of almonds",
+   "names": "almonds, almond",
+   "note": "Almonds are seeds, not nuts"
+  },
+  {
+   "id": "gokart",
+   "band": 2,
+   "desc": "go-kart",
+   "names": "go-kart, go kart, kart",
+   "note": "Go-karts came out in 1956"
+  },
+  {
+   "id": "addingmachine",
+   "band": 3,
+   "desc": "mechanical adding machine with a crank",
+   "names": "adding machine, calculator",
+   "note": "Clerks added with crank machines"
+  },
+  {
+   "id": "stickinsect",
+   "band": 3,
+   "desc": "stick insect on a twig",
+   "names": "stick insect, walking stick, phasmid",
+   "note": "Some stick insects are 60 cm long"
+  },
+  {
+   "id": "goboard",
+   "band": 3,
+   "desc": "Go board with black and white stones",
+   "names": "go, go board, weiqi, baduk",
+   "note": "Go has more positions than atoms in the universe"
+  },
+  {
+   "id": "eggtart",
+   "band": 3,
+   "desc": "Portuguese egg tarts",
+   "names": "egg tart, pastel de nata, custard tart",
+   "note": "Pastel de nata was made by monks in Lisbon"
+  },
+  {
+   "id": "handheldconsole",
+   "band": 3,
+   "desc": "grey handheld game console",
+   "names": "handheld console, game console, gameboy",
+   "note": "Handheld consoles became huge in 1989"
+  },
+  {
+   "id": "kestrel",
+   "band": 3,
+   "desc": "kestrel hovering",
+   "names": "kestrel, falcon",
+   "note": "Kestrels hover to spot mice"
+  },
+  {
+   "id": "couscous",
+   "band": 3,
+   "desc": "bowl of couscous with vegetables",
+   "names": "couscous",
+   "note": "Couscous is tiny semolina grains"
+  },
+  {
+   "id": "oca",
+   "band": 4,
+   "desc": "oca tubers, pink and knobbly",
+   "names": "oca, new zealand yam",
+   "note": "Oca comes from the Andes"
+  },
+  {
+   "id": "pinkingshears",
+   "band": 4,
+   "desc": "pinking shears",
+   "names": "pinking shears, pinking scissors",
+   "note": "They cut zigzags so fabric won't fray"
+  },
+  {
+   "id": "pepinomelon",
+   "band": 4,
+   "desc": "pepino melon with purple stripes",
+   "names": "pepino, pepino melon",
+   "note": "It's related to tomatoes"
+  },
+  {
+   "id": "tinsnips",
+   "band": 4,
+   "desc": "tin snips",
+   "names": "tin snips, snips",
+   "note": "They cut sheet metal"
+  },
+  {
+   "id": "eland",
+   "band": 4,
+   "desc": "common eland, a huge antelope with twisted horns",
+   "names": "eland",
+   "note": "The eland is the largest antelope"
+  },
+  {
+   "id": "macadamia",
+   "band": 4,
+   "desc": "macadamia nuts",
+   "names": "macadamia, macadamia nuts",
+   "note": "They have very hard shells"
+  },
+  {
+   "id": "galangal",
+   "band": 4,
+   "desc": "galangal root",
+   "names": "galangal",
+   "note": "It's like ginger"
+  },
+  {
+   "id": "lammergeier",
+   "band": 5,
+   "desc": "bearded vulture with an orange chest",
+   "names": "bearded vulture, lammergeier",
+   "note": "It eats bones"
+  },
+  {
+   "id": "mellotron",
+   "band": 5,
+   "desc": "mellotron, a keyboard that plays recorded tapes",
+   "names": "mellotron",
+   "note": "The Beatles used one on Strawberry Fields Forever"
+  },
+  {
+   "id": "barrelorgan",
+   "band": 5,
+   "desc": "street barrel organ with a crank",
+   "names": "barrel organ, street organ, hurdy-gurdy",
+   "note": "Organ grinders played them in the street"
+  },
+  {
+   "id": "carnyx",
+   "band": 5,
+   "desc": "carnyx, an ancient Celtic bronze war trumpet shaped like a boar's head",
+   "names": "carnyx",
+   "note": "It was held upright above the warriors"
+  },
+  {
+   "id": "raisinseeder",
+   "band": 6,
+   "desc": "raisin seeder, a clamp-on crank machine",
+   "names": "raisin seeder",
+   "note": "It took seeds out of raisins"
+  }
+ ]
+}

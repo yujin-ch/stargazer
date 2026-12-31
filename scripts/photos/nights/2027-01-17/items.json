@@ -1,0 +1,210 @@
+{
+ "date": "2027-01-17",
+ "items": [
+  {
+   "id": "salad",
+   "band": 1,
+   "desc": "bowl of green salad with tomatoes",
+   "names": "salad",
+   "note": "Salad comes from the Latin for salt"
+  },
+  {
+   "id": "wagon",
+   "band": 1,
+   "desc": "red toy wagon with a long handle",
+   "names": "wagon, red wagon, cart",
+   "note": "Red wagons have been a toy for 100 years"
+  },
+  {
+   "id": "sunglasses",
+   "band": 1,
+   "desc": "pair of black sunglasses",
+   "names": "sunglasses, shades",
+   "note": "Inuit people made snow goggles from bone"
+  },
+  {
+   "id": "longship",
+   "band": 2,
+   "desc": "Viking longship with a dragon head",
+   "names": "longship, viking ship",
+   "note": "Longships could sail up rivers"
+  },
+  {
+   "id": "onionrings",
+   "band": 2,
+   "desc": "pile of onion rings",
+   "names": "onion rings",
+   "note": "Onion rings are battered and deep fried"
+  },
+  {
+   "id": "hawk",
+   "band": 2,
+   "desc": "red-tailed hawk perched",
+   "names": "hawk, red-tailed hawk",
+   "note": "Hawks can see four times sharper than people"
+  },
+  {
+   "id": "bananasplit",
+   "band": 2,
+   "desc": "banana split with three scoops",
+   "names": "banana split, sundae",
+   "note": "The banana split was invented in 1904"
+  },
+  {
+   "id": "lifeboat",
+   "band": 2,
+   "desc": "orange lifeboat",
+   "names": "lifeboat",
+   "note": "Lifeboats rescue people at sea"
+  },
+  {
+   "id": "avocadotoast",
+   "band": 2,
+   "desc": "avocado toast with a poached egg",
+   "names": "avocado toast, toast",
+   "note": "Avocado toast became a café hit in the 2010s"
+  },
+  {
+   "id": "sodacan",
+   "band": 2,
+   "desc": "red soda can",
+   "names": "soda, soda can, can, pop",
+   "note": "Ring-pull cans came in the 1960s"
+  },
+  {
+   "id": "airfryer",
+   "band": 3,
+   "desc": "black air fryer",
+   "names": "air fryer",
+   "note": "Air fryers cook with hot air"
+  },
+  {
+   "id": "sugarglider",
+   "band": 3,
+   "desc": "sugar glider on a branch",
+   "names": "sugar glider",
+   "note": "Sugar gliders love sweet sap"
+  },
+  {
+   "id": "keytar",
+   "band": 3,
+   "desc": "keytar keyboard guitar",
+   "names": "keytar",
+   "note": "A keytar is a keyboard worn like a guitar"
+  },
+  {
+   "id": "bratwurst",
+   "band": 3,
+   "desc": "bratwurst in a bun",
+   "names": "bratwurst, sausage, brat",
+   "note": "Germany has over 1,500 kinds of sausage"
+  },
+  {
+   "id": "trout",
+   "band": 3,
+   "desc": "rainbow trout with a pink stripe",
+   "names": "trout, rainbow trout",
+   "note": "Trout like cold, clean water"
+  },
+  {
+   "id": "cherrypitter",
+   "band": 3,
+   "desc": "cherry pitter",
+   "names": "cherry pitter, cherry stoner",
+   "note": "It pushes the stone out of a cherry"
+  },
+  {
+   "id": "melodica",
+   "band": 3,
+   "desc": "melodica with a mouthpiece",
+   "names": "melodica, blow organ",
+   "note": "You blow while pressing keys"
+  },
+  {
+   "id": "studfinder",
+   "band": 4,
+   "desc": "stud finder",
+   "names": "stud finder",
+   "note": "It finds beams in walls"
+  },
+  {
+   "id": "bluetang",
+   "band": 4,
+   "desc": "blue tang fish",
+   "names": "blue tang, surgeonfish, tang",
+   "note": "It has a scalpel-sharp spine near its tail"
+  },
+  {
+   "id": "seedtray",
+   "band": 4,
+   "desc": "seed tray with seedlings",
+   "names": "seed tray, seedlings",
+   "note": "Seeds sprout in trays",
+   "bg": "grey"
+  },
+  {
+   "id": "hotwaterbottle",
+   "band": 4,
+   "desc": "red hot water bottle",
+   "names": "hot water bottle",
+   "note": "It warms your bed"
+  },
+  {
+   "id": "benchgrinder",
+   "band": 4,
+   "desc": "bench grinder",
+   "names": "bench grinder, grinder",
+   "note": "It sharpens tools"
+  },
+  {
+   "id": "emeraldtreeboa",
+   "band": 4,
+   "desc": "emerald tree boa coiled on a branch",
+   "names": "emerald tree boa, tree boa, boa",
+   "note": "It loops over branches",
+   "bg": "grey"
+  },
+  {
+   "id": "acerola",
+   "band": 4,
+   "desc": "acerola cherries",
+   "names": "acerola, barbados cherry",
+   "note": "It's packed with vitamin C"
+  },
+  {
+   "id": "megalethoscope",
+   "band": 5,
+   "desc": "megalethoscope, a large wooden viewer with a lens for photos",
+   "names": "megalethoscope",
+   "note": "It made photos look lit by day or night"
+  },
+  {
+   "id": "shehnai",
+   "band": 5,
+   "desc": "shehnai, an Indian wooden reed pipe with a flared bell",
+   "names": "shehnai",
+   "note": "It is played at Indian weddings"
+  },
+  {
+   "id": "megamouth",
+   "band": 5,
+   "desc": "megamouth shark with a huge mouth",
+   "names": "megamouth shark, megamouth",
+   "note": "It was discovered in 1976"
+  },
+  {
+   "id": "steamertrunk",
+   "band": 5,
+   "desc": "old steamer trunk with travel stickers",
+   "names": "steamer trunk, trunk",
+   "note": "Steamer trunks were made for ship voyages"
+  },
+  {
+   "id": "triquetrum",
+   "band": 6,
+   "desc": "triquetrum, a wooden astronomical instrument of three hinged rods",
+   "names": "triquetrum, parallactic rule",
+   "note": "Copernicus used one"
+  }
+ ]
+}

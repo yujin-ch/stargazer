@@ -1,0 +1,209 @@
+{
+ "date": "2027-01-08",
+ "items": [
+  {
+   "id": "plunger",
+   "band": 1,
+   "desc": "red rubber plunger with a wooden handle",
+   "names": "plunger",
+   "note": "Plungers work with suction"
+  },
+  {
+   "id": "butter",
+   "band": 1,
+   "desc": "block of butter with a knife",
+   "names": "butter",
+   "note": "Butter is made by churning cream"
+  },
+  {
+   "id": "postcard",
+   "band": 1,
+   "desc": "picture postcard",
+   "names": "postcard",
+   "note": "Postcards were first sold in 1869"
+  },
+  {
+   "id": "icecreamtruck",
+   "band": 2,
+   "desc": "ice cream truck",
+   "names": "ice cream truck, ice cream van",
+   "note": "They play tunes to call customers"
+  },
+  {
+   "id": "gazelle",
+   "band": 2,
+   "desc": "Thomson's gazelle with curved horns",
+   "names": "gazelle",
+   "note": "Gazelles leap high to show predators they're fit"
+  },
+  {
+   "id": "roastchicken",
+   "band": 2,
+   "desc": "whole roast chicken",
+   "names": "roast chicken, chicken",
+   "note": "Roast chicken is a Sunday dinner classic"
+  },
+  {
+   "id": "yogurt",
+   "band": 2,
+   "desc": "cup of yogurt with berries and granola",
+   "names": "yogurt, yoghurt",
+   "note": "Yogurt is made with good bacteria"
+  },
+  {
+   "id": "logcabin",
+   "band": 2,
+   "desc": "log cabin",
+   "names": "log cabin, cabin",
+   "note": "Log cabins are built from logs"
+  },
+  {
+   "id": "panther",
+   "band": 2,
+   "desc": "black panther (black leopard)",
+   "names": "black panther, panther, black leopard",
+   "note": "Black panthers still have spots you can see in sunlight"
+  },
+  {
+   "id": "speaker",
+   "band": 2,
+   "desc": "portable speaker",
+   "names": "speaker, bluetooth speaker",
+   "note": "Speakers turn electricity into sound"
+  },
+  {
+   "id": "sesameballs",
+   "band": 3,
+   "desc": "sesame balls",
+   "names": "sesame balls, jian dui",
+   "note": "They're hollow inside"
+  },
+  {
+   "id": "padthai",
+   "band": 3,
+   "desc": "plate of pad thai noodles with lime",
+   "names": "pad thai",
+   "note": "Pad thai became Thailand's national dish in the 1930s"
+  },
+  {
+   "id": "jackal",
+   "band": 3,
+   "desc": "golden jackal standing",
+   "names": "jackal",
+   "note": "Jackals mate for life"
+  },
+  {
+   "id": "switchboard",
+   "band": 3,
+   "desc": "telephone switchboard with cords",
+   "names": "switchboard, telephone switchboard",
+   "note": "Operators connected calls by hand"
+  },
+  {
+   "id": "muffintin",
+   "band": 3,
+   "desc": "muffin tin with muffins",
+   "names": "muffin tin, muffin pan",
+   "note": "Muffin tins have 12 cups"
+  },
+  {
+   "id": "dorayaki",
+   "band": 3,
+   "desc": "dorayaki pancake sandwich with red bean",
+   "names": "dorayaki",
+   "note": "Doraemon loves dorayaki"
+  },
+  {
+   "id": "barnowl",
+   "band": 3,
+   "desc": "barn owl with a heart-shaped face",
+   "names": "barn owl, owl",
+   "note": "Barn owls hunt by sound alone"
+  },
+  {
+   "id": "crutches",
+   "band": 4,
+   "desc": "pair of crutches",
+   "names": "crutches, crutch",
+   "note": "Crutches are ancient"
+  },
+  {
+   "id": "leatherback",
+   "band": 4,
+   "desc": "leatherback sea turtle",
+   "names": "leatherback, leatherback turtle, sea turtle",
+   "note": "It's the largest turtle"
+  },
+  {
+   "id": "dibber",
+   "band": 4,
+   "desc": "wooden dibber",
+   "names": "dibber, dibble",
+   "note": "It makes holes for seeds"
+  },
+  {
+   "id": "gaur",
+   "band": 4,
+   "desc": "gaur, a huge dark wild ox",
+   "names": "gaur, indian bison",
+   "note": "The gaur is the biggest wild cattle"
+  },
+  {
+   "id": "candlesnuffer",
+   "band": 4,
+   "desc": "candle snuffer",
+   "names": "candle snuffer, snuffer",
+   "note": "It puts out candles without smoke"
+  },
+  {
+   "id": "compostbin",
+   "band": 4,
+   "desc": "compost bin",
+   "names": "compost bin, composter",
+   "note": "Worms help make compost"
+  },
+  {
+   "id": "bandicoot",
+   "band": 4,
+   "desc": "bandicoot with a pointed snout",
+   "names": "bandicoot",
+   "note": "Bandicoots dig for insects"
+  },
+  {
+   "id": "treekangaroo",
+   "band": 5,
+   "desc": "tree kangaroo in a tree",
+   "names": "tree kangaroo",
+   "note": "It lives in trees in New Guinea"
+  },
+  {
+   "id": "cookiecuttershark",
+   "band": 5,
+   "desc": "cookiecutter shark",
+   "names": "cookiecutter shark",
+   "note": "It bites round plugs out of bigger animals"
+  },
+  {
+   "id": "hydrometer",
+   "band": 5,
+   "desc": "glass hydrometer floating in a cylinder",
+   "names": "hydrometer",
+   "note": "It measures how dense a liquid is",
+   "bg": "grey"
+  },
+  {
+   "id": "sifaka",
+   "band": 5,
+   "desc": "sifaka, a white lemur leaping sideways",
+   "names": "sifaka, dancing lemur",
+   "note": "Sifakas dance sideways on the ground"
+  },
+  {
+   "id": "fuddlingcup",
+   "band": 6,
+   "desc": "fuddling cup, three or more joined pottery cups",
+   "names": "fuddling cup",
+   "note": "You had to drink from every cup"
+  }
+ ]
+}
