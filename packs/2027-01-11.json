@@ -1,0 +1,295 @@
+{
+ "date": "2027-01-11",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "icecubes",
+   "img": "06e8d11b31eb1f3d",
+   "band": 1,
+   "names": [
+    "ice",
+    "ice cubes",
+    "ice cube"
+   ],
+   "note": "Ice floats because it is lighter than water"
+  },
+  {
+   "id": "treasuremap",
+   "img": "39e4a4972503845c",
+   "band": 1,
+   "names": [
+    "treasure map",
+    "map"
+   ],
+   "note": "Treasure maps are mostly pirate fiction"
+  },
+  {
+   "id": "beehive",
+   "img": "95ae163c36cc9db6",
+   "band": 1,
+   "names": [
+    "beehive",
+    "hive",
+    "skep"
+   ],
+   "note": "A hive can hold 60,000 bees"
+  },
+  {
+   "id": "eraser",
+   "img": "862d35ac6791891d",
+   "band": 2,
+   "names": [
+    "eraser",
+    "rubber"
+   ],
+   "note": "Before erasers, people used bread"
+  },
+  {
+   "id": "salmon",
+   "img": "7236efbe17b63835",
+   "band": 2,
+   "names": [
+    "salmon"
+   ],
+   "note": "Salmon swim back to the river where they hatched"
+  },
+  {
+   "id": "passport",
+   "img": "75e78b0deb457e15",
+   "band": 2,
+   "names": [
+    "passport"
+   ],
+   "note": "Passports date back to ancient Persia"
+  },
+  {
+   "id": "campervan",
+   "img": "c0db07b6f6639206",
+   "band": 2,
+   "names": [
+    "camper van",
+    "campervan",
+    "camper",
+    "van"
+   ],
+   "note": "Camper vans are homes on wheels"
+  },
+  {
+   "id": "trampoline",
+   "img": "cde8c5e96fd7441e",
+   "band": 2,
+   "names": [
+    "trampoline"
+   ],
+   "note": "Trampolines were invented in 1936"
+  },
+  {
+   "id": "pho",
+   "img": "a8c6069b45b62e6f",
+   "band": 2,
+   "names": [
+    "pho",
+    "noodle soup"
+   ],
+   "note": "Pho is Vietnam's national dish"
+  },
+  {
+   "id": "jeep",
+   "img": "414d13b97f614bd4",
+   "band": 2,
+   "names": [
+    "jeep",
+    "off-road vehicle",
+    "4x4"
+   ],
+   "note": "Jeeps were made for WWII"
+  },
+  {
+   "id": "faxmachine",
+   "img": "f3d4a2a631670e00",
+   "band": 3,
+   "names": [
+    "fax machine",
+    "fax"
+   ],
+   "note": "The fax was invented before the telephone"
+  },
+  {
+   "id": "punchingbag",
+   "img": "a090f5d8d773004e",
+   "band": 3,
+   "names": [
+    "punching bag",
+    "punch bag",
+    "heavy bag"
+   ],
+   "note": "Boxers train on heavy bags"
+  },
+  {
+   "id": "baton",
+   "img": "3bcb5177bdb865f6",
+   "band": 3,
+   "names": [
+    "baton",
+    "conductor's baton"
+   ],
+   "note": "Conductors once banged a staff on the floor"
+  },
+  {
+   "id": "punchcard",
+   "img": "754820994b0a40e5",
+   "band": 3,
+   "names": [
+    "punch card",
+    "punched card"
+   ],
+   "note": "Early computers read programs from punch cards"
+  },
+  {
+   "id": "bluefootedbooby",
+   "img": "2798d40123b0bd93",
+   "band": 3,
+   "names": [
+    "blue-footed booby",
+    "booby"
+   ],
+   "note": "Males show off their blue feet"
+  },
+  {
+   "id": "wetsuit",
+   "img": "e92c26c80f7002bd",
+   "band": 3,
+   "names": [
+    "wetsuit"
+   ],
+   "note": "Wetsuits trap a thin layer of water"
+  },
+  {
+   "id": "strudel",
+   "img": "bc586faa64c52b46",
+   "band": 3,
+   "names": [
+    "strudel",
+    "apple strudel"
+   ],
+   "note": "Strudel dough is stretched paper thin"
+  },
+  {
+   "id": "dentalmirror",
+   "img": "0b60b04e883d1fa2",
+   "band": 4,
+   "names": [
+    "dental mirror",
+    "dentist mirror"
+   ],
+   "note": "Dentists see your teeth with it"
+  },
+  {
+   "id": "separatoryfunnel",
+   "img": "1820304362aa9911",
+   "band": 4,
+   "names": [
+    "separatory funnel",
+    "sep funnel"
+   ],
+   "note": "It separates liquids that don't mix"
+  },
+  {
+   "id": "dipper",
+   "img": "ab8823b1ab933ef8",
+   "band": 4,
+   "names": [
+    "dipper"
+   ],
+   "note": "Dippers walk underwater"
+  },
+  {
+   "id": "duiker",
+   "img": "647a8a3c39e0f5f5",
+   "band": 4,
+   "names": [
+    "duiker"
+   ],
+   "note": "Duiker means diver in Afrikaans"
+  },
+  {
+   "id": "triggerfish",
+   "img": "74e96f710583dd09",
+   "band": 4,
+   "names": [
+    "triggerfish",
+    "picasso triggerfish"
+   ],
+   "note": "Its spine locks it into crevices"
+  },
+  {
+   "id": "knittingneedles",
+   "img": "a76b936c163295f4",
+   "band": 4,
+   "names": [
+    "knitting needles",
+    "knitting"
+   ],
+   "note": "Knitting is at least 1,000 years old"
+  },
+  {
+   "id": "kea",
+   "img": "dce13d7b51ece495",
+   "band": 4,
+   "names": [
+    "kea"
+   ],
+   "note": "Keas are famous for stealing from cars"
+  },
+  {
+   "id": "seaangel",
+   "img": "b967d7d209d33fcd",
+   "band": 5,
+   "names": [
+    "sea angel"
+   ],
+   "note": "It flaps wing-like lobes to swim"
+  },
+  {
+   "id": "hollerith",
+   "img": "ba19a0b7f639e9bd",
+   "band": 5,
+   "names": [
+    "hollerith machine",
+    "tabulator"
+   ],
+   "note": "It counted the 1890 US census"
+  },
+  {
+   "id": "planetable",
+   "img": "bae2c3d04a24c8fc",
+   "band": 5,
+   "names": [
+    "plane table",
+    "alidade"
+   ],
+   "note": "Surveyors drew maps in the field on it"
+  },
+  {
+   "id": "heliochronometer",
+   "img": "a3439b076988227b",
+   "band": 5,
+   "names": [
+    "heliochronometer",
+    "sundial"
+   ],
+   "note": "It was used to set clocks"
+  },
+  {
+   "id": "trombamarina",
+   "img": "dc71614f175a4bdb",
+   "band": 6,
+   "names": [
+    "tromba marina",
+    "nun's fiddle"
+   ],
+   "note": "It sounds like a trumpet"
+  }
+ ]
+}

@@ -1,0 +1,300 @@
+{
+ "date": "2027-01-12",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "swingset",
+   "img": "7fba5b7d9726beac",
+   "band": 1,
+   "names": [
+    "swings",
+    "swing set",
+    "swing"
+   ],
+   "note": "Swings were drawn on ancient Greek vases"
+  },
+  {
+   "id": "bathroomscale",
+   "img": "958c5db8a9254618",
+   "band": 1,
+   "names": [
+    "scale",
+    "bathroom scale",
+    "scales"
+   ],
+   "note": "Your weight changes during the day"
+  },
+  {
+   "id": "ketchup",
+   "img": "958c160e1c57fd3c",
+   "band": 1,
+   "names": [
+    "ketchup",
+    "tomato sauce",
+    "catsup"
+   ],
+   "note": "Ketchup was sold as medicine in the 1830s"
+  },
+  {
+   "id": "coyote",
+   "img": "b1f64669b53b4c1d",
+   "band": 2,
+   "names": [
+    "coyote"
+   ],
+   "note": "Coyotes live even in big cities"
+  },
+  {
+   "id": "glider",
+   "img": "34afeae157ac8279",
+   "band": 2,
+   "names": [
+    "glider",
+    "sailplane"
+   ],
+   "note": "Gliders fly with no engine"
+  },
+  {
+   "id": "corndog",
+   "img": "40ed605bc45f0342",
+   "band": 2,
+   "names": [
+    "corn dog",
+    "corndog"
+   ],
+   "note": "Corn dogs are a fair food favourite"
+  },
+  {
+   "id": "sweetpotato",
+   "img": "e61ad2ef5597fb23",
+   "band": 2,
+   "names": [
+    "sweet potato",
+    "yam"
+   ],
+   "note": "Sweet potatoes are not potatoes"
+  },
+  {
+   "id": "coloredpencils",
+   "img": "6461ec6fdc57b78e",
+   "band": 2,
+   "names": [
+    "colored pencils",
+    "coloured pencils",
+    "pencils"
+   ],
+   "note": "Coloured pencils use wax and pigment"
+  },
+  {
+   "id": "nectarine",
+   "img": "e30670a08c9f94ed",
+   "band": 2,
+   "names": [
+    "nectarine"
+   ],
+   "note": "A nectarine is a peach with smooth skin"
+  },
+  {
+   "id": "ferry",
+   "img": "1479ca6e7799a5cc",
+   "band": 2,
+   "names": [
+    "ferry",
+    "boat"
+   ],
+   "note": "Ferries carry cars across water"
+  },
+  {
+   "id": "saucepan",
+   "img": "d6477aa15b67b4ae",
+   "band": 3,
+   "names": [
+    "saucepan",
+    "pot",
+    "pan"
+   ],
+   "note": "Saucepans have long handles"
+  },
+  {
+   "id": "teacosy",
+   "img": "57510fc7d8d2be8e",
+   "band": 3,
+   "names": [
+    "tea cosy",
+    "tea cozy"
+   ],
+   "note": "It keeps the teapot warm"
+  },
+  {
+   "id": "rowingmachine",
+   "img": "4bd29440ed8f16eb",
+   "band": 3,
+   "names": [
+    "rowing machine",
+    "rower",
+    "erg"
+   ],
+   "note": "Rowing works most muscles"
+  },
+  {
+   "id": "boules",
+   "img": "b3bc67e044072c4e",
+   "band": 3,
+   "names": [
+    "boules",
+    "petanque",
+    "bocce"
+   ],
+   "note": "Players throw balls close to the jack"
+  },
+  {
+   "id": "diabolo",
+   "img": "71df890b7574b261",
+   "band": 3,
+   "names": [
+    "diabolo",
+    "chinese yoyo"
+   ],
+   "note": "It spins on a string"
+  },
+  {
+   "id": "scubatank",
+   "img": "55c486967a777fbf",
+   "band": 3,
+   "names": [
+    "scuba tank",
+    "air tank",
+    "diving tank"
+   ],
+   "note": "Scuba stands for self-contained underwater breathing apparatus"
+  },
+  {
+   "id": "centipede",
+   "img": "2a33bc816d446c10",
+   "band": 3,
+   "names": [
+    "centipede"
+   ],
+   "note": "Centipedes never have exactly 100 legs"
+  },
+  {
+   "id": "cowrie",
+   "img": "784a7d2de11ed0c6",
+   "band": 4,
+   "names": [
+    "cowrie",
+    "cowrie shell",
+    "cowry"
+   ],
+   "note": "Cowrie shells were used as money"
+  },
+  {
+   "id": "dandelion",
+   "img": "ce282d704a92f117",
+   "band": 4,
+   "names": [
+    "dandelion"
+   ],
+   "note": "You can eat dandelion leaves"
+  },
+  {
+   "id": "seabuckthorn",
+   "img": "04b04eca91117915",
+   "band": 4,
+   "names": [
+    "sea buckthorn"
+   ],
+   "note": "They're very sour"
+  },
+  {
+   "id": "goliathbeetle",
+   "img": "9f0f7d7d7060c818",
+   "band": 4,
+   "names": [
+    "goliath beetle",
+    "beetle"
+   ],
+   "note": "It's one of the heaviest insects"
+  },
+  {
+   "id": "muskrat",
+   "img": "89136c8d8ba713aa",
+   "band": 4,
+   "names": [
+    "muskrat"
+   ],
+   "note": "Muskrats build lodges like beavers"
+  },
+  {
+   "id": "coalscuttle",
+   "img": "f15cded4f29951dc",
+   "band": 4,
+   "names": [
+    "coal scuttle",
+    "coal bucket"
+   ],
+   "note": "It carried coal to the fire"
+  },
+  {
+   "id": "centrifuge",
+   "img": "72cca6a8f76fa125",
+   "band": 4,
+   "names": [
+    "centrifuge"
+   ],
+   "note": "It spins samples to separate them"
+  },
+  {
+   "id": "maxwellswheel",
+   "img": "859c871bf677f562",
+   "band": 5,
+   "names": [
+    "maxwell's wheel",
+    "yo-yo"
+   ],
+   "note": "It shows energy changing form"
+  },
+  {
+   "id": "helmetedhornbill",
+   "img": "b1c317d07e7ae0be",
+   "band": 5,
+   "names": [
+    "helmeted hornbill",
+    "hornbill"
+   ],
+   "note": "Its casque is solid like ivory"
+  },
+  {
+   "id": "philippineeagle",
+   "img": "1a4178776d432698",
+   "band": 5,
+   "names": [
+    "philippine eagle",
+    "monkey-eating eagle",
+    "eagle"
+   ],
+   "note": "It is the national bird of the Philippines"
+  },
+  {
+   "id": "copyingpress",
+   "img": "7b01365fe4235547",
+   "band": 5,
+   "names": [
+    "copying press",
+    "letter press"
+   ],
+   "note": "It copied letters onto damp tissue paper"
+  },
+  {
+   "id": "warpingboard",
+   "img": "b1bfaf8a7fbc453c",
+   "band": 6,
+   "names": [
+    "warping board",
+    "warping frame"
+   ],
+   "note": "Weavers measure threads on it"
+  }
+ ]
+}

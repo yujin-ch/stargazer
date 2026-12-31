@@ -1,0 +1,295 @@
+{
+ "date": "2027-01-13",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "bunkbed",
+   "img": "0719ed284c7b8aee",
+   "band": 1,
+   "names": [
+    "bunk bed",
+    "bunk beds",
+    "bunk"
+   ],
+   "note": "Bunk beds save space"
+  },
+  {
+   "id": "bridge",
+   "img": "d7c58c12bd99105e",
+   "band": 1,
+   "names": [
+    "bridge",
+    "arch bridge"
+   ],
+   "note": "Romans built arch bridges still standing today"
+  },
+  {
+   "id": "frenchtoast",
+   "img": "23150f403900355c",
+   "band": 1,
+   "names": [
+    "french toast"
+   ],
+   "note": "French toast was eaten in ancient Rome"
+  },
+  {
+   "id": "mosquito",
+   "img": "03ddb85ba4150d71",
+   "band": 2,
+   "names": [
+    "mosquito"
+   ],
+   "note": "Only female mosquitoes bite"
+  },
+  {
+   "id": "racecar",
+   "img": "fdbaab33eb42b036",
+   "band": 2,
+   "names": [
+    "race car",
+    "racing car",
+    "formula 1",
+    "f1"
+   ],
+   "note": "F1 cars can go 350 km/h"
+  },
+  {
+   "id": "curry",
+   "img": "8b47097dc48b0124",
+   "band": 2,
+   "names": [
+    "curry",
+    "curry and rice"
+   ],
+   "note": "Curry powder was invented by the British"
+  },
+  {
+   "id": "smartphone",
+   "img": "6b6b7c9fa080fbc3",
+   "band": 2,
+   "names": [
+    "smartphone",
+    "phone",
+    "mobile phone",
+    "cell phone"
+   ],
+   "note": "The first smartphone came out in 1994"
+  },
+  {
+   "id": "paintpalette",
+   "img": "c3b29584cbd08634",
+   "band": 2,
+   "names": [
+    "palette",
+    "paint palette"
+   ],
+   "note": "Painters mix colours on a palette"
+  },
+  {
+   "id": "macandcheese",
+   "img": "bab236371bc40e4c",
+   "band": 2,
+   "names": [
+    "macaroni and cheese",
+    "mac and cheese",
+    "macaroni"
+   ],
+   "note": "Thomas Jefferson served macaroni and cheese"
+  },
+  {
+   "id": "blackboard",
+   "img": "ce41fc55c378a91c",
+   "band": 2,
+   "names": [
+    "blackboard",
+    "chalkboard"
+   ],
+   "note": "Blackboards were first used in 1801"
+  },
+  {
+   "id": "foodprocessor",
+   "img": "c629fd7050751c7d",
+   "band": 3,
+   "names": [
+    "food processor",
+    "blender"
+   ],
+   "note": "Food processors chop in seconds"
+  },
+  {
+   "id": "mooncake",
+   "img": "fc71fc25bc985e0e",
+   "band": 3,
+   "names": [
+    "mooncake",
+    "moon cake"
+   ],
+   "note": "Mooncakes are eaten at the Mid-Autumn Festival"
+  },
+  {
+   "id": "lacrossestick",
+   "img": "28a2896e3317ca96",
+   "band": 3,
+   "names": [
+    "lacrosse stick",
+    "lacrosse"
+   ],
+   "note": "Lacrosse comes from a game of Indigenous peoples"
+  },
+  {
+   "id": "quail",
+   "img": "125f0215d7336521",
+   "band": 3,
+   "names": [
+    "quail"
+   ],
+   "note": "Quail eggs are speckled"
+  },
+  {
+   "id": "dosa",
+   "img": "f8c536e779fbf65f",
+   "band": 3,
+   "names": [
+    "dosa"
+   ],
+   "note": "Dosas are made of rice and lentils"
+  },
+  {
+   "id": "gravyboat",
+   "img": "5ec6d9615a9b1ddd",
+   "band": 3,
+   "names": [
+    "gravy boat",
+    "sauce boat"
+   ],
+   "note": "Gravy boats were made of silver"
+  },
+  {
+   "id": "cricketbat",
+   "img": "6d99bc8396b1266d",
+   "band": 3,
+   "names": [
+    "cricket bat",
+    "cricket"
+   ],
+   "note": "Cricket bats are made of willow"
+  },
+  {
+   "id": "flyingfish",
+   "img": "2436c41dc347a1d0",
+   "band": 4,
+   "names": [
+    "flying fish"
+   ],
+   "note": "Flying fish glide up to 200 metres"
+  },
+  {
+   "id": "jewelbeetle",
+   "img": "7161feaf931d142b",
+   "band": 4,
+   "names": [
+    "jewel beetle"
+   ],
+   "note": "Its shell is used in jewellery"
+  },
+  {
+   "id": "wirestripper",
+   "img": "5e182c7623aa089f",
+   "band": 4,
+   "names": [
+    "wire stripper",
+    "wire strippers"
+   ],
+   "note": "They strip insulation"
+  },
+  {
+   "id": "wheelchair",
+   "img": "4e8cfe4356ed9a68",
+   "band": 4,
+   "names": [
+    "wheelchair"
+   ],
+   "note": "Folding wheelchairs came in 1933"
+  },
+  {
+   "id": "katydid",
+   "img": "db279a6ee7f48c31",
+   "band": 4,
+   "names": [
+    "katydid",
+    "bush cricket"
+   ],
+   "note": "Katydids sing katy-did"
+  },
+  {
+   "id": "fingerlime",
+   "img": "88721bd438231217",
+   "band": 4,
+   "names": [
+    "finger lime",
+    "caviar lime"
+   ],
+   "note": "Its pulp looks like caviar"
+  },
+  {
+   "id": "oilbird",
+   "img": "eba3cb357cacd8dc",
+   "band": 4,
+   "names": [
+    "oilbird",
+    "guacharo"
+   ],
+   "note": "It uses echolocation like a bat"
+  },
+  {
+   "id": "sarod",
+   "img": "c83271c83a56b309",
+   "band": 5,
+   "names": [
+    "sarod"
+   ],
+   "note": "It is played with a coconut-shell plectrum"
+  },
+  {
+   "id": "guqin",
+   "img": "ff95c9ea51e222ab",
+   "band": 5,
+   "names": [
+    "guqin",
+    "qin"
+   ],
+   "note": "Confucius is said to have played the guqin"
+  },
+  {
+   "id": "psychrometer",
+   "img": "499d604855be8067",
+   "band": 5,
+   "names": [
+    "psychrometer",
+    "sling psychrometer",
+    "whirling hygrometer"
+   ],
+   "note": "You whirl it to measure humidity"
+  },
+  {
+   "id": "operaglasses",
+   "img": "120bc44aaad98058",
+   "band": 5,
+   "names": [
+    "opera glasses",
+    "binoculars"
+   ],
+   "note": "Theatregoers used them"
+  },
+  {
+   "id": "saccharometer",
+   "img": "aa9fb40e87211d93",
+   "band": 6,
+   "names": [
+    "saccharometer"
+   ],
+   "note": "Brewers measured sugar with it"
+  }
+ ]
+}
