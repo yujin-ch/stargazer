@@ -1,0 +1,286 @@
+{
+ "date": "2027-01-20",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "slide",
+   "img": "4cc407d0128850eb",
+   "band": 1,
+   "names": [
+    "slide",
+    "playground slide"
+   ],
+   "note": "The first playground slide was in 1922"
+  },
+  {
+   "id": "toiletpaper",
+   "img": "737465c44306cd11",
+   "band": 1,
+   "names": [
+    "toilet paper",
+    "toilet roll",
+    "loo roll"
+   ],
+   "note": "Toilet paper was sold in rolls from the 1890s"
+  },
+  {
+   "id": "sundae",
+   "img": "4fa0e2f231a25c38",
+   "band": 1,
+   "names": [
+    "sundae",
+    "ice cream sundae"
+   ],
+   "note": "Sundaes may be named after Sunday"
+  },
+  {
+   "id": "bumpercar",
+   "img": "b73ede2528873c33",
+   "band": 2,
+   "names": [
+    "bumper car",
+    "dodgem",
+    "dodgems"
+   ],
+   "note": "Bumper cars came in the 1920s"
+  },
+  {
+   "id": "birdbath",
+   "img": "172e5333997ba5af",
+   "band": 2,
+   "names": [
+    "birdbath",
+    "bird bath"
+   ],
+   "note": "Birds bathe to keep feathers clean"
+  },
+  {
+   "id": "scrambledeggs",
+   "img": "787b796c700e44ab",
+   "band": 2,
+   "names": [
+    "scrambled eggs",
+    "eggs"
+   ],
+   "note": "Stirring slowly makes eggs creamy"
+  },
+  {
+   "id": "silo",
+   "img": "d6814a5455397589",
+   "band": 2,
+   "names": [
+    "silo"
+   ],
+   "note": "Silos store grain"
+  },
+  {
+   "id": "bookshelf",
+   "img": "d5c4438fb9a670d6",
+   "band": 2,
+   "names": [
+    "bookshelf",
+    "bookcase",
+    "shelf"
+   ],
+   "note": "The oldest library had clay tablets"
+  },
+  {
+   "id": "iguana",
+   "img": "efc048983926155d",
+   "band": 2,
+   "names": [
+    "iguana",
+    "lizard"
+   ],
+   "note": "Iguanas have a third eye on top of the head"
+  },
+  {
+   "id": "chalk",
+   "img": "8d80bd482aae4107",
+   "band": 2,
+   "names": [
+    "chalk"
+   ],
+   "note": "Chalk is made of tiny sea fossils"
+  },
+  {
+   "id": "taiyaki",
+   "img": "7d4284c907bf0760",
+   "band": 3,
+   "names": [
+    "taiyaki"
+   ],
+   "note": "Taiyaki means baked sea bream"
+  },
+  {
+   "id": "kimchi",
+   "img": "38889b25fbc25018",
+   "band": 3,
+   "names": [
+    "kimchi"
+   ],
+   "note": "Koreans eat kimchi with almost every meal"
+  },
+  {
+   "id": "discus",
+   "img": "36b2ef145a04c632",
+   "band": 3,
+   "names": [
+    "discus"
+   ],
+   "note": "Discus throwing was in the ancient Olympics"
+  },
+  {
+   "id": "borscht",
+   "img": "31dd0ca981356a60",
+   "band": 3,
+   "names": [
+    "borscht",
+    "beet soup"
+   ],
+   "note": "Borscht is red from beetroot"
+  },
+  {
+   "id": "pokebowl",
+   "img": "0893caa4f641b72a",
+   "band": 3,
+   "names": [
+    "poke",
+    "poke bowl"
+   ],
+   "note": "Poke means to cut in Hawaiian"
+  },
+  {
+   "id": "checkers",
+   "img": "391cac367b1fc8fd",
+   "band": 3,
+   "names": [
+    "checkers",
+    "draughts"
+   ],
+   "note": "Checkers is 5,000 years old"
+  },
+  {
+   "id": "alfajores",
+   "img": "9fb44ddc2359ae99",
+   "band": 3,
+   "names": [
+    "alfajores",
+    "alfajor"
+   ],
+   "note": "They're filled with dulce de leche"
+  },
+  {
+   "id": "rolodex",
+   "img": "783a3896c63c3975",
+   "band": 4,
+   "names": [
+    "rolodex",
+    "card file"
+   ],
+   "note": "It held phone numbers"
+  },
+  {
+   "id": "paddlefish",
+   "img": "1e60c22c55bb9249",
+   "band": 4,
+   "names": [
+    "paddlefish",
+    "spoonbill"
+   ],
+   "note": "Its snout senses electricity"
+  },
+  {
+   "id": "rowanberries",
+   "img": "075a3bcca0ae8457",
+   "band": 4,
+   "names": [
+    "rowan",
+    "rowan berries",
+    "mountain ash"
+   ],
+   "note": "Birds love rowan berries"
+  },
+  {
+   "id": "lunamoth",
+   "img": "e98155949044694a",
+   "band": 4,
+   "names": [
+    "luna moth",
+    "moth"
+   ],
+   "note": "Luna moths live only a week as adults"
+  },
+  {
+   "id": "sunbird",
+   "img": "c0367022fecc6337",
+   "band": 4,
+   "names": [
+    "sunbird"
+   ],
+   "note": "Sunbirds are like Old World hummingbirds"
+  },
+  {
+   "id": "triplebeambalance",
+   "img": "07e748084d22f0a6",
+   "band": 4,
+   "names": [
+    "triple beam balance",
+    "balance",
+    "scale"
+   ],
+   "note": "It weighs things with sliding weights"
+  },
+  {
+   "id": "khene",
+   "img": "74f67c2334f7c537",
+   "band": 5,
+   "names": [
+    "khene",
+    "khaen"
+   ],
+   "note": "Its sound comes from metal reeds in each pipe"
+  },
+  {
+   "id": "pascaline",
+   "img": "af0551a63c76b911",
+   "band": 5,
+   "names": [
+    "pascaline",
+    "pascal's calculator"
+   ],
+   "note": "Pascal made it at 19"
+  },
+  {
+   "id": "apothecaryscale",
+   "img": "a1ea436b79f81a85",
+   "band": 5,
+   "names": [
+    "apothecary scale",
+    "balance",
+    "scales"
+   ],
+   "note": "Chemists weighed tiny amounts on it"
+  },
+  {
+   "id": "zorilla",
+   "img": "2454aeac7affd2f8",
+   "band": 5,
+   "names": [
+    "zorilla",
+    "striped polecat"
+   ],
+   "note": "Its spray is very smelly"
+  },
+  {
+   "id": "dipleidoscope",
+   "img": "2b8ac404e5d7e019",
+   "band": 6,
+   "names": [
+    "dipleidoscope"
+   ],
+   "note": "It shows two sun images that merge at noon"
+  }
+ ]
+}

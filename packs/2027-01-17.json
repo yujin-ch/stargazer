@@ -1,0 +1,293 @@
+{
+ "date": "2027-01-17",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "salad",
+   "img": "6bb606aa00f8ea88",
+   "band": 1,
+   "names": [
+    "salad"
+   ],
+   "note": "Salad comes from the Latin for salt"
+  },
+  {
+   "id": "wagon",
+   "img": "faa575b70b80184e",
+   "band": 1,
+   "names": [
+    "wagon",
+    "red wagon",
+    "cart"
+   ],
+   "note": "Red wagons have been a toy for 100 years"
+  },
+  {
+   "id": "sunglasses",
+   "img": "8fa1b7c1ab937953",
+   "band": 1,
+   "names": [
+    "sunglasses",
+    "shades"
+   ],
+   "note": "Inuit people made snow goggles from bone"
+  },
+  {
+   "id": "longship",
+   "img": "a01231b7d82095a6",
+   "band": 2,
+   "names": [
+    "longship",
+    "viking ship"
+   ],
+   "note": "Longships could sail up rivers"
+  },
+  {
+   "id": "onionrings",
+   "img": "c6d0be83ff943b42",
+   "band": 2,
+   "names": [
+    "onion rings"
+   ],
+   "note": "Onion rings are battered and deep fried"
+  },
+  {
+   "id": "hawk",
+   "img": "f11ac0ce95c897b1",
+   "band": 2,
+   "names": [
+    "hawk",
+    "red-tailed hawk"
+   ],
+   "note": "Hawks can see four times sharper than people"
+  },
+  {
+   "id": "bananasplit",
+   "img": "5d0ca2583913bcbe",
+   "band": 2,
+   "names": [
+    "banana split",
+    "sundae"
+   ],
+   "note": "The banana split was invented in 1904"
+  },
+  {
+   "id": "lifeboat",
+   "img": "c28753d1dd6b2729",
+   "band": 2,
+   "names": [
+    "lifeboat"
+   ],
+   "note": "Lifeboats rescue people at sea"
+  },
+  {
+   "id": "avocadotoast",
+   "img": "5d79834bb7779929",
+   "band": 2,
+   "names": [
+    "avocado toast",
+    "toast"
+   ],
+   "note": "Avocado toast became a caf\u00e9 hit in the 2010s"
+  },
+  {
+   "id": "sodacan",
+   "img": "9e160b49557e8e80",
+   "band": 2,
+   "names": [
+    "soda",
+    "soda can",
+    "can",
+    "pop"
+   ],
+   "note": "Ring-pull cans came in the 1960s"
+  },
+  {
+   "id": "airfryer",
+   "img": "a5cd6b1359048497",
+   "band": 3,
+   "names": [
+    "air fryer"
+   ],
+   "note": "Air fryers cook with hot air"
+  },
+  {
+   "id": "sugarglider",
+   "img": "4f3523a9523fc8f8",
+   "band": 3,
+   "names": [
+    "sugar glider"
+   ],
+   "note": "Sugar gliders love sweet sap"
+  },
+  {
+   "id": "keytar",
+   "img": "53af08b2b24e3005",
+   "band": 3,
+   "names": [
+    "keytar"
+   ],
+   "note": "A keytar is a keyboard worn like a guitar"
+  },
+  {
+   "id": "bratwurst",
+   "img": "f1be13d368cebef9",
+   "band": 3,
+   "names": [
+    "bratwurst",
+    "sausage",
+    "brat"
+   ],
+   "note": "Germany has over 1,500 kinds of sausage"
+  },
+  {
+   "id": "trout",
+   "img": "2e1fefa678f76f15",
+   "band": 3,
+   "names": [
+    "trout",
+    "rainbow trout"
+   ],
+   "note": "Trout like cold, clean water"
+  },
+  {
+   "id": "cherrypitter",
+   "img": "e77581b279be468a",
+   "band": 3,
+   "names": [
+    "cherry pitter",
+    "cherry stoner"
+   ],
+   "note": "It pushes the stone out of a cherry"
+  },
+  {
+   "id": "melodica",
+   "img": "6f7e804d2804bd69",
+   "band": 3,
+   "names": [
+    "melodica",
+    "blow organ"
+   ],
+   "note": "You blow while pressing keys"
+  },
+  {
+   "id": "studfinder",
+   "img": "77eb1c9edf0cecc3",
+   "band": 4,
+   "names": [
+    "stud finder"
+   ],
+   "note": "It finds beams in walls"
+  },
+  {
+   "id": "bluetang",
+   "img": "b023c87e62eceffa",
+   "band": 4,
+   "names": [
+    "blue tang",
+    "surgeonfish",
+    "tang"
+   ],
+   "note": "It has a scalpel-sharp spine near its tail"
+  },
+  {
+   "id": "seedtray",
+   "img": "93f0f8cb7b2d7e99",
+   "band": 4,
+   "names": [
+    "seed tray",
+    "seedlings"
+   ],
+   "note": "Seeds sprout in trays"
+  },
+  {
+   "id": "hotwaterbottle",
+   "img": "5aa0787be384d0c1",
+   "band": 4,
+   "names": [
+    "hot water bottle"
+   ],
+   "note": "It warms your bed"
+  },
+  {
+   "id": "benchgrinder",
+   "img": "465eca0698e1c3f0",
+   "band": 4,
+   "names": [
+    "bench grinder",
+    "grinder"
+   ],
+   "note": "It sharpens tools"
+  },
+  {
+   "id": "emeraldtreeboa",
+   "img": "9b31c7092a6ec497",
+   "band": 4,
+   "names": [
+    "emerald tree boa",
+    "tree boa",
+    "boa"
+   ],
+   "note": "It loops over branches"
+  },
+  {
+   "id": "acerola",
+   "img": "7cdc83fd965e05c9",
+   "band": 4,
+   "names": [
+    "acerola",
+    "barbados cherry"
+   ],
+   "note": "It's packed with vitamin C"
+  },
+  {
+   "id": "megalethoscope",
+   "img": "9779b81a9a251e20",
+   "band": 5,
+   "names": [
+    "megalethoscope"
+   ],
+   "note": "It made photos look lit by day or night"
+  },
+  {
+   "id": "shehnai",
+   "img": "c26ab704967c03a5",
+   "band": 5,
+   "names": [
+    "shehnai"
+   ],
+   "note": "It is played at Indian weddings"
+  },
+  {
+   "id": "megamouth",
+   "img": "07c7617178389455",
+   "band": 5,
+   "names": [
+    "megamouth shark",
+    "megamouth"
+   ],
+   "note": "It was discovered in 1976"
+  },
+  {
+   "id": "steamertrunk",
+   "img": "aa24553b57f95bd6",
+   "band": 5,
+   "names": [
+    "steamer trunk",
+    "trunk"
+   ],
+   "note": "Steamer trunks were made for ship voyages"
+  },
+  {
+   "id": "triquetrum",
+   "img": "e58b3533d0e848aa",
+   "band": 6,
+   "names": [
+    "triquetrum",
+    "parallactic rule"
+   ],
+   "note": "Copernicus used one"
+  }
+ ]
+}

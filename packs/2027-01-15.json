@@ -1,0 +1,301 @@
+{
+ "date": "2027-01-15",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "clothespin",
+   "img": "8fecf7621c264e7d",
+   "band": 1,
+   "names": [
+    "clothespin",
+    "clothes peg",
+    "peg"
+   ],
+   "note": "The spring clothes peg was invented in 1853"
+  },
+  {
+   "id": "ricebowl",
+   "img": "d65194c1ee89d31a",
+   "band": 1,
+   "names": [
+    "rice",
+    "bowl of rice"
+   ],
+   "note": "Half the world eats rice every day"
+  },
+  {
+   "id": "toilet",
+   "img": "9b572cba112755ca",
+   "band": 1,
+   "names": [
+    "toilet",
+    "loo",
+    "lavatory"
+   ],
+   "note": "Toilets flush with a siphon"
+  },
+  {
+   "id": "computermouse",
+   "img": "cf18359f64d14065",
+   "band": 2,
+   "names": [
+    "mouse",
+    "computer mouse"
+   ],
+   "note": "The first mouse was made of wood"
+  },
+  {
+   "id": "sardines",
+   "img": "8a693e3f252f0af0",
+   "band": 2,
+   "names": [
+    "sardines",
+    "sardine",
+    "tin of sardines"
+   ],
+   "note": "Sardines are named after Sardinia"
+  },
+  {
+   "id": "friedrice",
+   "img": "62f17fad08f82493",
+   "band": 2,
+   "names": [
+    "fried rice",
+    "rice"
+   ],
+   "note": "Fried rice uses up yesterday's rice"
+  },
+  {
+   "id": "mussels",
+   "img": "6701ef3d8cce649d",
+   "band": 2,
+   "names": [
+    "mussels",
+    "mussel"
+   ],
+   "note": "Mussels attach to rocks with threads"
+  },
+  {
+   "id": "porridge",
+   "img": "7bf1a9c53c3919de",
+   "band": 2,
+   "names": [
+    "porridge",
+    "oatmeal",
+    "oats"
+   ],
+   "note": "Goldilocks liked her porridge just right"
+  },
+  {
+   "id": "vrheadset",
+   "img": "632698a15ee80f7c",
+   "band": 2,
+   "names": [
+    "vr headset",
+    "virtual reality headset",
+    "vr"
+   ],
+   "note": "VR headsets show a screen to each eye"
+  },
+  {
+   "id": "jumbojet",
+   "img": "08b1808af1c15d6e",
+   "band": 2,
+   "names": [
+    "jumbo jet",
+    "airliner",
+    "plane",
+    "jet"
+   ],
+   "note": "A jumbo jet can carry 400 people"
+  },
+  {
+   "id": "pizzapeel",
+   "img": "769d52e42eb45499",
+   "band": 3,
+   "names": [
+    "pizza peel",
+    "peel"
+   ],
+   "note": "Peels slide pizzas into hot ovens"
+  },
+  {
+   "id": "stilts",
+   "img": "13568e38be22af0b",
+   "band": 3,
+   "names": [
+    "stilts"
+   ],
+   "note": "Shepherds in France walked on stilts"
+  },
+  {
+   "id": "tandoori",
+   "img": "096c2166408e09a7",
+   "band": 3,
+   "names": [
+    "tandoori chicken",
+    "tandoori"
+   ],
+   "note": "It's cooked in a clay oven"
+  },
+  {
+   "id": "autoharp",
+   "img": "3659bef9e58ec9eb",
+   "band": 3,
+   "names": [
+    "autoharp",
+    "zither"
+   ],
+   "note": "You press bars to play chords"
+  },
+  {
+   "id": "picklejar",
+   "img": "62904c9e3eace69d",
+   "band": 3,
+   "names": [
+    "pickles",
+    "pickle jar",
+    "gherkins"
+   ],
+   "note": "Cleopatra said pickles kept her beautiful"
+  },
+  {
+   "id": "bettafish",
+   "img": "dbfbc16cb2c5c589",
+   "band": 3,
+   "names": [
+    "betta",
+    "betta fish",
+    "siamese fighting fish"
+   ],
+   "note": "Male bettas build bubble nests"
+  },
+  {
+   "id": "cockatiel",
+   "img": "6626415f5e7491f9",
+   "band": 3,
+   "names": [
+    "cockatiel"
+   ],
+   "note": "Cockatiels whistle tunes"
+  },
+  {
+   "id": "tui",
+   "img": "f6bd1338515a93ce",
+   "band": 4,
+   "names": [
+    "tui"
+   ],
+   "note": "Tuis can sing two notes at once"
+  },
+  {
+   "id": "firstaidkit",
+   "img": "580f42bb014472d9",
+   "band": 4,
+   "names": [
+    "first aid kit",
+    "medical kit"
+   ],
+   "note": "It holds bandages and plasters"
+  },
+  {
+   "id": "puffball",
+   "img": "d1da1b493cd6b9e8",
+   "band": 4,
+   "names": [
+    "puffball",
+    "puffball mushroom"
+   ],
+   "note": "It can be as big as a football"
+  },
+  {
+   "id": "citron",
+   "img": "0cfb942bdbf57ef1",
+   "band": 4,
+   "names": [
+    "citron",
+    "etrog"
+   ],
+   "note": "It's one of the original citrus"
+  },
+  {
+   "id": "calamansi",
+   "img": "bb41a19281456145",
+   "band": 4,
+   "names": [
+    "calamansi",
+    "calamondin"
+   ],
+   "note": "It's a Filipino lime"
+  },
+  {
+   "id": "nori",
+   "img": "f57e8735004a24f3",
+   "band": 4,
+   "names": [
+    "nori",
+    "seaweed"
+   ],
+   "note": "Nori wraps sushi"
+  },
+  {
+   "id": "calibrationweights",
+   "img": "08af2ea403f0b866",
+   "band": 4,
+   "names": [
+    "weights",
+    "calibration weights",
+    "brass weights"
+   ],
+   "note": "They check scales are accurate"
+  },
+  {
+   "id": "tucotuco",
+   "img": "dcbc0a05729a564b",
+   "band": 5,
+   "names": [
+    "tuco-tuco"
+   ],
+   "note": "It is named for its tuc-tuc call"
+  },
+  {
+   "id": "bandura",
+   "img": "49a7da53cd833136",
+   "band": 5,
+   "names": [
+    "bandura"
+   ],
+   "note": "It can have over 60 strings"
+  },
+  {
+   "id": "ngoni",
+   "img": "0c544f5a1ac7c7b6",
+   "band": 5,
+   "names": [
+    "ngoni"
+   ],
+   "note": "The ngoni may be an ancestor of the banjo"
+  },
+  {
+   "id": "jacobsladder",
+   "img": "25b937ecabe20e36",
+   "band": 5,
+   "names": [
+    "jacob's ladder",
+    "spark gap"
+   ],
+   "note": "Sparks climb up the wires"
+  },
+  {
+   "id": "steppedreckoner",
+   "img": "1944244e9a4bfdc2",
+   "band": 6,
+   "names": [
+    "stepped reckoner",
+    "leibniz calculator"
+   ],
+   "note": "Leibniz designed it in 1673"
+  }
+ ]
+}

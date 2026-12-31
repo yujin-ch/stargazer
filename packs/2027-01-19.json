@@ -1,0 +1,297 @@
+{
+ "date": "2027-01-19",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "pacifier",
+   "img": "458faf612520c78d",
+   "band": 1,
+   "names": [
+    "pacifier",
+    "dummy",
+    "binky",
+    "soother"
+   ],
+   "note": "Pacifiers calm babies"
+  },
+  {
+   "id": "flipflops",
+   "img": "9fd9e87fb8c0cdd8",
+   "band": 1,
+   "names": [
+    "flip flops",
+    "flip-flops",
+    "thongs",
+    "sandals"
+   ],
+   "note": "Ancient Egyptians wore flip-flops of papyrus"
+  },
+  {
+   "id": "hoodie",
+   "img": "a3f8b165bd01ed59",
+   "band": 1,
+   "names": [
+    "hoodie",
+    "hooded sweatshirt",
+    "sweatshirt"
+   ],
+   "note": "Hoodies were made for cold warehouse workers in the 1930s"
+  },
+  {
+   "id": "watertower",
+   "img": "a9c02f36f43cf16b",
+   "band": 2,
+   "names": [
+    "water tower"
+   ],
+   "note": "Water towers use gravity to push water"
+  },
+  {
+   "id": "smartwatch",
+   "img": "603137c470749841",
+   "band": 2,
+   "names": [
+    "smartwatch",
+    "watch"
+   ],
+   "note": "Smartwatches count your steps"
+  },
+  {
+   "id": "monstertruck",
+   "img": "0b30168218d74c7a",
+   "band": 2,
+   "names": [
+    "monster truck",
+    "truck"
+   ],
+   "note": "Monster trucks can jump 70 m"
+  },
+  {
+   "id": "guacamole",
+   "img": "fa06467a3d4e63e2",
+   "band": 2,
+   "names": [
+    "guacamole",
+    "guac"
+   ],
+   "note": "The Aztecs made guacamole"
+  },
+  {
+   "id": "gardengnome",
+   "img": "623b156e4608c3e1",
+   "band": 2,
+   "names": [
+    "garden gnome",
+    "gnome"
+   ],
+   "note": "Garden gnomes came from Germany"
+  },
+  {
+   "id": "tempura",
+   "img": "7684ecb3c9c9888f",
+   "band": 2,
+   "names": [
+    "tempura"
+   ],
+   "note": "Portuguese missionaries brought frying to Japan"
+  },
+  {
+   "id": "chocolatefountain",
+   "img": "f4e1290f9cc555ef",
+   "band": 2,
+   "names": [
+    "chocolate fountain",
+    "fountain"
+   ],
+   "note": "Chocolate fountains are a party hit"
+  },
+  {
+   "id": "hornet",
+   "img": "7740c3541e011dd2",
+   "band": 3,
+   "names": [
+    "hornet",
+    "wasp"
+   ],
+   "note": "Hornets are the biggest wasps"
+  },
+  {
+   "id": "firefly",
+   "img": "640565ea27bc9c05",
+   "band": 3,
+   "names": [
+    "firefly",
+    "lightning bug"
+   ],
+   "note": "Fireflies flash to find mates"
+  },
+  {
+   "id": "electriceel",
+   "img": "1487af6b3ef2c5b3",
+   "band": 3,
+   "names": [
+    "electric eel",
+    "eel"
+   ],
+   "note": "It can make a 600-volt shock"
+  },
+  {
+   "id": "caiman",
+   "img": "c76de2fd8a1ef0c9",
+   "band": 3,
+   "names": [
+    "caiman",
+    "crocodile",
+    "alligator"
+   ],
+   "note": "Caimans are related to alligators"
+  },
+  {
+   "id": "wren",
+   "img": "a37b5fbb661e9d50",
+   "band": 3,
+   "names": [
+    "wren"
+   ],
+   "note": "Wrens sing very loudly for their size"
+  },
+  {
+   "id": "barbell",
+   "img": "703a5f4f1c3dc4f6",
+   "band": 3,
+   "names": [
+    "barbell",
+    "weights"
+   ],
+   "note": "Olympic barbells weigh 20 kg"
+  },
+  {
+   "id": "stoat",
+   "img": "d267c6133c506ae1",
+   "band": 3,
+   "names": [
+    "stoat",
+    "ermine",
+    "weasel"
+   ],
+   "note": "Kings wore ermine fur on robes"
+  },
+  {
+   "id": "billhook",
+   "img": "2633d7139b1b5113",
+   "band": 4,
+   "names": [
+    "billhook"
+   ],
+   "note": "It's used for hedge laying"
+  },
+  {
+   "id": "chalkline",
+   "img": "1adb68f16541f7f9",
+   "band": 4,
+   "names": [
+    "chalk line"
+   ],
+   "note": "It snaps a straight line"
+  },
+  {
+   "id": "seakrait",
+   "img": "da41d6129bc2a763",
+   "band": 4,
+   "names": [
+    "sea krait",
+    "sea snake"
+   ],
+   "note": "It hunts in coral reefs"
+  },
+  {
+   "id": "pincushion",
+   "img": "37c807e6769bd898",
+   "band": 4,
+   "names": [
+    "pincushion",
+    "pin cushion"
+   ],
+   "note": "The tomato shape is a tradition"
+  },
+  {
+   "id": "fishingcat",
+   "img": "d66a7523d1395238",
+   "band": 4,
+   "names": [
+    "fishing cat"
+   ],
+   "note": "It dives for fish"
+  },
+  {
+   "id": "clotheshorse",
+   "img": "28393a970b77c1de",
+   "band": 4,
+   "names": [
+    "clothes horse",
+    "drying rack",
+    "airer"
+   ],
+   "note": "It dries clothes indoors"
+  },
+  {
+   "id": "leafyseadragon",
+   "img": "1d73fb9ba79692d5",
+   "band": 4,
+   "names": [
+    "leafy seadragon",
+    "sea dragon",
+    "seadragon"
+   ],
+   "note": "Males carry the eggs"
+  },
+  {
+   "id": "sewingbird",
+   "img": "d1ca1763edd65e9b",
+   "band": 5,
+   "names": [
+    "sewing bird"
+   ],
+   "note": "It held fabric like a third hand"
+  },
+  {
+   "id": "saz",
+   "img": "15af5e5f26c10145",
+   "band": 5,
+   "names": [
+    "saz",
+    "baglama"
+   ],
+   "note": "It has movable frets"
+  },
+  {
+   "id": "douc",
+   "img": "90b92b97bc98be38",
+   "band": 5,
+   "names": [
+    "douc",
+    "douc langur"
+   ],
+   "note": "It is called the costumed ape"
+  },
+  {
+   "id": "serow",
+   "img": "c57a276ba819f47e",
+   "band": 5,
+   "names": [
+    "serow"
+   ],
+   "note": "It lives on steep forest slopes"
+  },
+  {
+   "id": "octobass",
+   "img": "6aa3ec298dc9fc89",
+   "band": 6,
+   "names": [
+    "octobass"
+   ],
+   "note": "It's so tall you play it on a stand"
+  }
+ ]
+}

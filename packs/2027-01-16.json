@@ -1,0 +1,301 @@
+{
+ "date": "2027-01-16",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "fence",
+   "img": "621e564f3442f826",
+   "band": 1,
+   "names": [
+    "fence",
+    "picket fence"
+   ],
+   "note": "Picket fences come from early American homes"
+  },
+  {
+   "id": "wallet",
+   "img": "fdfa444a15403af1",
+   "band": 1,
+   "names": [
+    "wallet"
+   ],
+   "note": "Wallet once meant a bag for food"
+  },
+  {
+   "id": "towel",
+   "img": "7d8ae74ed209f625",
+   "band": 1,
+   "names": [
+    "towel"
+   ],
+   "note": "Towel Day is on May 25"
+  },
+  {
+   "id": "windturbine",
+   "img": "3b1f3f21b8281fca",
+   "band": 2,
+   "names": [
+    "wind turbine",
+    "windmill"
+   ],
+   "note": "A turbine blade can be 100 m long"
+  },
+  {
+   "id": "brusselssprouts",
+   "img": "825b9836fa8e83b3",
+   "band": 2,
+   "names": [
+    "brussels sprouts",
+    "sprouts"
+   ],
+   "note": "They grow on a tall stalk"
+  },
+  {
+   "id": "jellybeans",
+   "img": "3cbf3328313d89d6",
+   "band": 2,
+   "names": [
+    "jelly beans",
+    "jellybeans"
+   ],
+   "note": "Easter jelly beans began in the 1930s"
+  },
+  {
+   "id": "rollercoaster",
+   "img": "f279fe48798c15e0",
+   "band": 2,
+   "names": [
+    "roller coaster",
+    "rollercoaster",
+    "coaster"
+   ],
+   "note": "The first loop coaster was in 1846"
+  },
+  {
+   "id": "dumptruck",
+   "img": "7e886bd51b3e5f31",
+   "band": 2,
+   "names": [
+    "dump truck",
+    "tipper truck",
+    "truck"
+   ],
+   "note": "Dump trucks tip their loads"
+  },
+  {
+   "id": "seesaw",
+   "img": "9a050da6e03a5f78",
+   "band": 2,
+   "names": [
+    "seesaw",
+    "teeter-totter"
+   ],
+   "note": "A seesaw is a lever"
+  },
+  {
+   "id": "marker",
+   "img": "29fbacf9659307fc",
+   "band": 2,
+   "names": [
+    "markers",
+    "marker",
+    "felt tip pens"
+   ],
+   "note": "Felt-tip pens came in the 1960s"
+  },
+  {
+   "id": "halva",
+   "img": "55d055545b1a6bf9",
+   "band": 3,
+   "names": [
+    "halva",
+    "halwa"
+   ],
+   "note": "Halva is made from sesame"
+  },
+  {
+   "id": "stockpot",
+   "img": "a44b9a1e369e2755",
+   "band": 3,
+   "names": [
+    "stockpot",
+    "pot"
+   ],
+   "note": "Stockpots make soup for crowds"
+  },
+  {
+   "id": "fencing",
+   "img": "7eccf6e4b6e65072",
+   "band": 3,
+   "names": [
+    "fencing",
+    "foil",
+    "fencing mask",
+    "sword"
+   ],
+   "note": "Fencing has been in every modern Olympics"
+  },
+  {
+   "id": "backgammon",
+   "img": "59ab6c189a238ac4",
+   "band": 3,
+   "names": [
+    "backgammon"
+   ],
+   "note": "Backgammon is one of the oldest board games"
+  },
+  {
+   "id": "yogamat",
+   "img": "8443846d9f59961c",
+   "band": 3,
+   "names": [
+    "yoga mat",
+    "mat"
+   ],
+   "note": "Yoga is about 5,000 years old"
+  },
+  {
+   "id": "bowlingball",
+   "img": "92dcef22a3d04105",
+   "band": 3,
+   "names": [
+    "bowling ball",
+    "bowling"
+   ],
+   "note": "Bowling balls have three holes"
+  },
+  {
+   "id": "kitchentimer",
+   "img": "5e12fc957c8b332d",
+   "band": 3,
+   "names": [
+    "kitchen timer",
+    "timer",
+    "egg timer"
+   ],
+   "note": "The Pomodoro method is named after a tomato timer"
+  },
+  {
+   "id": "letteropener",
+   "img": "e0ca17a0bd4b1371",
+   "band": 4,
+   "names": [
+    "letter opener",
+    "paper knife"
+   ],
+   "note": "It slits envelopes"
+  },
+  {
+   "id": "peccary",
+   "img": "75726853684b586e",
+   "band": 4,
+   "names": [
+    "peccary",
+    "javelina"
+   ],
+   "note": "Peccaries live in herds"
+  },
+  {
+   "id": "seamripper",
+   "img": "7085160d69fa7b1b",
+   "band": 4,
+   "names": [
+    "seam ripper",
+    "stitch ripper"
+   ],
+   "note": "It unpicks stitches"
+  },
+  {
+   "id": "boltcutters",
+   "img": "27adf07e1503a665",
+   "band": 4,
+   "names": [
+    "bolt cutters"
+   ],
+   "note": "They cut chains and locks"
+  },
+  {
+   "id": "redriverhog",
+   "img": "5f33a6d4935b1492",
+   "band": 4,
+   "names": [
+    "red river hog",
+    "bush pig"
+   ],
+   "note": "It's the most colourful pig"
+  },
+  {
+   "id": "yardlongbean",
+   "img": "0e1b26896150edd7",
+   "band": 4,
+   "names": [
+    "yardlong bean",
+    "snake bean",
+    "long bean"
+   ],
+   "note": "They can grow very long"
+  },
+  {
+   "id": "guava",
+   "img": "0ad9f5e6128f7183",
+   "band": 4,
+   "names": [
+    "guava"
+   ],
+   "note": "Guavas have lots of vitamin C"
+  },
+  {
+   "id": "cylinderphonograph",
+   "img": "1ec5dcec47154dc4",
+   "band": 5,
+   "names": [
+    "phonograph",
+    "cylinder phonograph",
+    "edison phonograph"
+   ],
+   "note": "Edison first recorded Mary Had a Little Lamb"
+  },
+  {
+   "id": "gelada",
+   "img": "46c3fe9b4543ae14",
+   "band": 5,
+   "names": [
+    "gelada",
+    "gelada baboon"
+   ],
+   "note": "It mostly eats grass"
+  },
+  {
+   "id": "curta",
+   "img": "4b542dee8aba7162",
+   "band": 5,
+   "names": [
+    "curta",
+    "curta calculator"
+   ],
+   "note": "Rally drivers used them"
+  },
+  {
+   "id": "typecase",
+   "img": "49f562dddadbaee7",
+   "band": 5,
+   "names": [
+    "type case",
+    "job case",
+    "typecase"
+   ],
+   "note": "Upper and lower case come from these drawers"
+  },
+  {
+   "id": "rattleback",
+   "img": "614e6fcd20a0bce4",
+   "band": 6,
+   "names": [
+    "rattleback",
+    "celt"
+   ],
+   "note": "It spins one way and reverses"
+  }
+ ]
+}

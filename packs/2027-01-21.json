@@ -1,0 +1,300 @@
+{
+ "date": "2027-01-21",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "necklace",
+   "img": "fa9b6b4b1d861e75",
+   "band": 1,
+   "names": [
+    "necklace",
+    "pearl necklace",
+    "pearls"
+   ],
+   "note": "Pearls are the only gems made by animals"
+  },
+  {
+   "id": "dustpan",
+   "img": "6df5303958f9b30b",
+   "band": 1,
+   "names": [
+    "dustpan",
+    "dustpan and brush"
+   ],
+   "note": "A dustpan scoops up dust"
+  },
+  {
+   "id": "bathrobe",
+   "img": "3c78b29cda80dc1c",
+   "band": 1,
+   "names": [
+    "bathrobe",
+    "robe",
+    "dressing gown"
+   ],
+   "note": "Fancy hotels made bathrobes famous"
+  },
+  {
+   "id": "cappuccino",
+   "img": "2c32a45203a21e9f",
+   "band": 2,
+   "names": [
+    "cappuccino",
+    "coffee",
+    "latte"
+   ],
+   "note": "Cappuccino is named after Capuchin monks"
+  },
+  {
+   "id": "deckchair",
+   "img": "beb9ab067971c17a",
+   "band": 2,
+   "names": [
+    "deck chair",
+    "deckchair",
+    "beach chair"
+   ],
+   "note": "Deck chairs were used on ships"
+  },
+  {
+   "id": "clawmachine",
+   "img": "158c3a06032598b4",
+   "band": 2,
+   "names": [
+    "claw machine",
+    "claw game",
+    "crane game"
+   ],
+   "note": "Claw machines are hard to win"
+  },
+  {
+   "id": "cricket",
+   "img": "165cb87c552654c5",
+   "band": 2,
+   "names": [
+    "cricket"
+   ],
+   "note": "Crickets chirp faster when it's warmer"
+  },
+  {
+   "id": "dates",
+   "img": "88d4a30a7c6fe978",
+   "band": 2,
+   "names": [
+    "dates",
+    "date"
+   ],
+   "note": "Date palms can live 100 years"
+  },
+  {
+   "id": "dirtbike",
+   "img": "ede2e11c2664e41e",
+   "band": 2,
+   "names": [
+    "dirt bike",
+    "motocross bike",
+    "motorbike"
+   ],
+   "note": "Dirt bikes are built for rough tracks"
+  },
+  {
+   "id": "watercolors",
+   "img": "0651fdbe7dc0a5d5",
+   "band": 2,
+   "names": [
+    "watercolors",
+    "watercolours",
+    "paints"
+   ],
+   "note": "Watercolours are mixed with water"
+  },
+  {
+   "id": "slug",
+   "img": "61b86662773bc8c8",
+   "band": 3,
+   "names": [
+    "slug"
+   ],
+   "note": "Slugs have four noses"
+  },
+  {
+   "id": "gilamonster",
+   "img": "e2737c35f0a4ac64",
+   "band": 3,
+   "names": [
+    "gila monster",
+    "lizard"
+   ],
+   "note": "It's one of few venomous lizards"
+  },
+  {
+   "id": "goulash",
+   "img": "73054f450a23c0d7",
+   "band": 3,
+   "names": [
+    "goulash",
+    "stew"
+   ],
+   "note": "Goulash is Hungary's national dish"
+  },
+  {
+   "id": "sheetmusic",
+   "img": "ca474cfbf1269f50",
+   "band": 3,
+   "names": [
+    "sheet music",
+    "music score"
+   ],
+   "note": "Music notes sit on five lines"
+  },
+  {
+   "id": "dingo",
+   "img": "8e353dbc43a9a7b8",
+   "band": 3,
+   "names": [
+    "dingo",
+    "wild dog"
+   ],
+   "note": "Dingoes are Australia's wild dogs"
+  },
+  {
+   "id": "toboggan",
+   "img": "8e372f273f0bb315",
+   "band": 3,
+   "names": [
+    "toboggan",
+    "sled",
+    "sledge"
+   ],
+   "note": "Toboggan is a Mi'kmaq word"
+  },
+  {
+   "id": "starling",
+   "img": "6f51c284cdf82cab",
+   "band": 3,
+   "names": [
+    "starling"
+   ],
+   "note": "Starlings fly in huge swirling flocks"
+  },
+  {
+   "id": "lungfish",
+   "img": "5c8d5e701f82b657",
+   "band": 4,
+   "names": [
+    "lungfish"
+   ],
+   "note": "Lungfish can breathe air and survive dry mud"
+  },
+  {
+   "id": "arowana",
+   "img": "33b9625449bcf11a",
+   "band": 4,
+   "names": [
+    "arowana",
+    "dragon fish"
+   ],
+   "note": "Arowanas leap out of water to catch insects"
+  },
+  {
+   "id": "glassfrog",
+   "img": "92436c299c7620b5",
+   "band": 4,
+   "names": [
+    "glass frog"
+   ],
+   "note": "You can see its heart beat"
+  },
+  {
+   "id": "hearingaid",
+   "img": "529d4029074fc581",
+   "band": 4,
+   "names": [
+    "hearing aid"
+   ],
+   "note": "Modern ones are tiny"
+  },
+  {
+   "id": "sloes",
+   "img": "51ee76d47daf20c4",
+   "band": 4,
+   "names": [
+    "sloes",
+    "sloe",
+    "blackthorn"
+   ],
+   "note": "Sloe gin is made from them"
+  },
+  {
+   "id": "blackgarlic",
+   "img": "b162b47902e9faaa",
+   "band": 4,
+   "names": [
+    "black garlic"
+   ],
+   "note": "It's aged until sweet"
+  },
+  {
+   "id": "pumpsprayer",
+   "img": "cd10c80df6b98ac0",
+   "band": 4,
+   "names": [
+    "sprayer",
+    "pump sprayer",
+    "garden sprayer"
+   ],
+   "note": "You pump it to build pressure"
+  },
+  {
+   "id": "toysteamengine",
+   "img": "86368ddffcb12e1b",
+   "band": 5,
+   "names": [
+    "steam engine",
+    "toy steam engine"
+   ],
+   "note": "Toy steam engines really run on steam"
+  },
+  {
+   "id": "hirola",
+   "img": "aad4bc6e780c39f1",
+   "band": 5,
+   "names": [
+    "hirola",
+    "hunter's hartebeest"
+   ],
+   "note": "It is one of the rarest antelopes"
+  },
+  {
+   "id": "ringdial",
+   "img": "e2a372d17db32db7",
+   "band": 5,
+   "names": [
+    "ring dial",
+    "sundial"
+   ],
+   "note": "A sunbeam through a hole tells the time"
+  },
+  {
+   "id": "biwa",
+   "img": "80673a99e4a426a8",
+   "band": 5,
+   "names": [
+    "biwa",
+    "japanese lute"
+   ],
+   "note": "Storytellers sang tales to the biwa"
+  },
+  {
+   "id": "salamandertool",
+   "img": "0038be2468563989",
+   "band": 6,
+   "names": [
+    "salamander",
+    "kitchen salamander"
+   ],
+   "note": "Heated red hot, it browned food"
+  }
+ ]
+}
