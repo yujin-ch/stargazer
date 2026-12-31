@@ -1,0 +1,279 @@
+{
+ "date": "2027-01-01",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "jeans",
+   "img": "90070d4f54d3b470",
+   "band": 1,
+   "names": [
+    "jeans",
+    "denim",
+    "trousers",
+    "pants"
+   ],
+   "note": "Levi Strauss and Jacob Davis patented riveted jeans in 1873"
+  },
+  {
+   "id": "picnicbasket",
+   "img": "6523a43e86d076b1",
+   "band": 1,
+   "names": [
+    "picnic basket",
+    "basket",
+    "hamper"
+   ],
+   "note": "Picnic comes from the French pique-nique"
+  },
+  {
+   "id": "surfboard",
+   "img": "b680357227044d04",
+   "band": 2,
+   "names": [
+    "surfboard",
+    "surf board"
+   ],
+   "note": "Surfing comes from ancient Hawaii"
+  },
+  {
+   "id": "ovenmitt",
+   "img": "63a98fbd4aa6ab5f",
+   "band": 2,
+   "names": [
+    "oven mitt",
+    "oven glove",
+    "mitt"
+   ],
+   "note": "Oven mitts protect your hands from hot pans"
+  },
+  {
+   "id": "notebook",
+   "img": "248a1f94460823d5",
+   "band": 2,
+   "names": [
+    "notebook",
+    "spiral notebook",
+    "notepad"
+   ],
+   "note": "Spiral binding was invented in the 1920s"
+  },
+  {
+   "id": "castle",
+   "img": "ef399d0ace1965c9",
+   "band": 2,
+   "names": [
+    "castle"
+   ],
+   "note": "Some castles had walls 6 metres thick"
+  },
+  {
+   "id": "wishingwell",
+   "img": "744835d326f41ab6",
+   "band": 2,
+   "names": [
+    "wishing well",
+    "well"
+   ],
+   "note": "People toss coins in wells for luck"
+  },
+  {
+   "id": "toad",
+   "img": "21c88d1fd9c4cd0e",
+   "band": 2,
+   "names": [
+    "toad"
+   ],
+   "note": "Touching a toad does not give you warts"
+  },
+  {
+   "id": "goldfinch",
+   "img": "7cdee2d5b743dc7c",
+   "band": 3,
+   "names": [
+    "goldfinch"
+   ],
+   "note": "Goldfinches eat mostly seeds"
+  },
+  {
+   "id": "piranha",
+   "img": "9eec352716975636",
+   "band": 3,
+   "names": [
+    "piranha"
+   ],
+   "note": "Piranhas are mostly scavengers"
+  },
+  {
+   "id": "opossum",
+   "img": "10ba5bb7f8e2eefe",
+   "band": 3,
+   "names": [
+    "opossum",
+    "possum"
+   ],
+   "note": "Opossums play dead when threatened"
+  },
+  {
+   "id": "angelfish",
+   "img": "4630704f708dbe99",
+   "band": 3,
+   "names": [
+    "angelfish",
+    "angel fish"
+   ],
+   "note": "Angelfish come from the Amazon"
+  },
+  {
+   "id": "snowyowl",
+   "img": "2f3aeeed87a00ccd",
+   "band": 3,
+   "names": [
+    "snowy owl",
+    "owl"
+   ],
+   "note": "Snowy owls hunt in daylight"
+  },
+  {
+   "id": "eggslicer",
+   "img": "d89addf43ae9227a",
+   "band": 3,
+   "names": [
+    "egg slicer"
+   ],
+   "note": "It cuts a boiled egg into neat slices"
+  },
+  {
+   "id": "mountaingoat",
+   "img": "7251350c375e5518",
+   "band": 3,
+   "names": [
+    "mountain goat",
+    "goat"
+   ],
+   "note": "Mountain goats climb almost vertical cliffs"
+  },
+  {
+   "id": "pygmyhippo",
+   "img": "2ca1fdecf953f209",
+   "band": 4,
+   "names": [
+    "pygmy hippo",
+    "pygmy hippopotamus",
+    "?hippo"
+   ],
+   "note": "Pygmy hippos live in West African forests"
+  },
+  {
+   "id": "muntjac",
+   "img": "591e5cc09c7eb11d",
+   "band": 4,
+   "names": [
+    "muntjac",
+    "barking deer"
+   ],
+   "note": "Muntjacs bark like dogs"
+  },
+  {
+   "id": "tanuki",
+   "img": "26a792d9bfd70d1f",
+   "band": 4,
+   "names": [
+    "tanuki",
+    "raccoon dog"
+   ],
+   "note": "It's a dog that looks like a raccoon"
+  },
+  {
+   "id": "batearedfox",
+   "img": "c44a529bd00a16fb",
+   "band": 4,
+   "names": [
+    "bat-eared fox"
+   ],
+   "note": "It uses its huge ears to hear insects underground"
+  },
+  {
+   "id": "peppercorns",
+   "img": "18a5b3f10ebd09b5",
+   "band": 4,
+   "names": [
+    "peppercorns",
+    "black pepper",
+    "pepper"
+   ],
+   "note": "Pepper was once called black gold"
+  },
+  {
+   "id": "lionsmane",
+   "img": "99dfeab19edd8a3f",
+   "band": 4,
+   "names": [
+    "lion's mane",
+    "lions mane mushroom",
+    "pom pom mushroom"
+   ],
+   "note": "It looks like a white pom pom"
+  },
+  {
+   "id": "waterchestnut",
+   "img": "67524f6dfc0f785c",
+   "band": 4,
+   "names": [
+    "water chestnut",
+    "water chestnuts"
+   ],
+   "note": "Water chestnuts grow in marshes"
+  },
+  {
+   "id": "christmastreeworm",
+   "img": "736925f508d5ab50",
+   "band": 5,
+   "names": [
+    "christmas tree worm",
+    "tree worm"
+   ],
+   "note": "They pull in their plumes when scared"
+  },
+  {
+   "id": "saola",
+   "img": "e0fba5ff4a17197b",
+   "band": 5,
+   "names": [
+    "saola",
+    "asian unicorn"
+   ],
+   "note": "Saola were only discovered in 1992"
+  },
+  {
+   "id": "rulingpen",
+   "img": "a23e18491a5f2976",
+   "band": 5,
+   "names": [
+    "ruling pen"
+   ],
+   "note": "Draftsmen drew ink lines with it"
+  },
+  {
+   "id": "backstaff",
+   "img": "2c307c8489de6604",
+   "band": 5,
+   "names": [
+    "backstaff",
+    "davis quadrant"
+   ],
+   "note": "Sailors used it with the sun behind them"
+  },
+  {
+   "id": "chiplog",
+   "img": "5382d81659299cbe",
+   "band": 6,
+   "names": [
+    "chip log",
+    "ship log",
+    "log line"
+   ],
+   "note": "It's why ship speed is in knots"
+  }
+ ]
+}
