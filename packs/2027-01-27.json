@@ -1,0 +1,296 @@
+{
+ "date": "2027-01-27",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "raincoat",
+   "img": "ad2db9cefbf42c8c",
+   "band": 1,
+   "names": [
+    "raincoat",
+    "rain jacket",
+    "mac"
+   ],
+   "note": "Charles Macintosh made a waterproof coat in 1824"
+  },
+  {
+   "id": "stove",
+   "img": "8daa1d94f9229b9b",
+   "band": 1,
+   "names": [
+    "stove",
+    "cooker",
+    "hob"
+   ],
+   "note": "Gas stoves first appeared in the 1820s"
+  },
+  {
+   "id": "coin",
+   "img": "f0b70fc8d9862e0e",
+   "band": 1,
+   "names": [
+    "coin",
+    "gold coin"
+   ],
+   "note": "The first coins were made in Lydia about 2,600 years ago"
+  },
+  {
+   "id": "licorice",
+   "img": "e0eb503cb2144ccb",
+   "band": 2,
+   "names": [
+    "licorice",
+    "liquorice"
+   ],
+   "note": "Licorice comes from a root"
+  },
+  {
+   "id": "bubbletea",
+   "img": "5b80480f7424043d",
+   "band": 2,
+   "names": [
+    "bubble tea",
+    "boba",
+    "boba tea"
+   ],
+   "note": "Bubble tea comes from Taiwan"
+  },
+  {
+   "id": "basil",
+   "img": "5b7446e9b1626279",
+   "band": 2,
+   "names": [
+    "basil"
+   ],
+   "note": "Basil goes in pesto"
+  },
+  {
+   "id": "lawnflamingo",
+   "img": "b7350970f3af29b3",
+   "band": 2,
+   "names": [
+    "lawn flamingo",
+    "plastic flamingo",
+    "flamingo"
+   ],
+   "note": "The plastic flamingo was designed in 1957"
+  },
+  {
+   "id": "cementmixer",
+   "img": "cae782df8d1f8463",
+   "band": 2,
+   "names": [
+    "cement mixer",
+    "concrete mixer",
+    "mixer truck"
+   ],
+   "note": "The drum keeps turning so concrete stays wet"
+  },
+  {
+   "id": "scone",
+   "img": "949e2f1ed32403e7",
+   "band": 2,
+   "names": [
+    "scone"
+   ],
+   "note": "The Cornish put jam first, Devon cream first"
+  },
+  {
+   "id": "wardrobe",
+   "img": "9ca5a5df0653e7fe",
+   "band": 2,
+   "names": [
+    "wardrobe",
+    "closet",
+    "armoire"
+   ],
+   "note": "Narnia was through a wardrobe"
+  },
+  {
+   "id": "musicstand",
+   "img": "a47bd818919dc0c4",
+   "band": 3,
+   "names": [
+    "music stand"
+   ],
+   "note": "Musicians read from music stands"
+  },
+  {
+   "id": "filmcamera",
+   "img": "571106edf93afe57",
+   "band": 3,
+   "names": [
+    "film camera",
+    "camera"
+   ],
+   "note": "35mm film came from movie film"
+  },
+  {
+   "id": "bullfinch",
+   "img": "e54a335bb2697951",
+   "band": 3,
+   "names": [
+    "bullfinch",
+    "finch"
+   ],
+   "note": "Bullfinches eat fruit tree buds"
+  },
+  {
+   "id": "modem",
+   "img": "a1988263fc1900b4",
+   "band": 3,
+   "names": [
+    "modem"
+   ],
+   "note": "Dial-up modems screeched when connecting"
+  },
+  {
+   "id": "chefshat",
+   "img": "cbe2a6f76fa48a00",
+   "band": 3,
+   "names": [
+    "chef's hat",
+    "toque"
+   ],
+   "note": "A chef's hat once had 100 pleats"
+  },
+  {
+   "id": "funnel",
+   "img": "e638792842d625dd",
+   "band": 3,
+   "names": [
+    "funnel"
+   ],
+   "note": "Funnels guide liquid into bottles"
+  },
+  {
+   "id": "archery",
+   "img": "587e9834a336e92d",
+   "band": 3,
+   "names": [
+    "archery",
+    "target",
+    "bow and arrow"
+   ],
+   "note": "Archery is over 10,000 years old"
+  },
+  {
+   "id": "softshellturtle",
+   "img": "e7f3c436f4d94c93",
+   "band": 4,
+   "names": [
+    "softshell turtle",
+    "turtle"
+   ],
+   "note": "Its shell is leathery"
+  },
+  {
+   "id": "wobbegong",
+   "img": "cb6bc315e7e93496",
+   "band": 4,
+   "names": [
+    "wobbegong",
+    "carpet shark"
+   ],
+   "note": "It lies hidden on the sea floor"
+  },
+  {
+   "id": "jujube",
+   "img": "2893ca3ff11c861b",
+   "band": 4,
+   "names": [
+    "jujube",
+    "red date"
+   ],
+   "note": "They're eaten dried"
+  },
+  {
+   "id": "lemongrass",
+   "img": "26b07333e6e2c0f4",
+   "band": 4,
+   "names": [
+    "lemongrass"
+   ],
+   "note": "It smells of lemon"
+  },
+  {
+   "id": "tomatofrog",
+   "img": "df4a141fdc67a81e",
+   "band": 4,
+   "names": [
+    "tomato frog"
+   ],
+   "note": "It puffs up when scared"
+  },
+  {
+   "id": "brazilnut",
+   "img": "e61b178597ac236c",
+   "band": 4,
+   "names": [
+    "brazil nuts",
+    "brazil nut"
+   ],
+   "note": "They grow in a coconut-like pod"
+  },
+  {
+   "id": "papercutter",
+   "img": "1504ccc8c957d9cf",
+   "band": 4,
+   "names": [
+    "paper cutter",
+    "guillotine",
+    "paper trimmer"
+   ],
+   "note": "It cuts stacks of paper"
+  },
+  {
+   "id": "speakingtube",
+   "img": "9a24ee5ffed8be8f",
+   "band": 5,
+   "names": [
+    "speaking tube",
+    "voice pipe"
+   ],
+   "note": "Ships used them between decks"
+  },
+  {
+   "id": "huemul",
+   "img": "d5e84d4ac61f8406",
+   "band": 5,
+   "names": [
+    "huemul",
+    "south andean deer"
+   ],
+   "note": "It is on Chile's coat of arms"
+  },
+  {
+   "id": "distaff",
+   "img": "cb73ff6cf620b347",
+   "band": 5,
+   "names": [
+    "distaff"
+   ],
+   "note": "The distaff side means the women's side of a family"
+  },
+  {
+   "id": "frenchcurves",
+   "img": "854caab3714ae9f5",
+   "band": 5,
+   "names": [
+    "french curves",
+    "french curve"
+   ],
+   "note": "Draughtsmen drew smooth curves with them"
+  },
+  {
+   "id": "glovestretcher",
+   "img": "9a1c909573022906",
+   "band": 6,
+   "names": [
+    "glove stretcher"
+   ],
+   "note": "It stretched tight kid gloves"
+  }
+ ]
+}

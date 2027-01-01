@@ -1,0 +1,299 @@
+{
+ "date": "2027-01-22",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "lemonade",
+   "img": "0adae44246d7e021",
+   "band": 1,
+   "names": [
+    "lemonade"
+   ],
+   "note": "Lemonade stands teach kids business"
+  },
+  {
+   "id": "toycar",
+   "img": "349354c7dcf84906",
+   "band": 1,
+   "names": [
+    "toy car",
+    "car",
+    "race car"
+   ],
+   "note": "Toy cars became popular in the 1950s"
+  },
+  {
+   "id": "banknote",
+   "img": "a575c29e30f10111",
+   "band": 1,
+   "names": [
+    "money",
+    "banknote",
+    "bill",
+    "cash",
+    "note"
+   ],
+   "note": "China made the first paper money over 1,000 years ago"
+  },
+  {
+   "id": "beanbag",
+   "img": "c03bcf9f16b10bef",
+   "band": 2,
+   "names": [
+    "beanbag",
+    "bean bag"
+   ],
+   "note": "Beanbags were invented in 1968"
+  },
+  {
+   "id": "chickencoop",
+   "img": "4371acbb4ff7276f",
+   "band": 2,
+   "names": [
+    "chicken coop",
+    "hen house",
+    "coop"
+   ],
+   "note": "Hens lay eggs in nest boxes"
+  },
+  {
+   "id": "stopsign",
+   "img": "c57f764f00e5eb78",
+   "band": 2,
+   "names": [
+    "stop sign"
+   ],
+   "note": "Stop signs are octagons"
+  },
+  {
+   "id": "clipboard",
+   "img": "956791787d0a129a",
+   "band": 2,
+   "names": [
+    "clipboard"
+   ],
+   "note": "A clipboard gives you a desk anywhere"
+  },
+  {
+   "id": "asparagus",
+   "img": "d5f46b72c02bf167",
+   "band": 2,
+   "names": [
+    "asparagus"
+   ],
+   "note": "Asparagus can grow 25 cm in a day"
+  },
+  {
+   "id": "almonds",
+   "img": "2fd09da087ea89aa",
+   "band": 2,
+   "names": [
+    "almonds",
+    "almond"
+   ],
+   "note": "Almonds are seeds, not nuts"
+  },
+  {
+   "id": "gokart",
+   "img": "e53f8f8bac0d1537",
+   "band": 2,
+   "names": [
+    "go-kart",
+    "go kart",
+    "kart"
+   ],
+   "note": "Go-karts came out in 1956"
+  },
+  {
+   "id": "addingmachine",
+   "img": "079ac1affbc6f3b1",
+   "band": 3,
+   "names": [
+    "adding machine",
+    "calculator"
+   ],
+   "note": "Clerks added with crank machines"
+  },
+  {
+   "id": "stickinsect",
+   "img": "0e602e48df490a37",
+   "band": 3,
+   "names": [
+    "stick insect",
+    "walking stick",
+    "phasmid"
+   ],
+   "note": "Some stick insects are 60 cm long"
+  },
+  {
+   "id": "goboard",
+   "img": "647e8544088e7201",
+   "band": 3,
+   "names": [
+    "go",
+    "go board",
+    "weiqi",
+    "baduk"
+   ],
+   "note": "Go has more positions than atoms in the universe"
+  },
+  {
+   "id": "eggtart",
+   "img": "227477e0166f4aad",
+   "band": 3,
+   "names": [
+    "egg tart",
+    "pastel de nata",
+    "custard tart"
+   ],
+   "note": "Pastel de nata was made by monks in Lisbon"
+  },
+  {
+   "id": "handheldconsole",
+   "img": "03300a5c8fb6c698",
+   "band": 3,
+   "names": [
+    "handheld console",
+    "game console",
+    "gameboy"
+   ],
+   "note": "Handheld consoles became huge in 1989"
+  },
+  {
+   "id": "kestrel",
+   "img": "d2abcefa8c843c5e",
+   "band": 3,
+   "names": [
+    "kestrel",
+    "falcon"
+   ],
+   "note": "Kestrels hover to spot mice"
+  },
+  {
+   "id": "couscous",
+   "img": "e008f39c55080fc9",
+   "band": 3,
+   "names": [
+    "couscous"
+   ],
+   "note": "Couscous is tiny semolina grains"
+  },
+  {
+   "id": "oca",
+   "img": "c26ff3d1a9965f1f",
+   "band": 4,
+   "names": [
+    "oca",
+    "new zealand yam"
+   ],
+   "note": "Oca comes from the Andes"
+  },
+  {
+   "id": "pinkingshears",
+   "img": "17f5da094bf57865",
+   "band": 4,
+   "names": [
+    "pinking shears",
+    "pinking scissors"
+   ],
+   "note": "They cut zigzags so fabric won't fray"
+  },
+  {
+   "id": "pepinomelon",
+   "img": "691858b5552c35f1",
+   "band": 4,
+   "names": [
+    "pepino",
+    "pepino melon"
+   ],
+   "note": "It's related to tomatoes"
+  },
+  {
+   "id": "tinsnips",
+   "img": "6ee38a23fa2791e9",
+   "band": 4,
+   "names": [
+    "tin snips",
+    "snips"
+   ],
+   "note": "They cut sheet metal"
+  },
+  {
+   "id": "eland",
+   "img": "7b09d9839956c8a6",
+   "band": 4,
+   "names": [
+    "eland"
+   ],
+   "note": "The eland is the largest antelope"
+  },
+  {
+   "id": "macadamia",
+   "img": "ccc5324239881891",
+   "band": 4,
+   "names": [
+    "macadamia",
+    "macadamia nuts"
+   ],
+   "note": "They have very hard shells"
+  },
+  {
+   "id": "galangal",
+   "img": "3201e81f281f2527",
+   "band": 4,
+   "names": [
+    "galangal"
+   ],
+   "note": "It's like ginger"
+  },
+  {
+   "id": "lammergeier",
+   "img": "d8a21d949c31e944",
+   "band": 5,
+   "names": [
+    "bearded vulture",
+    "lammergeier"
+   ],
+   "note": "It eats bones"
+  },
+  {
+   "id": "mellotron",
+   "img": "7fed619dbbd2cd87",
+   "band": 5,
+   "names": [
+    "mellotron"
+   ],
+   "note": "The Beatles used one on Strawberry Fields Forever"
+  },
+  {
+   "id": "barrelorgan",
+   "img": "f6cab63ffe50f120",
+   "band": 5,
+   "names": [
+    "barrel organ",
+    "street organ",
+    "hurdy-gurdy"
+   ],
+   "note": "Organ grinders played them in the street"
+  },
+  {
+   "id": "carnyx",
+   "img": "7fd0098930f191ce",
+   "band": 5,
+   "names": [
+    "carnyx"
+   ],
+   "note": "It was held upright above the warriors"
+  },
+  {
+   "id": "raisinseeder",
+   "img": "cf6c112dc53b1962",
+   "band": 6,
+   "names": [
+    "raisin seeder"
+   ],
+   "note": "It took seeds out of raisins"
+  }
+ ]
+}

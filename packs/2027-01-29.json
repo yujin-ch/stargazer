@@ -1,0 +1,299 @@
+{
+ "date": "2027-01-29",
+ "theme": "photos",
+ "bands": 5,
+ "items": [
+  {
+   "id": "sausage",
+   "img": "efe8902d4f41f7b1",
+   "band": 1,
+   "names": [
+    "sausage",
+    "sausages",
+    "bangers"
+   ],
+   "note": "Sausages are one of the oldest preserved foods"
+  },
+  {
+   "id": "birdnest",
+   "img": "f7edccf88b68afeb",
+   "band": 1,
+   "names": [
+    "nest",
+    "bird nest",
+    "eggs"
+   ],
+   "note": "Some birds' nests are used for soup"
+  },
+  {
+   "id": "battery",
+   "img": "ea1c11adf242ccdc",
+   "band": 1,
+   "names": [
+    "battery",
+    "aa battery"
+   ],
+   "note": "The word battery was first used for electricity by Benjamin Franklin"
+  },
+  {
+   "id": "newt",
+   "img": "bbeedf438196878d",
+   "band": 2,
+   "names": [
+    "newt",
+    "salamander"
+   ],
+   "note": "Newts can regrow lost legs"
+  },
+  {
+   "id": "budgie",
+   "img": "772023eca94100bd",
+   "band": 2,
+   "names": [
+    "budgie",
+    "budgerigar",
+    "parakeet"
+   ],
+   "note": "Budgies can learn hundreds of words"
+  },
+  {
+   "id": "pagoda",
+   "img": "dd2519fc63f8d651",
+   "band": 2,
+   "names": [
+    "pagoda"
+   ],
+   "note": "Pagodas have many roofs"
+  },
+  {
+   "id": "circustent",
+   "img": "59c44204ec385d48",
+   "band": 2,
+   "names": [
+    "circus tent",
+    "big top",
+    "tent"
+   ],
+   "note": "The big top is a circus tent"
+  },
+  {
+   "id": "birdfeeder",
+   "img": "b6e3c20f88f80591",
+   "band": 2,
+   "names": [
+    "bird feeder",
+    "feeder"
+   ],
+   "note": "Feeders help birds in winter"
+  },
+  {
+   "id": "cremebrulee",
+   "img": "096b08226da54e06",
+   "band": 2,
+   "names": [
+    "creme brulee",
+    "cr\u00e8me br\u00fbl\u00e9e"
+   ],
+   "note": "You crack the sugar top with a spoon"
+  },
+  {
+   "id": "hummus",
+   "img": "4bc085b5b26903ec",
+   "band": 2,
+   "names": [
+    "hummus",
+    "houmous"
+   ],
+   "note": "Hummus means chickpea in Arabic"
+  },
+  {
+   "id": "ramekin",
+   "img": "c48bfb392e5e827e",
+   "band": 3,
+   "names": [
+    "ramekin"
+   ],
+   "note": "Ramekins are for souffl\u00e9s and cr\u00e8me br\u00fbl\u00e9e"
+  },
+  {
+   "id": "lovebird",
+   "img": "4566ad1bce1ae4bd",
+   "band": 3,
+   "names": [
+    "lovebirds",
+    "lovebird"
+   ],
+   "note": "Lovebirds sit close together"
+  },
+  {
+   "id": "bobcat",
+   "img": "373745f235ce56a0",
+   "band": 3,
+   "names": [
+    "bobcat",
+    "lynx"
+   ],
+   "note": "Bobcats are named for their short tail"
+  },
+  {
+   "id": "moussaka",
+   "img": "b3c21b0073c81d47",
+   "band": 3,
+   "names": [
+    "moussaka"
+   ],
+   "note": "Moussaka has layers of aubergine"
+  },
+  {
+   "id": "rugbyball",
+   "img": "00102a064db7c507",
+   "band": 3,
+   "names": [
+    "rugby ball",
+    "rugby",
+    "football"
+   ],
+   "note": "Rugby started at a school in 1823"
+  },
+  {
+   "id": "cdplayer",
+   "img": "cc1fbc036d9b2920",
+   "band": 3,
+   "names": [
+    "cd player",
+    "discman"
+   ],
+   "note": "CDs hold 74 minutes of music"
+  },
+  {
+   "id": "python",
+   "img": "cefbea3c06ad42ed",
+   "band": 3,
+   "names": [
+    "python",
+    "snake",
+    "ball python"
+   ],
+   "note": "Ball pythons curl into a ball"
+  },
+  {
+   "id": "leafinsect",
+   "img": "1b5d84e2621ac554",
+   "band": 4,
+   "names": [
+    "leaf insect"
+   ],
+   "note": "It looks just like a leaf"
+  },
+  {
+   "id": "pitcherandbasin",
+   "img": "5042a066867be461",
+   "band": 4,
+   "names": [
+    "pitcher and basin",
+    "jug and bowl"
+   ],
+   "note": "People washed with them before taps"
+  },
+  {
+   "id": "marula",
+   "img": "4eb9462f491a9a7c",
+   "band": 4,
+   "names": [
+    "marula"
+   ],
+   "note": "Elephants love marula fruit"
+  },
+  {
+   "id": "slidingbevel",
+   "img": "7291eaa1cd54b450",
+   "band": 4,
+   "names": [
+    "sliding bevel",
+    "bevel gauge"
+   ],
+   "note": "It copies angles"
+  },
+  {
+   "id": "shiitake",
+   "img": "dfbfb88204a2d112",
+   "band": 4,
+   "names": [
+    "shiitake",
+    "mushroom"
+   ],
+   "note": "They grow on logs"
+  },
+  {
+   "id": "fireplacetools",
+   "img": "1c3fd5180420e111",
+   "band": 4,
+   "names": [
+    "fireplace tools",
+    "poker",
+    "fire irons"
+   ],
+   "note": "The poker stirs the fire"
+  },
+  {
+   "id": "burdock",
+   "img": "4536ee472ba44890",
+   "band": 4,
+   "names": [
+    "burdock",
+    "gobo"
+   ],
+   "note": "It's eaten in Japan"
+  },
+  {
+   "id": "inductioncoil",
+   "img": "2a8ead5306e8a1d2",
+   "band": 5,
+   "names": [
+    "induction coil",
+    "ruhmkorff coil"
+   ],
+   "note": "It makes high-voltage sparks"
+  },
+  {
+   "id": "saddlebilledstork",
+   "img": "f76e566cf402a0fc",
+   "band": 5,
+   "names": [
+    "saddle-billed stork",
+    "stork"
+   ],
+   "note": "It is Africa's tallest stork"
+  },
+  {
+   "id": "chiru",
+   "img": "fbca135d5abac3e3",
+   "band": 5,
+   "names": [
+    "chiru",
+    "tibetan antelope"
+   ],
+   "note": "Its wool is the finest in the world"
+  },
+  {
+   "id": "linsang",
+   "img": "52d9935ab8eb24ac",
+   "band": 5,
+   "names": [
+    "linsang"
+   ],
+   "note": "It lives in Southeast Asian forests"
+  },
+  {
+   "id": "spitjack",
+   "img": "97bb32b6be6d6560",
+   "band": 6,
+   "names": [
+    "spit jack",
+    "roasting jack",
+    "bottle jack"
+   ],
+   "note": "It turned meat in front of the fire"
+  }
+ ]
+}
